@@ -1374,18 +1374,6 @@
     "discount": "20%"
   },
   {
-    "title": "Cum sa te descurci ca parinte singur - Madeleine Deny",
-    "brand": "Madeleine Deny",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/carte/cum-sa-te-descurci-ca-parinte-singur-madeleine-deny/1035926?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=e3fd56a96&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/1036/1035926-1-small-1.jpg",
-    "category": "carti-parenting",
-    "price": "20,09 Lei",
-    "oldPrice": "21,15 Lei",
-    "discount": "5%"
-  },
-  {
     "title": "Ce sa faci... cand ti-e teama de greseli - Claire A.B. Freeland, Jacqueline B. Toner",
     "brand": "Jacqueline B. Toner",
     "sourceSite": "libris.ro",
@@ -2357,9 +2345,7 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=22e45aed8&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/996/995772-1-small-1.jpg",
     "category": "carti-parenting",
-    "price": "22,14 Lei",
-    "oldPrice": "36,90 Lei",
-    "discount": "40%"
+    "price": "36,90 Lei"
   },
   {
     "title": "Taina copilariei - Maria Montessori",
@@ -9716,5 +9702,85 @@
     "image": "https://product-images.dc5.ro/451679-6.gif",
     "category": "carti-parenting",
     "price": "48,00 Lei"
+  },
+  {
+    "title": "52 de probleme ale adolescentelor si cum sa le rezolvi - Alex Hooper-Hodson",
+    "brand": "Alex Hooper Hodson",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/carte/52-de-probleme-ale-adolescentelor-si-cum-sa-le-rezolvi-alex-hooper-hodson/1257544?utm_source=2parale&utm_medium=feed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=571683bcc&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/img/pozeprod/1258/1257544-1-small-1.jpg",
+    "category": "carti-parenting",
+    "price": "23,78 Lei",
+    "oldPrice": "31,71 Lei",
+    "discount": "25%"
+  },
+  {
+    "title": "Jocul copilului - Sophie Marinopoulos",
+    "brand": "Sophie Marinopoulos",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/carte/jocul-copilului-sophie-marinopoulos/795775?utm_source=2parale&utm_medium=feed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=e9eb053f2&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/img/pozeprod/796/795775-1-small-1.jpg",
+    "category": "carti-parenting",
+    "price": "27,07 Lei",
+    "oldPrice": "33,84 Lei",
+    "discount": "20%"
+  },
+  {
+    "title": "Corpul meu e doar al meu - Elizabeth Schroeder",
+    "brand": "Elizabeth Schroeder",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/carte/corpul-meu-e-doar-al-meu-elizabeth-schroeder/28443009?utm_source=2parale&utm_medium=feed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=b0d0bddf7&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/img/pozeprod/28444/28443009-1-small-1.jpg",
+    "category": "carti-parenting",
+    "price": "24,80 Lei",
+    "oldPrice": "31,00 Lei",
+    "discount": "20%"
+  },
+  {
+    "title": "Antiparenting - Savatie Bastovoi",
+    "brand": "Savatie Bastovoi",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/carte/antiparenting-savatie-bastovoi/1161348?utm_source=2parale&utm_medium=feed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=cbf341930&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/img/pozeprod/1162/1161348-1-small-1.jpg",
+    "category": "carti-parenting",
+    "price": "37,00 Lei"
+  },
+  {
+    "title": "EQ 2 Ani Inteligenta emotionala",
+    "brand": "libris.ro",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/carte/eq-2-ani-inteligenta-emotionala/1070985?utm_source=2parale&utm_medium=feed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=e01048ba4&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/img/pozeprod/1071/1070985-1-small-1.jpg",
+    "category": "carti-parenting",
+    "price": "29,18 Lei",
+    "oldPrice": "36,48 Lei",
+    "discount": "20%"
+  },
+  {
+    "title": "Nu te panica, esti la pubertate! Ghid pentru baieti - Tim Collins",
+    "brand": "Tim Collins",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/carte/nu-te-panica-esti-la-pubertate-ghid-pentru-baieti-tim-collins/44139018?utm_source=2parale&utm_medium=feed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=xTjLzgKDEvoa&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/img/pozeprod/44140/44139018-1-small-1.jpg?ver=1759488749",
+    "category": "carti-parenting",
+    "price": "28,00 Lei",
+    "oldPrice": "35,00 Lei",
+    "discount": "20%"
+  },
+  {
+    "title": "Cum sa le vorbesti copiilor despre subiecte sensibile - robyn silverman",
+    "brand": "libris.ro",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/carte/cum-sa-le-vorbesti-copiilor-despre-subiecte-sensibile-robyn-silverman/49201299?utm_source=2parale&utm_medium=feed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=9njASoMbImx4&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/farapoza1.jpg",
+    "category": "carti-parenting",
+    "price": "89,00 Lei"
   }
 ]
