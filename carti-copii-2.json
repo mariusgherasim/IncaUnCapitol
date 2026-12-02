@@ -1352,16 +1352,6 @@
     "price": "22,00 Lei"
   },
   {
-    "title": "Domnisoara Miau - Annie M.G. Schmidt",
-    "brand": "Annie M.G. Schmidt",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/carte/domnisoara-miau-annie-m-g-schmidt/41583045?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ee65eb36d&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/41584/41583045-1-small-1.jpg",
-    "category": "carti-copii",
-    "price": "39,39 Lei"
-  },
-  {
     "title": "Halle indrazneste - Paul David Tripp, Joe Hox",
     "brand": "Paul David Tripp",
     "sourceSite": "libris.ro",
@@ -2776,16 +2766,6 @@
     "price": "6,10 Lei"
   },
   {
-    "title": "Carte de colorat. Unicorni",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/carte/carte-de-colorat-unicorni/48068055?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=9Tc3xaysbUt8&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/48069/48068055-1-small-1.jpg?ver=1788250544",
-    "category": "carti-copii",
-    "price": "6,10 Lei"
-  },
-  {
     "title": "Carte de colorat. Fashion",
     "brand": "libris.ro",
     "sourceSite": "libris.ro",
@@ -3354,18 +3334,6 @@
     "productUrl": "https://www.libris.ro/carte/disney-garda-felina-abia-astept-sa-fiu-regina-carte-gigant/1192924?utm_source=2parale&utm_medium=feed",
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=CsiM-ToT_WeR&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/1193/1192924-1-small-1.jpg",
-    "category": "carti-copii",
-    "price": "33,74 Lei",
-    "oldPrice": "42,18 Lei",
-    "discount": "20%"
-  },
-  {
-    "title": "Disney Regatul de Gheata: O zi de vara perfecta pentru Olaf. Carte gigant",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/carte/disney-regatul-de-gheata-o-zi-de-vara-perfecta-pentru-olaf-carte-gigant/1192927?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=pHp8agwS909w&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/1193/1192927-1-small-1.jpg",
     "category": "carti-copii",
     "price": "33,74 Lei",
     "oldPrice": "42,18 Lei",
@@ -108486,26 +108454,6 @@
     "price": "68,00 Lei"
   },
   {
-    "title": "Țac-pac, bum-bum",
-    "brand": "Editura Cartea Copiilor",
-    "sourceSite": "cartigeniale.ro",
-    "productUrl": "https://cartigeniale.ro/produs/tac-pac-bum-bum/",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=gbY_YfiLFzlG&aff_code=676a7e7d9&campaign_unique=1c039548b",
-    "image": "https://cartigeniale.ro/wp-content/uploads/2025/11/tac-pac-bum-bum.png",
-    "category": "carti-copii",
-    "price": "41,00 Lei"
-  },
-  {
-    "title": "Cartea meseriilor dispărute - Editia 2",
-    "brand": "Editura Frontiera",
-    "sourceSite": "cartigeniale.ro",
-    "productUrl": "https://cartigeniale.ro/produs/cartea-meseriilor-disparute-editia-2/",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=yCxZpH_Z8WLR&aff_code=676a7e7d9&campaign_unique=1c039548b",
-    "image": "https://cartigeniale.ro/wp-content/uploads/2025/11/carte-meseriilor-disparute.jpg",
-    "category": "carti-copii",
-    "price": "45,00 Lei"
-  },
-  {
     "title": "Erno Rubik și cubul magic",
     "brand": "Editura Frontiera",
     "sourceSite": "cartigeniale.ro",
@@ -108913,9 +108861,7 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ue1R1MhO6n7E&aff_code=676a7e7d9&campaign_unique=1c039548b",
     "image": "https://cartigeniale.ro/wp-content/uploads/2025/12/oricelul-fursec-i-magia-iernii-carte-de-activitati.webp",
     "category": "carti-copii",
-    "price": "28,00 Lei",
-    "oldPrice": "32,00 Lei",
-    "discount": "13%"
+    "price": "32,00 Lei"
   },
   {
     "title": "Craciunul familiei Motanila - Carte + Puzzle",
@@ -109086,16 +109032,6 @@
     "image": "https://cartigeniale.ro/wp-content/uploads/2026/09/cei-sapte-papa-lapte.jpg",
     "category": "carti-copii",
     "price": "39,00 Lei"
-  },
-  {
-    "title": "Cel mai fain uriaș din oraș",
-    "brand": "Editura Cartea Copiilor",
-    "sourceSite": "cartigeniale.ro",
-    "productUrl": "https://cartigeniale.ro/produs/cel-mai-fain-urias-din-oras/",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=zunynpkMsVzB&aff_code=676a7e7d9&campaign_unique=1c039548b",
-    "image": "https://cartigeniale.ro/wp-content/uploads/2026/09/cel-mai-fain-urias-din-oras.jpg",
-    "category": "carti-copii",
-    "price": "49,00 Lei"
   },
   {
     "title": "Charlie Ciocolată și cartea lui preferată",
@@ -109939,9 +109875,7 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=qeVF9YjdBO8y&aff_code=676a7e7d9&campaign_unique=1c039548b",
     "image": "https://cartigeniale.ro/wp-content/uploads/2026/10/soricelul-fursec-si-o-intamplare-neasteptata357472.jpg",
     "category": "carti-copii",
-    "price": "38,00 Lei",
-    "oldPrice": "52,00 Lei",
-    "discount": "27%"
+    "price": "52,00 Lei"
   },
   {
     "title": "Crăciunozaurul (ediție ilustrată)",
@@ -110509,7 +110443,7 @@
     "sourceSite": "bestseller.ro",
     "productUrl": "https://www.bestseller.ro/micul-print-antoine-de-saint-exupery.html",
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=e81fBhSjdTov&aff_code=676a7e7d9&campaign_unique=bcc03a204",
-    "image": "https://gomagcdn.ro/domains3/bestseller.ro/files/product/original/micul-print-antoine-de-saint-exupery-366797.jpg",
+    "image": "https://op.gomagcdn.ro/domains3/bestseller.ro/files/product/original/micul-print-antoine-de-saint-exupery-366797.jpg",
     "category": "carti-copii",
     "price": "59,00 Lei"
   },
@@ -110519,7 +110453,7 @@
     "sourceSite": "bestseller.ro",
     "productUrl": "https://www.bestseller.ro/aventurile-lui-tom-sawyer-mark-twain.html",
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=H43jgoI4CK7W&aff_code=676a7e7d9&campaign_unique=bcc03a204",
-    "image": "https://gomagcdn.ro/domains3/bestseller.ro/files/product/original/aventurile-lui-tom-sawyer-mark-twain-619338.jpg",
+    "image": "https://op.gomagcdn.ro/domains3/bestseller.ro/files/product/original/aventurile-lui-tom-sawyer-mark-twain-619338.jpg",
     "category": "carti-copii",
     "price": "59,00 Lei"
   },
@@ -110529,7 +110463,7 @@
     "sourceSite": "bestseller.ro",
     "productUrl": "https://www.bestseller.ro/cuore-inima-de-copil-edmondo-de-amicis.html",
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=EOxJZSatvDW1&aff_code=676a7e7d9&campaign_unique=bcc03a204",
-    "image": "https://gomagcdn.ro/domains3/bestseller.ro/files/product/original/cuore-inima-de-copil-edmondo-de-amicis-096510.jpg",
+    "image": "https://op.gomagcdn.ro/domains3/bestseller.ro/files/product/original/cuore-inima-de-copil-edmondo-de-amicis-096510.jpg",
     "category": "carti-copii",
     "price": "59,00 Lei"
   },
@@ -110539,7 +110473,7 @@
     "sourceSite": "bestseller.ro",
     "productUrl": "https://www.bestseller.ro/print-si-cersetor-mark-twain.html",
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=tvWnCrF1uoH_&aff_code=676a7e7d9&campaign_unique=bcc03a204",
-    "image": "https://gomagcdn.ro/domains3/bestseller.ro/files/product/original/print-si-cersetor-mark-twain-137669.jpg",
+    "image": "https://op.gomagcdn.ro/domains3/bestseller.ro/files/product/original/print-si-cersetor-mark-twain-137669.jpg",
     "category": "carti-copii",
     "price": "59,00 Lei"
   },

@@ -1278,18 +1278,6 @@
     "discount": "20%"
   },
   {
-    "title": "CQ 3 Ani Inteligenta creativa",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/carte/cq-3-ani-inteligenta-creativa/1070982?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=5fe6e1f2c&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/1071/1070982-1-small-1.jpg",
-    "category": "carti-parenting",
-    "price": "29,18 Lei",
-    "oldPrice": "36,48 Lei",
-    "discount": "20%"
-  },
-  {
     "title": "AQ 3 Ani Inteligenta adaptativa",
     "brand": "Autor Anonim",
     "sourceSite": "libris.ro",
@@ -2984,16 +2972,6 @@
     "image": "https://www.libris.ro/img/pozeprod/37718/37717869-1-small-1.jpg",
     "category": "carti-parenting",
     "price": "74,01 Lei"
-  },
-  {
-    "title": "Cartea fetelor - Nina Brochmann, Ellen Stokken Dahl",
-    "brand": "Ellen Stokken Dahl",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/carte/cartea-fetelor-nina-brochmann-ellen-stokken-dahl/37948407?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=1e6830ed8&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/37949/37948407-1-small-1.jpg",
-    "category": "carti-parenting",
-    "price": "68,71 Lei"
   },
   {
     "title": "Fantasticul potential al copiilor - Stanley I. Greenspan",
@@ -5515,9 +5493,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=hY4AD7bPWSqb&aff_code=676a7e7d9&campaign_unique=4dc37856e",
     "image": "https://www.edituratrei.ro/thumbs/portrait/cover-10080.jpg",
     "category": "carti-parenting",
-    "price": "72,25 Lei",
+    "price": "59,50 Lei",
     "oldPrice": "85,00 Lei",
-    "discount": "15%"
+    "discount": "30%"
   },
   {
     "title": "Disciplină cu suflet..  Părintele – guvernator, grădinar și ghid - Kim John Payne",
@@ -5539,9 +5517,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ngyYn6SQZuvW&aff_code=676a7e7d9&campaign_unique=4dc37856e",
     "image": "https://www.edituratrei.ro/thumbs/portrait/cover-10067.jpg",
     "category": "carti-parenting",
-    "price": "55,25 Lei",
+    "price": "45,50 Lei",
     "oldPrice": "65,00 Lei",
-    "discount": "15%"
+    "discount": "30%"
   },
   {
     "title": "Deserturi raw pentru copii și părinți sănătoși",
@@ -9468,22 +9446,12 @@
     "discount": "20%"
   },
   {
-    "title": "După trei ani este prea târziu",
-    "brand": "Masaru Ibuka",
-    "sourceSite": "bestseller.ro",
-    "productUrl": "https://www.bestseller.ro/carti/dupa-trei-ani-este-prea-tarziu.html",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Gm5FkQVFJoau&aff_code=676a7e7d9&campaign_unique=bcc03a204",
-    "image": "https://gomagcdn.ro/domains3/bestseller.ro/files/product/original/dupa-trei-ani-este-prea-tarziu-masaru-ibuka-128269.jpg",
-    "category": "carti-parenting",
-    "price": "59,00 Lei"
-  },
-  {
     "title": "Toate întrebările despre copii",
     "brand": "Anne Bacus",
     "sourceSite": "bestseller.ro",
     "productUrl": "https://www.bestseller.ro/toate-intrebarile-despre-copii.html",
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ivWL040750L9&aff_code=676a7e7d9&campaign_unique=bcc03a204",
-    "image": "https://gomagcdn.ro/domains3/bestseller.ro/files/product/original/toate-intrebarile-despre-copii-054489.jpg",
+    "image": "https://op.gomagcdn.ro/domains3/bestseller.ro/files/product/original/toate-intrebarile-despre-copii-054489.jpg",
     "category": "carti-parenting",
     "price": "59,00 Lei"
   },
@@ -9493,7 +9461,7 @@
     "sourceSite": "bestseller.ro",
     "productUrl": "https://www.bestseller.ro/copilul-de-la-1-an-la-3-ani-cei-mai-importanti-doi-ani-din-viata-copilului.html",
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=njBYPtg0K-2Y&aff_code=676a7e7d9&campaign_unique=bcc03a204",
-    "image": "https://gomagcdn.ro/domains3/bestseller.ro/files/product/original/copilul-de-la-1-an-la-3-ani-cei-mai-importanti-doi-ani-din-viata-copilului-537413.jpg",
+    "image": "https://op.gomagcdn.ro/domains3/bestseller.ro/files/product/original/copilul-de-la-1-an-la-3-ani-cei-mai-importanti-doi-ani-din-viata-copilului-537413.jpg",
     "category": "carti-parenting",
     "price": "59,00 Lei"
   },
@@ -9503,7 +9471,7 @@
     "sourceSite": "bestseller.ro",
     "productUrl": "https://www.bestseller.ro/copilul-de-la-3-la-6-ani-gradinita-si-pregatirea-de-scoala.html",
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=eC-OPj_QtZ9U&aff_code=676a7e7d9&campaign_unique=bcc03a204",
-    "image": "https://gomagcdn.ro/domains3/bestseller.ro/files/product/original/copilul-de-la-3-la-6-ani-gradinita-si-pregatirea-de-scoala-791939.jpg",
+    "image": "https://op.gomagcdn.ro/domains3/bestseller.ro/files/product/original/copilul-de-la-3-la-6-ani-gradinita-si-pregatirea-de-scoala-791939.jpg",
     "category": "carti-parenting",
     "price": "59,00 Lei"
   },
@@ -9513,7 +9481,7 @@
     "sourceSite": "bestseller.ro",
     "productUrl": "https://www.bestseller.ro/pana-la-trei-ani-este-momentul-potrivit-76-de-sfaturi-pentru-educatia-timpurie-a-copiilor-masaru-ibuka.html",
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=-29XychhulyH&aff_code=676a7e7d9&campaign_unique=bcc03a204",
-    "image": "https://gomagcdn.ro/domains3/bestseller.ro/files/product/original/pana-la-trei-ani-este-momentul-potrivit-76-de-sfaturi-pentru-educatia-timpurie-a-copiilor-masaru-ibuka-837940.jpg",
+    "image": "https://op.gomagcdn.ro/domains3/bestseller.ro/files/product/original/pana-la-trei-ani-este-momentul-potrivit-76-de-sfaturi-pentru-educatia-timpurie-a-copiilor-masaru-ibuka-837940.jpg",
     "category": "carti-parenting",
     "price": "29,00 Lei",
     "oldPrice": "59,00 Lei",
@@ -9525,7 +9493,7 @@
     "sourceSite": "bestseller.ro",
     "productUrl": "https://www.bestseller.ro/psihologia-copilului-de-la-nastere-pana-la-12-ani.html",
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=IHh8xXtk5mmm&aff_code=676a7e7d9&campaign_unique=bcc03a204",
-    "image": "https://gomagcdn.ro/domains3/bestseller.ro/files/product/original/psihologia-copilului-de-la-nastere-pana-la-12-ani-427969.jpg",
+    "image": "https://op.gomagcdn.ro/domains3/bestseller.ro/files/product/original/psihologia-copilului-de-la-nastere-pana-la-12-ani-427969.jpg",
     "category": "carti-parenting",
     "price": "59,00 Lei"
   },
@@ -9535,7 +9503,7 @@
     "sourceSite": "bestseller.ro",
     "productUrl": "https://www.bestseller.ro/personalitatea-copilului.html",
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=DLbywM8wBzpo&aff_code=676a7e7d9&campaign_unique=bcc03a204",
-    "image": "https://gomagcdn.ro/domains3/bestseller.ro/files/product/original/personalitatea-copilului-olga-lazarescu-974239.jpg",
+    "image": "https://op.gomagcdn.ro/domains3/bestseller.ro/files/product/original/personalitatea-copilului-olga-lazarescu-974239.jpg",
     "category": "carti-parenting",
     "price": "59,00 Lei"
   },
@@ -9782,5 +9750,49 @@
     "image": "https://www.libris.ro/farapoza1.jpg",
     "category": "carti-parenting",
     "price": "89,00 Lei"
+  },
+  {
+    "title": "Succesul incepe in copilarie - Tovah P. Klein",
+    "brand": "Tovah P. Klein",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/carte/succesul-incepe-in-copilarie-tovah-p-klein/27773291?utm_source=2parale&utm_medium=feed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=3eec0c6cb&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/img/pozeprod/27774/27773291-1-small-1.jpg",
+    "category": "carti-parenting",
+    "price": "47,48 Lei",
+    "oldPrice": "52,75 Lei",
+    "discount": "10%"
+  },
+  {
+    "title": "Inteligenta parentala - Daniel J. Siegel, Tina Payne Bryson",
+    "brand": "Tina Payne Bryson",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/carte/inteligenta-parentala-daniel-j-siegel-tina-payne-bryson/1072685?utm_source=2parale&utm_medium=feed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=8b81cdb46&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/img/pozeprod/1073/1072685-1-small-1.jpg",
+    "category": "carti-parenting",
+    "price": "47,58 Lei"
+  },
+  {
+    "title": "Povesti terapeutice si activitati psihoeducative pentru copii - Andreea Ciocalteu",
+    "brand": "Andreea Ciocalteu",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/carte/povesti-terapeutice-si-activitati-psihoeducative-pentru-copii-andreea-ciocalteu/38315284?utm_source=2parale&utm_medium=feed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=794b0eee4&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/img/pozeprod/38316/38315284-1-small-1.jpg",
+    "category": "carti-parenting",
+    "price": "40,00 Lei"
+  },
+  {
+    "title": "După trei ani este prea târziu",
+    "brand": "Masaru Ibuka",
+    "sourceSite": "bestseller.ro",
+    "productUrl": "https://www.bestseller.ro/dupa-trei-ani-este-prea-tarziu.html",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Gm5FkQVFJoau&aff_code=676a7e7d9&campaign_unique=bcc03a204",
+    "image": "https://op.gomagcdn.ro/domains3/bestseller.ro/files/product/original/dupa-trei-ani-este-prea-tarziu-masaru-ibuka-128269.jpg",
+    "category": "carti-parenting",
+    "price": "39,00 Lei",
+    "oldPrice": "59,00 Lei",
+    "discount": "34%"
   }
 ]
