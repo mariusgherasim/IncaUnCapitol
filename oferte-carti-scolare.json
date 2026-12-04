@@ -548,18 +548,6 @@
     "price": "59,00 Lei"
   },
   {
-    "title": "Radio Silence - Alice Oseman",
-    "brand": "Alice Oseman",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/carte/radio-silence-alice-oseman/37643543?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=fb83f8a5b&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/37644/37643543-1-small-1.jpg",
-    "category": "oferte-carti-scolare",
-    "price": "29,07 Lei",
-    "oldPrice": "58,15 Lei",
-    "discount": "50%"
-  },
-  {
     "title": "Mareata elvetiana - Jen Beagin",
     "brand": "Jen Beagin",
     "sourceSite": "libris.ro",
@@ -687,9 +675,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=627dd2f43&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/36649/36648892-1-small-1.jpg",
     "category": "oferte-carti-scolare",
-    "price": "49,90 Lei",
+    "price": "46,78 Lei",
     "oldPrice": "62,38 Lei",
-    "discount": "20%"
+    "discount": "25%"
   },
   {
     "title": "Capcana perfectiunii - Thomas Curran",
@@ -843,9 +831,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=1d3e02d09&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/35462/35461594-1-small-1.jpg",
     "category": "oferte-carti-scolare",
-    "price": "42,28 Lei",
+    "price": "39,64 Lei",
     "oldPrice": "52,85 Lei",
-    "discount": "20%"
+    "discount": "25%"
   },
   {
     "title": "Empatie si sanatate mentala - Arthur J. Clark",
@@ -963,9 +951,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=c5eb7e906&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/35288/35287371-1-small-1.jpg",
     "category": "oferte-carti-scolare",
-    "price": "59,20 Lei",
+    "price": "55,50 Lei",
     "oldPrice": "74,00 Lei",
-    "discount": "20%"
+    "discount": "25%"
   },
   {
     "title": "La vie en rose cu Clody Bertola - Ludmila Patlanjoglu",
@@ -975,9 +963,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=dd4cbc421&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/35460/35459347-1-small-1.jpg",
     "category": "oferte-carti-scolare",
-    "price": "50,74 Lei",
+    "price": "47,56 Lei",
     "oldPrice": "63,42 Lei",
-    "discount": "20%"
+    "discount": "25%"
   },
   {
     "title": "Creierul matern - Chelsea Conaboy",
@@ -1081,9 +1069,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ec0bec7f8&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/35097/35096796-1-small-1.jpg",
     "category": "oferte-carti-scolare",
-    "price": "42,28 Lei",
+    "price": "39,64 Lei",
     "oldPrice": "52,85 Lei",
-    "discount": "20%"
+    "discount": "25%"
   },
   {
     "title": "Niveluri de viata - Julian Barnes",
@@ -1093,9 +1081,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=0579e81d3&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/35097/35096425-1-small-1.jpg",
     "category": "oferte-carti-scolare",
-    "price": "42,28 Lei",
+    "price": "39,64 Lei",
     "oldPrice": "52,85 Lei",
-    "discount": "20%"
+    "discount": "25%"
   },
   {
     "title": "Focul tacut - Shilpa Ravella",
@@ -1151,9 +1139,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=50cab669a&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/34908/34907859-1-small-1.jpg",
     "category": "oferte-carti-scolare",
-    "price": "50,74 Lei",
+    "price": "47,56 Lei",
     "oldPrice": "63,42 Lei",
-    "discount": "20%"
+    "discount": "25%"
   },
   {
     "title": "Junky - William S. Burroughs",
@@ -1831,9 +1819,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=72ff58863&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/28893/28892514-1-small-1.jpg",
     "category": "oferte-carti-scolare",
-    "price": "42,28 Lei",
+    "price": "39,64 Lei",
     "oldPrice": "52,85 Lei",
-    "discount": "20%"
+    "discount": "25%"
   },
   {
     "title": "Eternii - Chris Whitaker",
@@ -1954,18 +1942,6 @@
     "price": "40,56 Lei"
   },
   {
-    "title": "168 de ore. Ai mai mult timp decat crezi - Laura Vanderkam",
-    "brand": "Laura Vanderkam",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/carte/168-de-ore-ai-mai-mult-timp-decat-crezi-laura-vanderkam/28696668?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=d6e185f17&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/28697/28696668-1-small-1.jpg",
-    "category": "oferte-carti-scolare",
-    "price": "55,24 Lei",
-    "oldPrice": "58,15 Lei",
-    "discount": "5%"
-  },
-  {
     "title": "Cu 1% mai bun - Chris Nikic, Nik Nikic",
     "brand": "Nik Nikic",
     "sourceSite": "libris.ro",
@@ -2063,9 +2039,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=df7b80cb5&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/28540/28539735-1-small-1.jpg",
     "category": "oferte-carti-scolare",
-    "price": "84,57 Lei",
+    "price": "79,28 Lei",
     "oldPrice": "105,71 Lei",
-    "discount": "20%"
+    "discount": "25%"
   },
   {
     "title": "Manaraga - Vladimir Sorokin",
@@ -2177,9 +2153,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=18cddf1e9&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/28359/28358946-1-small-1.jpg",
     "category": "oferte-carti-scolare",
-    "price": "50,74 Lei",
+    "price": "47,56 Lei",
     "oldPrice": "63,42 Lei",
-    "discount": "20%"
+    "discount": "25%"
   },
   {
     "title": "Control - Adam Rutherford",
@@ -2491,9 +2467,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=7117592eb&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/27984/27983312-1-small-1.jpg",
     "category": "oferte-carti-scolare",
-    "price": "59,20 Lei",
+    "price": "55,50 Lei",
     "oldPrice": "74,00 Lei",
-    "discount": "20%"
+    "discount": "25%"
   },
   {
     "title": "Puterea momentelor - Chip Heath, Dan Heath",
@@ -2615,9 +2591,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=165ff9fa9&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/27774/27773305-1-small-1.jpg",
     "category": "oferte-carti-scolare",
-    "price": "42,28 Lei",
+    "price": "39,64 Lei",
     "oldPrice": "52,85 Lei",
-    "discount": "20%"
+    "discount": "25%"
   },
   {
     "title": "Proza literara - Mihai Eminescu",
@@ -2697,9 +2673,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ad0678ae3&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/27425/27424257-1-small-1.jpg",
     "category": "oferte-carti-scolare",
-    "price": "42,28 Lei",
+    "price": "39,64 Lei",
     "oldPrice": "52,85 Lei",
-    "discount": "20%"
+    "discount": "25%"
   },
   {
     "title": "Noile personalitati dificile - Francois Lelord, Christophe Andre",
@@ -2721,9 +2697,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=5442c47a5&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/27359/27358989-1-small-1.jpg",
     "category": "oferte-carti-scolare",
-    "price": "50,74 Lei",
+    "price": "47,56 Lei",
     "oldPrice": "63,42 Lei",
-    "discount": "20%"
+    "discount": "25%"
   },
   {
     "title": "Meteorii - Michel Tournier",
@@ -2777,9 +2753,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=42ff51852&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/27333/27332557-1-small-1.jpg",
     "category": "oferte-carti-scolare",
-    "price": "42,28 Lei",
+    "price": "39,64 Lei",
     "oldPrice": "52,85 Lei",
-    "discount": "20%"
+    "discount": "25%"
   },
   {
     "title": "Al meu! - James Salzman, Michael Heller",
@@ -2887,9 +2863,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=9ccabd2da&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/27080/27079969-1-small-1.jpg",
     "category": "oferte-carti-scolare",
-    "price": "59,20 Lei",
+    "price": "55,50 Lei",
     "oldPrice": "74,00 Lei",
-    "discount": "20%"
+    "discount": "25%"
   },
   {
     "title": "Suntem inevitabili - Gayle Forman",
@@ -2899,9 +2875,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=db99af708&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/27075/27074481-1-small-1.jpg",
     "category": "oferte-carti-scolare",
-    "price": "42,28 Lei",
+    "price": "39,64 Lei",
     "oldPrice": "52,85 Lei",
-    "discount": "20%"
+    "discount": "25%"
   },
   {
     "title": "Concentrat - Nir Eyal , Julie Li",
@@ -3069,9 +3045,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=741c38410&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/24463/24462466-1-small-1.jpg",
     "category": "oferte-carti-scolare",
-    "price": "42,28 Lei",
+    "price": "39,64 Lei",
     "oldPrice": "52,85 Lei",
-    "discount": "20%"
+    "discount": "25%"
   },
   {
     "title": "Mama, tu unde erai atunci? - Jasmin Lee Cori",
@@ -3253,9 +3229,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=f5a29e3ea&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/21599/21598474-1-small-1.jpg",
     "category": "oferte-carti-scolare",
-    "price": "42,28 Lei",
+    "price": "39,64 Lei",
     "oldPrice": "52,85 Lei",
-    "discount": "20%"
+    "discount": "25%"
   },
   {
     "title": "Holacratia - Brian J. Robertson",
@@ -3520,18 +3496,6 @@
     "price": "40,70 Lei",
     "oldPrice": "58,15 Lei",
     "discount": "30%"
-  },
-  {
-    "title": "Totul despre suplimentele alimentare - Luc Cynober, Jacques Fricker",
-    "brand": "Jacques Fricker",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/carte/totul-despre-suplimentele-alimentare-luc-cynober-jacques-fricker/19030027?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=8923eaf40&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/19031/19030027-1-small-1.jpg",
-    "category": "oferte-carti-scolare",
-    "price": "37,16 Lei",
-    "oldPrice": "39,12 Lei",
-    "discount": "5%"
   },
   {
     "title": "Gata cu tampeniile. Nu te mai sabota, ia-ti viata in maini - Gary John Bishop",
