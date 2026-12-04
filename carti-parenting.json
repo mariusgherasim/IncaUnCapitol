@@ -9758,5 +9758,37 @@
     "image": "https://www.libris.ro/img/pozeprod/43879/43878324-1-small-1.jpg",
     "category": "carti-parenting",
     "price": "169,00 Lei"
+  },
+  {
+    "title": "Adolescentul de azi - Christine Carter",
+    "brand": "Christine Carter",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/carte/adolescentul-de-azi-christine-carter/21874139?utm_source=2parale&utm_medium=feed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=73690195c&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/img/pozeprod/21875/21874139-1-small-1.jpg",
+    "category": "carti-parenting",
+    "price": "37,00 Lei"
+  },
+  {
+    "title": "Cele 7 obisnuinte ale adolescentilor extraordinar de eficace - Sean Covey, Stacy Curtis",
+    "brand": "Sean Covey",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/carte/cele-7-obisnuinte-ale-adolescentilor-extraordinar-de-eficace-sean-covey-stacy/13211453?utm_source=2parale&utm_medium=feed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=a8ce435fe&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/img/pozeprod/13212/13211453-1-small-1.jpg",
+    "category": "carti-parenting",
+    "price": "50,74 Lei"
+  },
+  {
+    "title": "Cum sa te descurci ca parinte singur - Madeleine Deny",
+    "brand": "Madeleine Deny",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/carte/cum-sa-te-descurci-ca-parinte-singur-madeleine-deny/1035926?utm_source=2parale&utm_medium=feed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=e3fd56a96&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/img/pozeprod/1036/1035926-1-small-1.jpg",
+    "category": "carti-parenting",
+    "price": "20,09 Lei",
+    "oldPrice": "21,15 Lei",
+    "discount": "5%"
   }
 ]
