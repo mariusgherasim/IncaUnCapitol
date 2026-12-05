@@ -30369,9 +30369,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=SZ8JfdSOESJi&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id363961.jpg",
     "category": "materii-suplimentare",
-    "price": "25,90 Lei",
+    "price": "29,60 Lei",
     "oldPrice": "37,00 Lei",
-    "discount": "30%"
+    "discount": "20%"
   },
   {
     "title": "Limba Engleza - Jocuri de vocabular, volumul I. Nivel A1-A2. Exersarea in joaca a vocabularului si a gramaticii functionale",
@@ -30664,5 +30664,73 @@
     "price": "17,94 Lei",
     "oldPrice": "21,10 Lei",
     "discount": "15%"
+  },
+  {
+    "title": "Dictionar Spaniol - Roman, editia 2017",
+    "brand": "Alexandru Calciu",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/290648",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=dacd82a57&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id290648.jpg",
+    "category": "materii-suplimentare",
+    "price": "100,33 Lei",
+    "oldPrice": "126,90 Lei",
+    "discount": "21%"
+  },
+  {
+    "title": "Curs limba engleza examen Cambridge B1 Preliminary for Schools Practice Tests Manualul elevului cu Digibooks App. (revizuit 2020)",
+    "brand": "Jenny Dooley, Kathy Dobb",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/439270",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=HijPCfDnRuNR&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id439270.jpg",
+    "category": "materii-suplimentare",
+    "price": "79,00 Lei"
+  },
+  {
+    "title": "Skills Builder for Young Learners Flyers 1 Student s Book",
+    "brand": "Jenny Dooley",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/305757",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=graEx6BlDWVC&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id305757.jpg",
+    "category": "materii-suplimentare",
+    "price": "70,00 Lei"
+  },
+  {
+    "title": "Ghid turistic de conversatie germana",
+    "brand": "Editura Maxim",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/343976",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=vRsURESKF8ok&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id343976.jpg",
+    "category": "materii-suplimentare",
+    "price": "8,86 Lei",
+    "oldPrice": "21,10 Lei",
+    "discount": "58%"
+  },
+  {
+    "title": "Ghid de conversatie si calatorie roman-spaniol",
+    "brand": "George Huzum, Georgiana Moise",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/267062",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=0mpY0Wxqprcb&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id267062.jpg",
+    "category": "materii-suplimentare",
+    "price": "12,00 Lei",
+    "oldPrice": "12,60 Lei",
+    "discount": "5%"
+  },
+  {
+    "title": "Dictionar bilingv englez-italian in imagini. My first words in English. Le mie prime parole in italiano",
+    "brand": "Editura Anteea",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/73131",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=WKQdmMf2wPiq&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id73131.jpg",
+    "category": "materii-suplimentare",
+    "price": "4,38 Lei",
+    "oldPrice": "6,20 Lei",
+    "discount": "29%"
   }
 ]

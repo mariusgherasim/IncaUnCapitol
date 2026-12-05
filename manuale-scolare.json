@@ -6229,7 +6229,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=048688fed&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/10728/10727845-1-small-1.jpg",
     "category": "manuale-scolare",
-    "price": "33,00 Lei"
+    "price": "31,35 Lei",
+    "oldPrice": "33,00 Lei",
+    "discount": "5%"
   },
   {
     "title": "Matematica de excelenta - Clasa 12 Vol.1: Algebra. Pentru concursuri, olimpiade si Centre de excelenta",
@@ -28335,9 +28337,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=3b9d1e605&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/19030/19029481-1-small-1.jpg",
     "category": "manuale-scolare",
-    "price": "12,61 Lei",
+    "price": "14,97 Lei",
     "oldPrice": "15,76 Lei",
-    "discount": "20%"
+    "discount": "5%"
   },
   {
     "title": "Plansa. Gramatica - Clasa 6 Partea 2",
@@ -36403,7 +36405,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=kd3zW-24DNnb&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/46033/46032175-1-small-1.jpg?ver=1774443531",
     "category": "manuale-scolare",
-    "price": "55,00 Lei"
+    "price": "52,25 Lei",
+    "oldPrice": "55,00 Lei",
+    "discount": "5%"
   },
   {
     "title": "Teste pentru Evaluarea Nationala si PISA - Clasa 2 - Iuliana Dulica, Camelia Sima",
@@ -111183,9 +111187,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=bd7ccdbfe&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id64906.jpg",
     "category": "manuale-scolare",
-    "price": "33,32 Lei",
+    "price": "38,08 Lei",
     "oldPrice": "47,60 Lei",
-    "discount": "30%"
+    "discount": "20%"
   },
   {
     "title": "Fizica. Culegere de probleme propuse si rezolvate pentru clasele a XI-a - a XII-a si bacalaureat. Avizata MEN",
@@ -111839,9 +111843,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=80fc04ff6&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id258968.jpg",
     "category": "manuale-scolare",
-    "price": "18,49 Lei",
+    "price": "21,14 Lei",
     "oldPrice": "26,42 Lei",
-    "discount": "30%"
+    "discount": "20%"
   },
   {
     "title": "Punctuatie si ortografie - clasele I-IV",
@@ -111849,7 +111853,7 @@
     "sourceSite": "librarie.net",
     "productUrl": "https://www.librarie.net/p/261588",
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=2a61d2fb4&aff_code=676a7e7d9&campaign_unique=da1148931",
-    "image": "https://www.librarie.net/coperti2/2/6/1/5/8/8/300x300.jpg",
+    "image": "https://www.librarie.net/coperta/id261588.jpg",
     "category": "manuale-scolare",
     "price": "31,50 Lei"
   },
@@ -112495,9 +112499,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=bbcf3ef7b&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id318808.jpg",
     "category": "manuale-scolare",
-    "price": "11,10 Lei",
+    "price": "12,68 Lei",
     "oldPrice": "15,85 Lei",
-    "discount": "30%"
+    "discount": "20%"
   },
   {
     "title": "Matematica. Manual pentru clasa a III-a",
@@ -112647,9 +112651,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=661a33ab7&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id352057.jpg",
     "category": "manuale-scolare",
-    "price": "11,10 Lei",
+    "price": "12,68 Lei",
     "oldPrice": "15,85 Lei",
-    "discount": "30%"
+    "discount": "20%"
   },
   {
     "title": "Scriem corect si caligrafic. Clasa a II-a",
@@ -114243,9 +114247,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=d820596bd&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id464752.jpg",
     "category": "manuale-scolare",
-    "price": "22,19 Lei",
+    "price": "25,36 Lei",
     "oldPrice": "31,70 Lei",
-    "discount": "30%"
+    "discount": "20%"
   },
   {
     "title": "Fizica, culegere de probleme propuse si rezolvate pentru clasa a X-a si Bacalaureat. Editie completa - contine Mic breviar teoretic si formule",
@@ -114353,9 +114357,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=b2eb52271&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id465871.jpg",
     "category": "manuale-scolare",
-    "price": "18,48 Lei",
+    "price": "21,12 Lei",
     "oldPrice": "26,40 Lei",
-    "discount": "30%"
+    "discount": "20%"
   },
   {
     "title": "Sinteze de pedagogia invatamantului primar. Ghid pentru pregatirea examenelor de titularizare, definitivat si gradul didactic II",
@@ -114431,9 +114435,11 @@
     "sourceSite": "librarie.net",
     "productUrl": "https://www.librarie.net/p/466483",
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ed2fcd945&aff_code=676a7e7d9&campaign_unique=da1148931",
-    "image": "https://www.librarie.net/coperti2/4/6/6/4/8/3/300x300.jpg",
+    "image": "https://www.librarie.net/coperta/id466483.jpg",
     "category": "manuale-scolare",
-    "price": "40,50 Lei"
+    "price": "40,50 Lei",
+    "oldPrice": "45,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Matematica si explorarea mediului. Caietul elevului. Clasa I",
@@ -114937,7 +114943,7 @@
     "sourceSite": "librarie.net",
     "productUrl": "https://www.librarie.net/p/471786",
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=880e19053&aff_code=676a7e7d9&campaign_unique=da1148931",
-    "image": "https://www.librarie.net/coperti2/4/7/1/7/8/6/300x300.jpg",
+    "image": "https://www.librarie.net/coperta/id471786.jpg",
     "category": "manuale-scolare",
     "price": "37,00 Lei"
   },
@@ -115751,9 +115757,11 @@
     "sourceSite": "librarie.net",
     "productUrl": "https://www.librarie.net/p/373359",
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=da6084e78&aff_code=676a7e7d9&campaign_unique=da1148931",
-    "image": "https://www.librarie.net/coperti2/3/7/3/3/5/9/300x300.jpg",
+    "image": "https://www.librarie.net/coperta/id373359.jpg",
     "category": "manuale-scolare",
-    "price": "61,37 Lei"
+    "price": "61,37 Lei",
+    "oldPrice": "72,20 Lei",
+    "discount": "15%"
   },
   {
     "title": "Invatam sa scriem. Exercitii grafice",
@@ -117491,9 +117499,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=aS49-g09Szn0&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id268188.jpg",
     "category": "manuale-scolare",
-    "price": "18,48 Lei",
+    "price": "21,12 Lei",
     "oldPrice": "26,40 Lei",
-    "discount": "30%"
+    "discount": "20%"
   },
   {
     "title": "Teme supliment Gazeta Matematica. Clasa a VII-a",
@@ -118781,9 +118789,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=vR8iZjSUDyGf&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id352056.jpg",
     "category": "manuale-scolare",
-    "price": "14,77 Lei",
+    "price": "16,88 Lei",
     "oldPrice": "21,10 Lei",
-    "discount": "30%"
+    "discount": "20%"
   },
   {
     "title": "Antrenamente pentru evaluarea nationala clasa a II-a. Editie noua - include itemi PISA",
@@ -119029,9 +119037,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=MAscXvC9TN8o&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id467381.jpg",
     "category": "manuale-scolare",
-    "price": "22,19 Lei",
+    "price": "25,36 Lei",
     "oldPrice": "31,70 Lei",
-    "discount": "30%"
+    "discount": "20%"
   },
   {
     "title": "Ora de lectura - clasa pregatitoare",
@@ -119667,9 +119675,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=QDBha2mBWYv-&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id26299.jpg",
     "category": "manuale-scolare",
-    "price": "18,49 Lei",
+    "price": "21,14 Lei",
     "oldPrice": "26,42 Lei",
-    "discount": "30%"
+    "discount": "20%"
   },
   {
     "title": "Caietul meu de caligrafie pentru clasele I-IV",
@@ -119679,9 +119687,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=XZrMEKsU54Ey&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id385074.jpg",
     "category": "manuale-scolare",
-    "price": "11,10 Lei",
+    "price": "12,68 Lei",
     "oldPrice": "15,85 Lei",
-    "discount": "30%"
+    "discount": "20%"
   },
   {
     "title": "Micul campion. Teste pentru toate disciplinele clasa a II-a",
@@ -119813,7 +119821,7 @@
     "sourceSite": "librarie.net",
     "productUrl": "https://www.librarie.net/p/479989",
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=a-sEthS96Z4J&aff_code=676a7e7d9&campaign_unique=da1148931",
-    "image": "https://www.librarie.net/coperti2/4/7/9/9/8/9/300x300.jpg",
+    "image": "https://www.librarie.net/coperta/id479989.jpg",
     "category": "manuale-scolare",
     "price": "42,00 Lei"
   },
@@ -120403,9 +120411,11 @@
     "sourceSite": "librarie.net",
     "productUrl": "https://www.librarie.net/p/461585",
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ZWa89UPcWFDy&aff_code=676a7e7d9&campaign_unique=da1148931",
-    "image": "https://www.librarie.net/coperti2/4/6/1/5/8/5/300x300.jpg",
+    "image": "https://www.librarie.net/coperta/id461585.jpg",
     "category": "manuale-scolare",
-    "price": "36,00 Lei"
+    "price": "36,00 Lei",
+    "oldPrice": "40,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Comunicare in limba romana. Caietul elevului pentru clasa a II-a",
@@ -120415,9 +120425,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Wg3aeVCsXNE_&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id464760.jpg",
     "category": "manuale-scolare",
-    "price": "22,19 Lei",
+    "price": "25,36 Lei",
     "oldPrice": "31,70 Lei",
-    "discount": "30%"
+    "discount": "20%"
   },
   {
     "title": "Indrumator metodic pentru predarea educatiei muzicale (clasele V-VIII)",
@@ -120699,7 +120709,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=uLSMwSH5WOac&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id413004.jpg",
     "category": "manuale-scolare",
-    "price": "73,10 Lei"
+    "price": "58,48 Lei",
+    "oldPrice": "73,10 Lei",
+    "discount": "20%"
   },
   {
     "title": "Invat sa scriu - Litere de tipar. Nivelul 1",
@@ -121007,7 +121019,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=soHogvrrg_Ys&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id412591.jpg",
     "category": "manuale-scolare",
-    "price": "59,18 Lei"
+    "price": "47,34 Lei",
+    "oldPrice": "59,18 Lei",
+    "discount": "20%"
   },
   {
     "title": "Auxiliar de algebra si geometrie. Clasa a VIII-a + Brosura. Rezultate, indicatii, solutii",
@@ -121103,9 +121117,11 @@
     "sourceSite": "librarie.net",
     "productUrl": "https://www.librarie.net/p/465826",
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=pK98_E9NVTYn&aff_code=676a7e7d9&campaign_unique=da1148931",
-    "image": "https://www.librarie.net/coperti2/4/6/5/8/2/6/300x300.jpg",
+    "image": "https://www.librarie.net/coperta/id465826.jpg",
     "category": "manuale-scolare",
-    "price": "67,06 Lei"
+    "price": "67,06 Lei",
+    "oldPrice": "78,90 Lei",
+    "discount": "15%"
   },
   {
     "title": "Reguli de scriere. Aplicatii",
@@ -121317,7 +121333,7 @@
     "sourceSite": "librarie.net",
     "productUrl": "https://www.librarie.net/p/482461",
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=t9iNv58s7vsv&aff_code=676a7e7d9&campaign_unique=da1148931",
-    "image": "https://www.librarie.net/coperti2/4/8/2/4/6/1/300x300.jpg",
+    "image": "https://www.librarie.net/coperta/id482461.jpg",
     "category": "manuale-scolare",
     "price": "60,50 Lei"
   },
@@ -121823,9 +121839,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=7KekgLrKx3Wz&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id432534.jpg",
     "category": "manuale-scolare",
-    "price": "14,77 Lei",
+    "price": "16,88 Lei",
     "oldPrice": "21,10 Lei",
-    "discount": "30%"
+    "discount": "20%"
   },
   {
     "title": "Scriem, stergem, scriem iar! Litere",
@@ -121835,9 +121851,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=CideRcKTIKVb&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id432536.jpg",
     "category": "manuale-scolare",
-    "price": "14,77 Lei",
+    "price": "16,88 Lei",
     "oldPrice": "21,10 Lei",
-    "discount": "30%"
+    "discount": "20%"
   },
   {
     "title": "Abecedar. Cartea prescolarului",
@@ -122059,9 +122075,11 @@
     "sourceSite": "librarie.net",
     "productUrl": "https://www.librarie.net/p/459590",
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=KNyVZTXYXv1e&aff_code=676a7e7d9&campaign_unique=da1148931",
-    "image": "https://www.librarie.net/coperti2/4/5/9/5/9/0/300x300.jpg",
+    "image": "https://www.librarie.net/coperta/id459590.jpg",
     "category": "manuale-scolare",
-    "price": "22,50 Lei"
+    "price": "22,50 Lei",
+    "oldPrice": "26,40 Lei",
+    "discount": "15%"
   },
   {
     "title": "Caiet de scriere cu litere de tipar",
@@ -122705,9 +122723,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=w1d6t1sHrKqC&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id413835.jpg",
     "category": "manuale-scolare",
-    "price": "22,19 Lei",
+    "price": "25,36 Lei",
     "oldPrice": "31,70 Lei",
-    "discount": "30%"
+    "discount": "20%"
   },
   {
     "title": "Manual de limba romana. Stilistica si compozitie pentru gimnaziu",
@@ -124343,7 +124361,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=6-2Xw7WESd-y&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id413003.jpg",
     "category": "manuale-scolare",
-    "price": "55,82 Lei"
+    "price": "44,66 Lei",
+    "oldPrice": "55,82 Lei",
+    "discount": "20%"
   },
   {
     "title": "Matematica. Ghid complet pentru Evaluarea Nationala - clasa a VIII-a. An scolar 2026-2027",
@@ -124363,7 +124383,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=w2OlTVUx6Rt5&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id413000.jpg",
     "category": "manuale-scolare",
-    "price": "66,39 Lei"
+    "price": "53,11 Lei",
+    "oldPrice": "66,39 Lei",
+    "discount": "20%"
   },
   {
     "title": "613 greseli gramaticale in limba romana + 50 teste de gramatica",
@@ -125145,7 +125167,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=CTehVozuYXVF&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id412586.jpg",
     "category": "manuale-scolare",
-    "price": "59,18 Lei"
+    "price": "47,34 Lei",
+    "oldPrice": "59,18 Lei",
+    "discount": "20%"
   },
   {
     "title": "Matematica si explorarea mediului. Ma pregatesc pentru concurs! Clasa I",
@@ -126067,9 +126091,11 @@
     "sourceSite": "librarie.net",
     "productUrl": "https://www.librarie.net/p/402705",
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=qykcg5ZcPL_8&aff_code=676a7e7d9&campaign_unique=da1148931",
-    "image": "https://www.librarie.net/coperti2/4/0/2/7/0/5/300x300.jpg",
+    "image": "https://www.librarie.net/coperta/id402705.jpg",
     "category": "manuale-scolare",
-    "price": "17,03 Lei"
+    "price": "19,30 Lei",
+    "oldPrice": "22,70 Lei",
+    "discount": "15%"
   },
   {
     "title": "Matex 3. 40 de teste pentru exersarea competentelor matematice - Clasa a III-a",
@@ -126565,9 +126591,11 @@
     "sourceSite": "librarie.net",
     "productUrl": "https://www.librarie.net/p/521447",
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=5ZhqlbwYBiyE&aff_code=676a7e7d9&campaign_unique=da1148931",
-    "image": "https://www.librarie.net/coperti2/5/2/1/4/4/7/300x300.jpg",
+    "image": "https://www.librarie.net/coperta/id521447.jpg",
     "category": "manuale-scolare",
-    "price": "123,25 Lei"
+    "price": "123,25 Lei",
+    "oldPrice": "145,00 Lei",
+    "discount": "15%"
   },
   {
     "title": "Matematica si explorarea mediului. Clasa pregatitoare. 6-7 ani",
@@ -126925,9 +126953,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=iV1EAFqL6q_N&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id432471.jpg",
     "category": "manuale-scolare",
-    "price": "22,19 Lei",
+    "price": "25,36 Lei",
     "oldPrice": "31,70 Lei",
-    "discount": "30%"
+    "discount": "20%"
   },
   {
     "title": "Introducere in teoria structurilor geometrice conjugate. Aplicatii in teoria relativitatii",
@@ -128671,9 +128699,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=e3a2b23f0&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id300958.jpg",
     "category": "manuale-scolare",
-    "price": "11,10 Lei",
+    "price": "12,68 Lei",
     "oldPrice": "15,85 Lei",
-    "discount": "30%"
+    "discount": "20%"
   },
   {
     "title": "Plansa Tabla Inmultirii format A4",
@@ -128719,9 +128747,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=39c75ef48&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id269590.jpg",
     "category": "manuale-scolare",
-    "price": "14,77 Lei",
+    "price": "16,88 Lei",
     "oldPrice": "21,10 Lei",
-    "discount": "30%"
+    "discount": "20%"
   },
   {
     "title": "Concursul de matematica Florica T. Campan, clasele I-IV, editia a XIX-a",
@@ -129713,9 +129741,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=5YPx_1cJd4hY&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id390339.jpg",
     "category": "manuale-scolare",
-    "price": "11,06 Lei",
+    "price": "12,64 Lei",
     "oldPrice": "15,80 Lei",
-    "discount": "30%"
+    "discount": "20%"
   },
   {
     "title": "Limba si literatura romana. Clasa a V-a. Amplificatorul de competente",
@@ -130415,9 +130443,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Cqvjc-VUQnsC&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id432473.jpg",
     "category": "manuale-scolare",
-    "price": "22,19 Lei",
+    "price": "25,36 Lei",
     "oldPrice": "31,70 Lei",
-    "discount": "30%"
+    "discount": "20%"
   },
   {
     "title": "Matematica. Olimpiade si concursuri scolare 2025. Clasele 4-6",
@@ -130645,9 +130673,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=mT6Yq0WeNng6&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id413621.jpg",
     "category": "manuale-scolare",
-    "price": "18,48 Lei",
+    "price": "21,12 Lei",
     "oldPrice": "26,40 Lei",
-    "discount": "30%"
+    "discount": "20%"
   },
   {
     "title": "Comunicare in limba moderna engleza. Manual pentru clasa a II-a",
@@ -131005,9 +131033,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=pEab7RtXkyNt&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id318813.jpg",
     "category": "manuale-scolare",
-    "price": "11,10 Lei",
+    "price": "12,68 Lei",
     "oldPrice": "15,85 Lei",
-    "discount": "30%"
+    "discount": "20%"
   },
   {
     "title": "Caiet de scriere. Clasa I. Semestrul I",
@@ -131053,7 +131081,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=RlZkd9ncsKkO&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id412580.jpg",
     "category": "manuale-scolare",
-    "price": "52,46 Lei"
+    "price": "41,97 Lei",
+    "oldPrice": "52,46 Lei",
+    "discount": "20%"
   },
   {
     "title": "Cititul ne face mai buni. Limba si literatura romana. Notiuni, aplicatii, repere istorice. Clasa a X-a (editia a II-a)",
@@ -131711,9 +131741,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=7M0dEhyBJWfR&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id283562.jpg",
     "category": "manuale-scolare",
-    "price": "22,19 Lei",
+    "price": "25,36 Lei",
     "oldPrice": "31,70 Lei",
-    "discount": "30%"
+    "discount": "20%"
   },
   {
     "title": "Pe aripile cuvintelor. Caiet de lectura Clasa a IV-a",
@@ -131925,9 +131955,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=qEa4Zeh_SIQX&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id316746.jpg",
     "category": "manuale-scolare",
-    "price": "26,26 Lei",
+    "price": "29,59 Lei",
     "oldPrice": "36,99 Lei",
-    "discount": "29%"
+    "discount": "20%"
   },
   {
     "title": "Numere si gandire matematica. Jocuri si exercitii cu notiunile invatate la gradinita (5-6 ani)",
@@ -131961,9 +131991,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=LDplsEOrevJD&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id464761.jpg",
     "category": "manuale-scolare",
-    "price": "22,19 Lei",
+    "price": "25,36 Lei",
     "oldPrice": "31,70 Lei",
-    "discount": "30%"
+    "discount": "20%"
   },
   {
     "title": "Sa dezlegam tainele textelor literare. Clasa a III-a. L3L",
@@ -132249,9 +132279,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=-NEE01PbqThO&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id413620.jpg",
     "category": "manuale-scolare",
-    "price": "22,19 Lei",
+    "price": "25,36 Lei",
     "oldPrice": "31,70 Lei",
-    "discount": "30%"
+    "discount": "20%"
   },
   {
     "title": "Geografie. Manual pentru clasa a V-a",
@@ -133051,9 +133081,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=IFCbh-FQ63Ns&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id413836.jpg",
     "category": "manuale-scolare",
-    "price": "22,19 Lei",
+    "price": "25,36 Lei",
     "oldPrice": "31,70 Lei",
-    "discount": "30%"
+    "discount": "20%"
   },
   {
     "title": "Carnet de elev pentru scoala profesionala",
@@ -134409,9 +134439,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=yFUXJCCqn28w&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id392105.jpg",
     "category": "manuale-scolare",
-    "price": "11,10 Lei",
+    "price": "12,68 Lei",
     "oldPrice": "15,85 Lei",
-    "discount": "30%"
+    "discount": "20%"
   },
   {
     "title": "Sinteze Booklet - Matematica. Analiza",
@@ -134467,9 +134497,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=tSp8J-zK3B8v&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id432484.jpg",
     "category": "manuale-scolare",
-    "price": "22,19 Lei",
+    "price": "25,36 Lei",
     "oldPrice": "31,70 Lei",
-    "discount": "30%"
+    "discount": "20%"
   },
   {
     "title": "Teste grila. Chimie organica. Biologie vegetala. Anatomie",
@@ -134737,9 +134767,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=VXmz4gxoc-4F&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id234079.jpg",
     "category": "manuale-scolare",
-    "price": "11,06 Lei",
+    "price": "12,64 Lei",
     "oldPrice": "15,80 Lei",
-    "discount": "30%"
+    "discount": "20%"
   },
   {
     "title": "Evaluare Nationala. Limba si literatura romana",
@@ -135463,9 +135493,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=cVSujWcVydhu&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id296413.jpg",
     "category": "manuale-scolare",
-    "price": "29,61 Lei",
+    "price": "33,84 Lei",
     "oldPrice": "42,30 Lei",
-    "discount": "30%"
+    "discount": "20%"
   },
   {
     "title": "Matematica si explorarea mediului - Clasa I - Semestrul. I - 2013",
@@ -136419,9 +136449,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=LcOZEtYdjd0P&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id413454.jpg",
     "category": "manuale-scolare",
-    "price": "18,48 Lei",
+    "price": "21,12 Lei",
     "oldPrice": "26,40 Lei",
-    "discount": "30%"
+    "discount": "20%"
   },
   {
     "title": "Plansa Tabla Scaderii format A3",
@@ -137703,9 +137733,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=zcq1Jw_tmIgX&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id65133.jpg",
     "category": "manuale-scolare",
-    "price": "29,61 Lei",
+    "price": "33,84 Lei",
     "oldPrice": "42,30 Lei",
-    "discount": "30%"
+    "discount": "20%"
   },
   {
     "title": "Plansa Zilele saptamanii",
@@ -137959,9 +137989,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=lFZfIOcOppzU&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id308327.jpg",
     "category": "manuale-scolare",
-    "price": "14,79 Lei",
+    "price": "16,90 Lei",
     "oldPrice": "21,13 Lei",
-    "discount": "30%"
+    "discount": "20%"
   },
   {
     "title": "In caruselul vacantei. Fise interdisciplinare clasa a IV-a",
@@ -138253,9 +138283,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=UycbfWJ3d2ke&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id465142.jpg",
     "category": "manuale-scolare",
-    "price": "29,61 Lei",
+    "price": "33,84 Lei",
     "oldPrice": "42,30 Lei",
-    "discount": "30%"
+    "discount": "20%"
   },
   {
     "title": "Educatie muzicala culegere de cantece clasele I-IV",
@@ -139887,9 +139917,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=bjqftg4PDmIf&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id490255.jpg",
     "category": "manuale-scolare",
-    "price": "25,90 Lei",
+    "price": "29,60 Lei",
     "oldPrice": "37,00 Lei",
-    "discount": "30%"
+    "discount": "20%"
   },
   {
     "title": "Educatie sociala. Manual clasa a VIII-a (editie 2025)",
@@ -139923,9 +139953,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=eZ7UUcXb-VBO&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id262545.jpg",
     "category": "manuale-scolare",
-    "price": "11,06 Lei",
+    "price": "12,64 Lei",
     "oldPrice": "15,80 Lei",
-    "discount": "30%"
+    "discount": "20%"
   },
   {
     "title": "Adio gradinita, ma pregatesc de scoala!",
@@ -148437,9 +148467,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Jd2iMGpePgfV&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id432469.jpg",
     "category": "manuale-scolare",
-    "price": "22,19 Lei",
+    "price": "25,36 Lei",
     "oldPrice": "31,70 Lei",
-    "discount": "30%"
+    "discount": "20%"
   },
   {
     "title": "Limba Moderna 2. Limba Engleza. Clasa a VII-a",
@@ -148825,9 +148855,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=PMilFxb5sQ83&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id412998.jpg",
     "category": "manuale-scolare",
-    "price": "14,77 Lei",
+    "price": "16,88 Lei",
     "oldPrice": "21,10 Lei",
-    "discount": "30%"
+    "discount": "20%"
   },
   {
     "title": "Pastile folie magnetica, cu o fata adeziva",
@@ -149486,5 +149516,393 @@
     "price": "46,48 Lei",
     "oldPrice": "58,10 Lei",
     "discount": "20%"
+  },
+  {
+    "title": "Compuneri perfecte pentru clasele III-IV",
+    "brand": "Mitoi Gianina-Maria",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/407680",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=372b1f1f0&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id407680.jpg",
+    "category": "manuale-scolare",
+    "price": "51,85 Lei",
+    "oldPrice": "61,00 Lei",
+    "discount": "15%"
+  },
+  {
+    "title": "Manual Biologie clasa a VI-a",
+    "brand": "Traian Saitan, Adriana Simona Popescu, Gina Barac, Marinela Rosescu, Daniela Petrov, Cristian Gurzu",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/464535",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=QqWbrCcmBFnW&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id464535.jpg",
+    "category": "manuale-scolare",
+    "price": "20,72 Lei",
+    "oldPrice": "29,60 Lei",
+    "discount": "30%"
+  },
+  {
+    "title": "Ghid orientativ pentru planificarea activitatilor din gradinita. Grupa mare",
+    "brand": "Smaranda Maria Cioflica, Ramona Maria Leach",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/437624",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=iWL4lL-zB6ZX&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id437624.jpg",
+    "category": "manuale-scolare",
+    "price": "31,70 Lei"
+  },
+  {
+    "title": "Logica, Argumentare si Comunicare. Teste rezolvate pentru reusita la Bacalaureat",
+    "brand": "Olimpia-Marilena Sauer",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/458998",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=E9ECzEMAX3Ar&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id458998.jpg",
+    "category": "manuale-scolare",
+    "price": "61,37 Lei",
+    "oldPrice": "72,20 Lei",
+    "discount": "15%"
+  },
+  {
+    "title": "Culegere de matematica pentru clasa a IV-a, editia a II-a",
+    "brand": "Simona Grujdin, Adriana Borcan",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/282992",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=AaWiLVjl9YBS&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id282992.jpg",
+    "category": "manuale-scolare",
+    "price": "21,14 Lei",
+    "oldPrice": "26,42 Lei",
+    "discount": "20%"
+  },
+  {
+    "title": "Alles Klar? Arachne hilft durchs Sprachnetz (clasa a V-a)",
+    "brand": "Ursula Breuel",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/62875",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=xi8b2iJ2VjsY&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id62875.jpg",
+    "category": "manuale-scolare",
+    "price": "34,85 Lei",
+    "oldPrice": "41,00 Lei",
+    "discount": "15%"
+  },
+  {
+    "title": "Matematica M2 tehnologic. 50 de teste cu modele de rezolvare pentru toate tipurile de exercitii",
+    "brand": "Daniela Stoica",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/502636",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=zia4dG_f6MFT&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id502636.jpg",
+    "category": "manuale-scolare",
+    "price": "33,90 Lei"
+  },
+  {
+    "title": "Teste rezolvate de istorie pentru reusita la Bacalaureat",
+    "brand": "Gheorghe Florin Ghetau",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/425358",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=OxHUI3Pnxbzo&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id425358.jpg",
+    "category": "manuale-scolare",
+    "price": "61,37 Lei",
+    "oldPrice": "72,20 Lei",
+    "discount": "15%"
+  },
+  {
+    "title": "Pregatirea pentru concursuri, olimpiade scolare, centre de excelenta. Limba si literatura romana pentru clasa a IV-a",
+    "brand": "Georgiana Gogoescu",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/373676",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=j6d8gTqKJd09&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id373676.jpg",
+    "category": "manuale-scolare",
+    "price": "30,75 Lei",
+    "oldPrice": "41,00 Lei",
+    "discount": "25%"
+  },
+  {
+    "title": "Sunt Imbatabil 2-3 ani. Editie Inghetata. Joc de cultura generala pentru copiii care se pregatesc de Grupa mica. 220 de intrebari si raspunsuri",
+    "brand": "Didactica Publishing House",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/343234",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=IWXj5CfkIUmA&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id343234.jpg",
+    "category": "manuale-scolare",
+    "price": "26,60 Lei",
+    "oldPrice": "38,00 Lei",
+    "discount": "30%"
+  },
+  {
+    "title": "Educatie sociala. Manual pentru clasa a VI-a",
+    "brand": "Elena Lupsa, Victor Bratu, Alina Bratu",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/464954",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=fnNa_WtdmhNp&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id464954.jpg",
+    "category": "manuale-scolare",
+    "price": "55,50 Lei"
+  },
+  {
+    "title": "Memorator Istorie Bacalaureat",
+    "brand": "Gheorghe Florin Ghetau, Olenca Georgiana Ghetau",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/491135",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=9UqWvh2fqib3&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id491135.jpg",
+    "category": "manuale-scolare",
+    "price": "34,00 Lei",
+    "oldPrice": "40,00 Lei",
+    "discount": "15%"
+  },
+  {
+    "title": "Matematica si explorarea mediului, caiet de lucru pentru clasa a II-a",
+    "brand": "Anicuta Todea, Elena Lapusan, Adina Achim, Anca Veronica Taut",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/390344",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=o0ZDgY9PE0wv&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id390344.jpg",
+    "category": "manuale-scolare",
+    "price": "25,00 Lei"
+  },
+  {
+    "title": "Domeniul Limba si Comunicare - Grupa mijlocie: Sugestii pentru organizarea activitatilor instructiv-educative",
+    "brand": "Cristina Beldianu, Estera Tintesan, Elena Capraru, Elena Bentu",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/282590",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=mttjPi3TNNLF&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id282590.jpg",
+    "category": "manuale-scolare",
+    "price": "11,76 Lei",
+    "oldPrice": "14,70 Lei",
+    "discount": "20%"
+  },
+  {
+    "title": "Educatie tehnologica si aplicatii practice. Manual pentru clasa a VI-a",
+    "brand": "Daniela Vladut, Mihaela Basu, Ioana Corina Rotaru",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/465076",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=WpnmuXOORet8&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id465076.jpg",
+    "category": "manuale-scolare",
+    "price": "25,55 Lei",
+    "oldPrice": "35,00 Lei",
+    "discount": "27%"
+  },
+  {
+    "title": "Bacalaureat. Limba si literatura romana. Eseuri si subiecte rezolvate",
+    "brand": "Mihaela-Elena Patrascu, Gabriela-Madalina Nitulescu, Andreia Maria Demeter",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/469776",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=QNDOmKfupBc4&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id469776.jpg",
+    "category": "manuale-scolare",
+    "price": "31,98 Lei",
+    "oldPrice": "41,00 Lei",
+    "discount": "22%"
+  },
+  {
+    "title": "Condica de evidenta a activitatii didactice din educatia timpurie 2026-2027",
+    "brand": "Elena Ilie, Gabriela Berbeceanu, Smaranda Maria Cioflica",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/521749",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=gfmiH_06-qSq&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id521749.jpg",
+    "category": "manuale-scolare",
+    "price": "34,99 Lei"
+  },
+  {
+    "title": "Geografie. Manual pentru clasa a VI-a",
+    "brand": "Manuela Popescu, Marius Lungu, Ioan Marculet, Alina Chila",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/465143",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=sFxRgwBfESI9&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id465143.jpg",
+    "category": "manuale-scolare",
+    "price": "29,60 Lei",
+    "oldPrice": "37,00 Lei",
+    "discount": "20%"
+  },
+  {
+    "title": "Bacalaureat. Limba si literatura romana. Teste si sugestii de rezolvare. Clasa a XII-a",
+    "brand": "Adrian Romonti",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/428413",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=qh9tWySjTm0K&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id428413.jpg",
+    "category": "manuale-scolare",
+    "price": "43,04 Lei",
+    "oldPrice": "50,64 Lei",
+    "discount": "15%"
+  },
+  {
+    "title": "Kit Logico Primo, grupa mare, 5-6 ani",
+    "brand": "Editura Diana",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/521448",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Dx0rzm8yiPIJ&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id521448.jpg",
+    "category": "manuale-scolare",
+    "price": "123,25 Lei",
+    "oldPrice": "145,00 Lei",
+    "discount": "15%"
+  },
+  {
+    "title": "Literatura romana pentru elevi. Eseuri structurate. Volumul III. Dramaturgia. Editie revazuta si completata",
+    "brand": "Mariana Badea",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/522022",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=m85FxOQheKig&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id522022.jpg",
+    "category": "manuale-scolare",
+    "price": "62,17 Lei",
+    "oldPrice": "74,90 Lei",
+    "discount": "17%"
+  },
+  {
+    "title": "App store pentru micii informaticieni. Auxiliar pentru clasa a VI-a. Informatica si TIC",
+    "brand": "Carmen Diana Baican, Melinda Coriteac",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/341976",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=bF6_NrQe0L0b&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id341976.jpg",
+    "category": "manuale-scolare",
+    "price": "21,23 Lei",
+    "oldPrice": "33,00 Lei",
+    "discount": "36%"
+  },
+  {
+    "title": "Invatam sa scriem",
+    "brand": "Editura Kreativ",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/377862",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=qTZL5_8wwJyO&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id377862.jpg",
+    "category": "manuale-scolare",
+    "price": "20,10 Lei"
+  },
+  {
+    "title": "Atlas geografic pentru copii",
+    "brand": "Editura Prut International",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/97058",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=_S82VDvwIcum&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id97058.jpg",
+    "category": "manuale-scolare",
+    "price": "76,08 Lei",
+    "oldPrice": "95,10 Lei",
+    "discount": "20%"
+  },
+  {
+    "title": "Abecedar 6+",
+    "brand": "Petru Jelescu",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/298818",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=h1eZhjAPtvCj&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id298818.jpg",
+    "category": "manuale-scolare",
+    "price": "22,00 Lei"
+  },
+  {
+    "title": "Finante publice (editia a VI-a)",
+    "brand": "Iulian Vacarel, Florin Georgescu",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/25797",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=0TU9rgiWVdA4&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id25797.jpg",
+    "category": "manuale-scolare",
+    "price": "53,89 Lei",
+    "oldPrice": "63,40 Lei",
+    "discount": "15%"
+  },
+  {
+    "title": "Istorie. Caiet de lucru pentru clasa a VI-a",
+    "brand": "Claudia Draganoiu",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/478722",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Vo0TDz8_HLKf&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id478722.jpg",
+    "category": "manuale-scolare",
+    "price": "27,50 Lei"
+  },
+  {
+    "title": "Matematica. Caiet de lucru. Clasa a III-a",
+    "brand": "Cristina Mincu",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/439523",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=sl2o3MZ-yYQg&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id439523.jpg",
+    "category": "manuale-scolare",
+    "price": "15,44 Lei",
+    "oldPrice": "23,30 Lei",
+    "discount": "34%"
+  },
+  {
+    "title": "Comunicare in limba romana. Caiet de lucru pentru clasa a III-a",
+    "brand": "Ileana Leafu, Claudia Bancu, Ruxandra Helbig-Moia",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/392651",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ja7wYOgpMekk&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id392651.jpg",
+    "category": "manuale-scolare",
+    "price": "18,30 Lei",
+    "oldPrice": "20,10 Lei",
+    "discount": "9%"
+  },
+  {
+    "title": "App store pentru micii informaticieni:auxiliar pentru clasa a V-a",
+    "brand": "Carmen Diana Baican, Melinda Emilia Coriteac",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/307835",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ug_W1oFMTGDG&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id307835.jpg",
+    "category": "manuale-scolare",
+    "price": "21,23 Lei",
+    "oldPrice": "33,00 Lei",
+    "discount": "36%"
+  },
+  {
+    "title": "Anatomia, fiziologia si igiena omului",
+    "brand": "Constantin Kiritescu, A. Popovici Baznosanu",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/487522",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ngvBIIERinCt&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id487522.jpg",
+    "category": "manuale-scolare",
+    "price": "35,00 Lei"
+  },
+  {
+    "title": "Portofoliul meu de matematica. Clasa I",
+    "brand": "Andreea Barbu, Silvia Fota",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/464476",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=-eft7SoCktPW&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id464476.jpg",
+    "category": "manuale-scolare",
+    "price": "25,90 Lei"
+  },
+  {
+    "title": "Bacalaureat. Teste rezolvate la limba si literatura romana, profil uman",
+    "brand": "Cristina Simona Scurtu",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/395346",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=_X316ssmb4yi&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id395346.jpg",
+    "category": "manuale-scolare",
+    "price": "61,37 Lei",
+    "oldPrice": "72,20 Lei",
+    "discount": "15%"
+  },
+  {
+    "title": "Bacalaureat. Istorie. Repere teoretice. Teste si sugestii de rezolvare. Clasa a XII-a",
+    "brand": "Maria Mariana Gheorghe, Irina Ema Savuta, Aurel Constantin Soare",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/428412",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=LDSvazLVJgcf&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id428412.jpg",
+    "category": "manuale-scolare",
+    "price": "43,04 Lei",
+    "oldPrice": "50,64 Lei",
+    "discount": "15%"
   }
 ]

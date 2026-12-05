@@ -12698,16 +12698,6 @@
     "price": "45,90 Lei"
   },
   {
-    "title": "Puzzle 1000. Zori de zi la New York",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/joc/puzzle-1000-zori-de-zi-la-new-york/38175585",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=5b3c5566a&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/38176/38175585-1-small-1.jpg",
-    "category": "articole-scolare-jocuri",
-    "price": "54,90 Lei"
-  },
-  {
     "title": "Puzzle 359: Adventures of the Universe. Piese cu efect luminos",
     "brand": "libris.ro",
     "sourceSite": "libris.ro",
@@ -19698,16 +19688,6 @@
     "price": "119,99 Lei"
   },
   {
-    "title": "Joc de constructie: GraviTrax The Game Flow",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/joc/joc-de-constructie-gravitrax-the-game-flow/35550473",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=b21f8c299&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/35551/35550473-1-small-1.jpg",
-    "category": "articole-scolare-jocuri",
-    "price": "119,99 Lei"
-  },
-  {
     "title": "Joc: Cainii fericiti",
     "brand": "libris.ro",
     "sourceSite": "libris.ro",
@@ -24516,16 +24496,6 @@
     "image": "https://www.libris.ro/img/pozeprod/43998/43997359-1-small-1.jpg?ver=1759139768",
     "category": "articole-scolare-jocuri",
     "price": "89,00 Lei"
-  },
-  {
-    "title": "Minge hiperelastica: Waboba Moon Ball. Portocalie cu pete albastre",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/joc/minge-hiperelastica-waboba-moon-ball-portocalie-cu-pete-albastre/43997499",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=N4JkyTEm1jni&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/43998/43997499-1-small-1.jpg?ver=1758797216",
-    "category": "articole-scolare-jocuri",
-    "price": "39,99 Lei"
   },
   {
     "title": "Minge hiperelastica: Waboba Moon Ball. Albastra cu pete mov",
@@ -30728,16 +30698,6 @@
     "price": "103,44 Lei"
   },
   {
-    "title": "Creioane cerate. Pepe & friends",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/joc/creioane-cerate-pepe-friends/47014261",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=vtuczzjRFWSZ&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/47015/47014261-1-small-1.jpg?ver=1783684163",
-    "category": "articole-scolare-jocuri",
-    "price": "23,84 Lei"
-  },
-  {
     "title": "Placa interactiva: Masina de curse",
     "brand": "libris.ro",
     "sourceSite": "libris.ro",
@@ -35081,7 +35041,9 @@
     "image": "https://www.brickplanet.ro/continut/produse/0xxx/284/comparatoare/zoom/furgoneta-lego_1852.jpg",
     "category": "articole-scolare-jocuri",
     "productUrl": "https://www.brickplanet.ro/lego-city-furgoneta-lego-60500/",
-    "price": "159,99 Lei"
+    "price": "112,99 Lei",
+    "oldPrice": "159,99 Lei",
+    "discount": "29%"
   },
   {
     "title": "Omul Paianjen vs Mysterio: Daily Bugle",
@@ -35831,7 +35793,9 @@
     "image": "https://www.brickplanet.ro/continut/produse/3xxx/3101/comparatoare/zoom/offworld-sandcrawler-si-mudhorn_9734.jpg",
     "category": "articole-scolare-jocuri",
     "productUrl": "https://www.brickplanet.ro/lego-star-wars-offworld-sandcrawler-si-mudhorn-75453/",
-    "price": "1049,99 Lei"
+    "price": "849,99 Lei",
+    "oldPrice": "1049,99 Lei",
+    "discount": "19%"
   },
   {
     "title": "Boba Fett",
@@ -36392,16 +36356,6 @@
     "category": "articole-scolare-jocuri",
     "productUrl": "https://www.brickplanet.ro/lego-classic-placa-de-baza-alba-11026/",
     "price": "45,99 Lei"
-  },
-  {
-    "title": "Casca mandalorianului",
-    "brand": "LEGO",
-    "sourceSite": "brickplanet.ro",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=KnKzbNb8B67h&aff_code=676a7e7d9&campaign_unique=d374fe7ee",
-    "image": "https://www.brickplanet.ro/continut/produse/0xxx/723/comparatoare/zoom/casca-mandalorianului_5161.jpg",
-    "category": "articole-scolare-jocuri",
-    "productUrl": "https://www.brickplanet.ro/lego-star-wars-casca-mandalorianului-75328/",
-    "price": "369,99 Lei"
   },
   {
     "title": "Bugatti Bolide",
@@ -37155,7 +37109,9 @@
     "image": "https://www.brickplanet.ro/continut/produse/0xxx/531/comparatoare/zoom/masina-de-curse-moneygram-haas-f1-r-team-vf-24_3734.jpg",
     "category": "articole-scolare-jocuri",
     "productUrl": "https://www.brickplanet.ro/lego-speed-champions-masina-de-curse-moneygram-haas-f1-r-team-vf-24-77250/",
-    "price": "139,99 Lei"
+    "price": "112,99 Lei",
+    "oldPrice": "139,99 Lei",
+    "discount": "19%"
   },
   {
     "title": "Masina F1 Oracle Red Bull Racing RB20",
@@ -37235,9 +37191,9 @@
     "image": "https://www.brickplanet.ro/continut/produse/0xxx/515/comparatoare/zoom/restaurantul-durrr-burger_3601.jpg",
     "category": "articole-scolare-jocuri",
     "productUrl": "https://www.brickplanet.ro/lego-fortnite-restaurantul-durrr-burger-77076/",
-    "price": "252,99 Lei",
+    "price": "243,99 Lei",
     "oldPrice": "319,99 Lei",
-    "discount": "21%"
+    "discount": "24%"
   },
   {
     "title": "Privet Drive: Vizita matusii Marge",
@@ -37392,16 +37348,6 @@
     "price": "529,99 Lei"
   },
   {
-    "title": "Petrecerea de la castelul Elsei din Regatul de gheata",
-    "brand": "LEGO",
-    "sourceSite": "brickplanet.ro",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=T381zVDdNlJa&aff_code=676a7e7d9&campaign_unique=d374fe7ee",
-    "image": "https://www.brickplanet.ro/continut/produse/0xxx/491/comparatoare/zoom/petrecerea-de-la-castelul-elsei-din-regatul-de-gheata_3391.jpg",
-    "category": "articole-scolare-jocuri",
-    "productUrl": "https://www.brickplanet.ro/lego-duplo-petrecerea-de-la-castelul-elsei-din-regatul-de-gheata-10455/",
-    "price": "319,99 Lei"
-  },
-  {
     "title": "Dragonul gardian",
     "brand": "LEGO",
     "sourceSite": "brickplanet.ro",
@@ -37419,9 +37365,9 @@
     "image": "https://www.brickplanet.ro/continut/produse/0xxx/489/comparatoare/zoom/disney-pixar-luxo-jr_3373.jpg",
     "category": "articole-scolare-jocuri",
     "productUrl": "https://www.brickplanet.ro/lego-ideas-disney-pixar-luxo-jr-21357/",
-    "price": "292,99 Lei",
+    "price": "298,99 Lei",
     "oldPrice": "369,99 Lei",
-    "discount": "21%"
+    "discount": "19%"
   },
   {
     "title": "Robotul cavaler al focului",
@@ -38479,9 +38425,9 @@
     "image": "https://www.brickplanet.ro/continut/produse/0xxx/266/comparatoare/zoom/dragonul-vietii_1704.jpg",
     "category": "articole-scolare-jocuri",
     "productUrl": "https://www.brickplanet.ro/lego-ninjago-dragonul-vietii-71859/",
-    "price": "383,99 Lei",
+    "price": "359,99 Lei",
     "oldPrice": "529,99 Lei",
-    "discount": "28%"
+    "discount": "32%"
   },
   {
     "title": "Speeder-ul lui Cobb Vanth",
@@ -38905,9 +38851,9 @@
     "image": "https://www.brickplanet.ro/continut/produse/0xxx/190/comparatoare/zoom/lionel-messi-momente-importante-din-fotbal_1194.jpg",
     "category": "articole-scolare-jocuri",
     "productUrl": "https://www.brickplanet.ro/lego-editions-lionel-messi-momente-importante-din-fotbal-43011/",
-    "price": "133,99 Lei",
+    "price": "119,99 Lei",
     "oldPrice": "159,99 Lei",
-    "discount": "16%"
+    "discount": "25%"
   },
   {
     "title": "Cristiano Ronaldo – Momente importante din fotbal",
@@ -38939,9 +38885,9 @@
     "image": "https://www.brickplanet.ro/continut/produse/0xxx/186/comparatoare/zoom/cristiano-ronaldo-legenda-a-fotbalului_1161.jpg",
     "category": "articole-scolare-jocuri",
     "productUrl": "https://www.brickplanet.ro/lego-editions-cristiano-ronaldo-legenda-a-fotbalului-43016/",
-    "price": "331,99 Lei",
+    "price": "314,99 Lei",
     "oldPrice": "419,99 Lei",
-    "discount": "21%"
+    "discount": "25%"
   },
   {
     "title": "Casca lui Lewis Hamilton Scuderia Ferrari HP",
@@ -39101,9 +39047,9 @@
     "image": "https://www.brickplanet.ro/continut/produse/0xxx/169/comparatoare/zoom/statie-de-mobi-ghast_1036.jpg",
     "category": "articole-scolare-jocuri",
     "productUrl": "https://www.brickplanet.ro/lego-minecraft-statie-de-mobi-ghast-21597/",
-    "price": "417,99 Lei",
+    "price": "399,99 Lei",
     "oldPrice": "529,99 Lei",
-    "discount": "21%"
+    "discount": "25%"
   },
   {
     "title": "Pui de elefant pe cer",
@@ -39177,9 +39123,9 @@
     "image": "https://www.brickplanet.ro/continut/produse/0xxx/161/comparatoare/zoom/pua_982.jpg",
     "category": "articole-scolare-jocuri",
     "productUrl": "https://www.brickplanet.ro/lego-disney-pua-43292/",
-    "price": "291,99 Lei",
+    "price": "279,99 Lei",
     "oldPrice": "369,99 Lei",
-    "discount": "21%"
+    "discount": "24%"
   },
   {
     "title": "Confruntarea memorabila dintre Omul-Paianjen si Hulk",
@@ -39221,9 +39167,9 @@
     "image": "https://www.brickplanet.ro/continut/produse/0xxx/157/comparatoare/zoom/masina-dodge-charger-r-t-din-fast-and-furious_961.jpg",
     "category": "articole-scolare-jocuri",
     "productUrl": "https://www.brickplanet.ro/lego-technic-masina-dodge-charger-r-t-din-fast-and-furious-42231/",
-    "price": "655,99 Lei",
+    "price": "629,99 Lei",
     "oldPrice": "799,99 Lei",
-    "discount": "18%"
+    "discount": "21%"
   },
   {
     "title": "Toyota Supra MK4 din Furios si iute",
@@ -39257,9 +39203,9 @@
     "image": "https://www.brickplanet.ro/continut/produse/0xxx/154/comparatoare/zoom/castelul-lui-rapunzel_943.jpg",
     "category": "articole-scolare-jocuri",
     "productUrl": "https://www.brickplanet.ro/lego-disney-castelul-lui-rapunzel-43297/",
-    "price": "458,99 Lei",
+    "price": "399,99 Lei",
     "oldPrice": "529,99 Lei",
-    "discount": "13%"
+    "discount": "25%"
   },
   {
     "title": "Tomatohead",
@@ -39281,9 +39227,9 @@
     "image": "https://www.brickplanet.ro/continut/produse/0xxx/152/comparatoare/zoom/kakamora_931.jpg",
     "category": "articole-scolare-jocuri",
     "productUrl": "https://www.brickplanet.ro/lego-disney-kakamora-43293/",
-    "price": "181,99 Lei",
+    "price": "159,99 Lei",
     "oldPrice": "209,99 Lei",
-    "discount": "13%"
+    "discount": "24%"
   },
   {
     "title": "Barca nuntii regale a lui Ariel",
@@ -39327,9 +39273,9 @@
     "image": "https://www.brickplanet.ro/continut/produse/0xxx/144/comparatoare/zoom/roata-ferris-cu-bomboane-si-briose_871.jpg",
     "category": "articole-scolare-jocuri",
     "productUrl": "https://www.brickplanet.ro/lego-friends-roata-ferris-cu-bomboane-si-briose-42700/",
-    "price": "247,99 Lei",
+    "price": "229,99 Lei",
     "oldPrice": "319,99 Lei",
-    "discount": "23%"
+    "discount": "28%"
   },
   {
     "title": "Sticla de parfum cu flori decorativa",
@@ -39393,9 +39339,9 @@
     "image": "https://www.brickplanet.ro/continut/produse/0xxx/134/comparatoare/zoom/castelul-fermecat-al-lui-belle-si-al-bestiei_806.jpg",
     "category": "articole-scolare-jocuri",
     "productUrl": "https://www.brickplanet.ro/lego-disney-castelul-fermecat-al-lui-belle-si-al-bestiei-43289/",
-    "price": "181,99 Lei",
+    "price": "149,99 Lei",
     "oldPrice": "209,99 Lei",
-    "discount": "13%"
+    "discount": "29%"
   },
   {
     "title": "Experienta livrarii de pizza cu vehicule",
@@ -39437,9 +39383,9 @@
     "image": "https://www.brickplanet.ro/continut/produse/0xxx/130/comparatoare/zoom/padurea-descoperirilor-cu-animale-salbatice_775.jpg",
     "category": "articole-scolare-jocuri",
     "productUrl": "https://www.brickplanet.ro/lego-duplo-padurea-descoperirilor-cu-animale-salbatice-10480/",
-    "price": "324,99 Lei",
+    "price": "314,99 Lei",
     "oldPrice": "419,99 Lei",
-    "discount": "23%"
+    "discount": "25%"
   },
   {
     "title": "Sediul echipei lui Paienjenel",
@@ -39493,9 +39439,9 @@
     "image": "https://www.brickplanet.ro/continut/produse/0xxx/125/comparatoare/zoom/roata-ferris-emblematica_745.jpg",
     "category": "articole-scolare-jocuri",
     "productUrl": "https://www.brickplanet.ro/lego-creator-3in1-roata-ferris-emblematica-31389/",
-    "price": "371,99 Lei",
+    "price": "349,99 Lei",
     "oldPrice": "479,99 Lei",
-    "discount": "23%"
+    "discount": "27%"
   },
   {
     "title": "Supply Drop",
@@ -39505,9 +39451,9 @@
     "image": "https://www.brickplanet.ro/continut/produse/0xxx/124/comparatoare/zoom/supply-drop_739.jpg",
     "category": "articole-scolare-jocuri",
     "productUrl": "https://www.brickplanet.ro/lego-fortnite-supply-drop-77080/",
-    "price": "181,99 Lei",
+    "price": "159,99 Lei",
     "oldPrice": "209,99 Lei",
-    "discount": "13%"
+    "discount": "24%"
   },
   {
     "title": "Familia lui Blue din caramizi",
@@ -39551,9 +39497,9 @@
     "image": "https://www.brickplanet.ro/continut/produse/0xxx/119/comparatoare/zoom/x-1-ninja-charger-la-a-15-a-aniversare_706.jpg",
     "category": "articole-scolare-jocuri",
     "productUrl": "https://www.brickplanet.ro/lego-ninjago-x-1-ninja-charger-la-a-15-a-aniversare-71867/",
-    "price": "324,99 Lei",
+    "price": "314,99 Lei",
     "oldPrice": "419,99 Lei",
-    "discount": "23%"
+    "discount": "25%"
   },
   {
     "title": "Restaurant de lux cu Bingo",
@@ -39573,9 +39519,9 @@
     "image": "https://www.brickplanet.ro/continut/produse/0xxx/117/comparatoare/zoom/joc-de-construit-animale_695.jpg",
     "category": "articole-scolare-jocuri",
     "productUrl": "https://www.brickplanet.ro/lego-duplo-joc-de-construit-animale-10472/",
-    "price": "224,99 Lei",
+    "price": "199,99 Lei",
     "oldPrice": "264,99 Lei",
-    "discount": "15%"
+    "discount": "25%"
   },
   {
     "title": "Furgoneta de pizza",
@@ -39631,9 +39577,9 @@
     "image": "https://www.brickplanet.ro/continut/produse/0xxx/110/comparatoare/zoom/peanuts-casuta-lui-snoopy_645.jpg",
     "category": "articole-scolare-jocuri",
     "productUrl": "https://www.brickplanet.ro/lego-ideas-peanuts-casuta-lui-snoopy-21368/",
-    "price": "372,99 Lei",
+    "price": "329,99 Lei",
     "oldPrice": "419,99 Lei",
-    "discount": "11%"
+    "discount": "21%"
   },
   {
     "title": "Cabana primitoare in padure toamna",
@@ -39643,9 +39589,9 @@
     "image": "https://www.brickplanet.ro/continut/produse/0xxx/109/comparatoare/zoom/cabana-primitoare-in-padure-toamna_637.jpg",
     "category": "articole-scolare-jocuri",
     "productUrl": "https://www.brickplanet.ro/lego-friends-cabana-primitoare-in-padure-toamna-42705/",
-    "price": "409,99 Lei",
+    "price": "389,99 Lei",
     "oldPrice": "529,99 Lei",
-    "discount": "23%"
+    "discount": "26%"
   },
   {
     "title": "Cutia cu bijuterii a lui Jasmine",
@@ -39655,9 +39601,9 @@
     "image": "https://www.brickplanet.ro/continut/produse/0xxx/108/comparatoare/zoom/cutia-cu-bijuterii-a-lui-jasmine_631.jpg",
     "category": "articole-scolare-jocuri",
     "productUrl": "https://www.brickplanet.ro/lego-disney-cutia-cu-bijuterii-a-lui-jasmine-43295/",
-    "price": "229,99 Lei",
+    "price": "199,99 Lei",
     "oldPrice": "264,99 Lei",
-    "discount": "13%"
+    "discount": "25%"
   },
   {
     "title": "Masina Mitsubishi Eclipse din Fast and Furious",
@@ -39667,9 +39613,9 @@
     "image": "https://www.brickplanet.ro/continut/produse/0xxx/105/comparatoare/zoom/masina-mitsubishi-eclipse-din-fast-and-furious_611.jpg",
     "category": "articole-scolare-jocuri",
     "productUrl": "https://www.brickplanet.ro/lego-technic-masina-mitsubishi-eclipse-din-fast-and-furious-42229/",
-    "price": "275,99 Lei",
+    "price": "249,99 Lei",
     "oldPrice": "349,99 Lei",
-    "discount": "21%"
+    "discount": "29%"
   },
   {
     "title": "Urmarire cu Omul Paianjen si masina inchisorii",
@@ -39711,9 +39657,9 @@
     "image": "https://www.brickplanet.ro/continut/produse/0xxx/99/comparatoare/zoom/atacul-evocatorilor-asupra-satului_567.jpg",
     "category": "articole-scolare-jocuri",
     "productUrl": "https://www.brickplanet.ro/lego-minecraft-atacul-evocatorilor-asupra-satului-21596/",
-    "price": "378,99 Lei",
+    "price": "359,99 Lei",
     "oldPrice": "479,99 Lei",
-    "discount": "21%"
+    "discount": "25%"
   },
   {
     "title": "Spalatorie auto drive-thru",
@@ -39723,9 +39669,9 @@
     "image": "https://www.brickplanet.ro/continut/produse/0xxx/98/comparatoare/zoom/spalatorie-auto-drive-thru_558.jpg",
     "category": "articole-scolare-jocuri",
     "productUrl": "https://www.brickplanet.ro/lego-city-spalatorie-auto-drive-thru-60497/",
-    "price": "246,99 Lei",
+    "price": "219,99 Lei",
     "oldPrice": "289,99 Lei",
-    "discount": "15%"
+    "discount": "24%"
   },
   {
     "title": "Ciuperci de padure",
@@ -39747,9 +39693,9 @@
     "image": "https://www.brickplanet.ro/continut/produse/0xxx/95/comparatoare/zoom/corabie-de-pirati-emblematica_538.jpg",
     "category": "articole-scolare-jocuri",
     "productUrl": "https://www.brickplanet.ro/lego-creator-3in1-corabie-de-pirati-emblematica-31387/",
-    "price": "399,99 Lei",
+    "price": "389,99 Lei",
     "oldPrice": "529,99 Lei",
-    "discount": "25%"
+    "discount": "26%"
   },
   {
     "title": "Vehiculele transformabile ale lui Kai si Cole",
@@ -39759,9 +39705,9 @@
     "image": "https://www.brickplanet.ro/continut/produse/0xxx/94/comparatoare/zoom/vehiculele-transformabile-ale-lui-kai-si-cole_530.jpg",
     "category": "articole-scolare-jocuri",
     "productUrl": "https://www.brickplanet.ro/lego-ninjago-vehiculele-transformabile-ale-lui-kai-si-cole-71864/",
-    "price": "118,99 Lei",
+    "price": "112,99 Lei",
     "oldPrice": "159,99 Lei",
-    "discount": "26%"
+    "discount": "29%"
   },
   {
     "title": "Tren cu aburi vintage",
@@ -40183,9 +40129,9 @@
     "image": "https://www.brickplanet.ro/continut/produse/0xxx/379/comparatoare/zoom/calatoria-familiei-lui-blue-cu-masina-la-plaja_2543.jpg",
     "category": "articole-scolare-jocuri",
     "productUrl": "https://www.brickplanet.ro/lego-bluey-calatoria-familiei-lui-blue-cu-masina-la-plaja-11202/",
-    "price": "129,99 Lei",
+    "price": "111,99 Lei",
     "oldPrice": "159,99 Lei",
-    "discount": "19%"
+    "discount": "30%"
   },
   {
     "title": "Vehicule – Camioneta de politie",
@@ -40215,9 +40161,9 @@
     "image": "https://www.brickplanet.ro/continut/produse/0xxx/286/comparatoare/zoom/furgoneta-de-cartofi-prajiti_1867.jpg",
     "category": "articole-scolare-jocuri",
     "productUrl": "https://www.brickplanet.ro/lego-city-furgoneta-de-cartofi-prajiti-60488/",
-    "price": "69,99 Lei",
+    "price": "74,99 Lei",
     "oldPrice": "99,99 Lei",
-    "discount": "30%"
+    "discount": "25%"
   },
   {
     "title": "Ramuri de magnolie",
@@ -41950,16 +41896,6 @@
     "image": "https://www.libris.ro/img/pozeprod/28553/28552412-1-small-1.jpg",
     "category": "articole-scolare-jocuri",
     "price": "33,00 Lei"
-  },
-  {
-    "title": "Carti de memorie: Zane",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/carte/carti-de-memorie-zane/10749684",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=JEABu3Eq5mI4&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/10750/10749684-1-small-1.jpg",
-    "category": "articole-scolare-jocuri",
-    "price": "54,00 Lei"
   },
   {
     "title": "Carti de memorie: Animale salbatice",
@@ -72957,7 +72893,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=PassXWSUDzQ1&aff_code=676a7e7d9&campaign_unique=d374fe7ee",
     "image": "https://www.brickplanet.ro/continut/produse/0xxx/403/comparatoare/zoom/distractie-la-locul-de-joaca-cu-blue-si-chloe_2751.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "99,99 Lei"
+    "price": "83,99 Lei",
+    "oldPrice": "99,99 Lei",
+    "discount": "16%"
   },
   {
     "title": "Orasul iubirii",
@@ -89531,7 +89469,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=15efffaa5&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id389934.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "77,60 Lei"
+    "price": "62,08 Lei",
+    "oldPrice": "77,60 Lei",
+    "discount": "20%"
   },
   {
     "title": "BrainBox - Descopera Romania",
@@ -89653,9 +89593,7 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=3ad78f8c9&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id416537.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "123,68 Lei",
-    "oldPrice": "164,90 Lei",
-    "discount": "25%"
+    "price": "164,90 Lei"
   },
   {
     "title": "Joc corpuri geometrice",
@@ -89747,9 +89685,7 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=acSbgezTN1mS&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id467555.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "74,93 Lei",
-    "oldPrice": "99,90 Lei",
-    "discount": "25%"
+    "price": "99,90 Lei"
   },
   {
     "title": "Joc pentru adulti Alias. Tarziu in noapte. Cuvinte care te starnesc",
@@ -89890,7 +89826,7 @@
     "brand": "librarie.net",
     "sourceSite": "librarie.net",
     "productUrl": "https://www.librarie.net/p/492862",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=N59QJyxbWcmA&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=kvMYURKHQT6I&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id492862.jpg",
     "category": "articole-scolare-jocuri",
     "price": "110,89 Lei",
@@ -90017,7 +89953,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=SX-CI5d9Yqvu&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id454665.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "76,00 Lei"
+    "price": "60,80 Lei",
+    "oldPrice": "76,00 Lei",
+    "discount": "20%"
   },
   {
     "title": "Joc educativ BrainBox - Matematica pentru cei mici",
@@ -90047,9 +89985,7 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=UJDLrZ36ulN2&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id482120.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "12,81 Lei",
-    "oldPrice": "16,64 Lei",
-    "discount": "23%"
+    "price": "16,64 Lei"
   },
   {
     "title": "Brainbox - Sa invatam Engleza",
@@ -90090,7 +90026,7 @@
     "brand": "librarie.net",
     "sourceSite": "librarie.net",
     "productUrl": "https://www.librarie.net/p/400623",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=PFo1ly3430t4&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=CDivu5NBCNyF&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id400623.jpg",
     "category": "articole-scolare-jocuri",
     "price": "35,00 Lei"
@@ -90282,7 +90218,7 @@
     "brand": "librarie.net",
     "sourceSite": "librarie.net",
     "productUrl": "https://www.librarie.net/p/512900",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=fQwkyvBWp8jT&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=tRPpvyrMoOW_&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id512900.jpg",
     "category": "articole-scolare-jocuri",
     "price": "19,81 Lei",
@@ -90338,7 +90274,7 @@
     "brand": "librarie.net",
     "sourceSite": "librarie.net",
     "productUrl": "https://www.librarie.net/p/516818",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=4MmhF6TwdKMA&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Ni_M5doDnWSc&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id516818.jpg",
     "category": "articole-scolare-jocuri",
     "price": "107,12 Lei",
@@ -90362,7 +90298,7 @@
     "brand": "librarie.net",
     "sourceSite": "librarie.net",
     "productUrl": "https://www.librarie.net/p/174395",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=bFidFsfbDJPg&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=OtNn4b2e27hI&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id174395.jpg",
     "category": "articole-scolare-jocuri",
     "price": "98,18 Lei",
@@ -90508,7 +90444,7 @@
     "brand": "librarie.net",
     "sourceSite": "librarie.net",
     "productUrl": "https://www.librarie.net/p/50750",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=8hIUE92V_Gaz&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=hPSlB54i4Uv-&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id50750.jpg",
     "category": "articole-scolare-jocuri",
     "price": "28,80 Lei"
@@ -90540,10 +90476,12 @@
     "brand": "librarie.net",
     "sourceSite": "librarie.net",
     "productUrl": "https://www.librarie.net/p/493336",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=hYZ4PqPB2shs&aff_code=676a7e7d9&campaign_unique=da1148931",
-    "image": "https://www.librarie.net/coperti2/4/9/3/3/3/6/300x300.jpg",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=7Smhfps0_WN0&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id493336.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "18,54 Lei"
+    "price": "18,54 Lei",
+    "oldPrice": "20,60 Lei",
+    "discount": "10%"
   },
   {
     "title": "Majorette Masinuta metalica Dacia 1300 raliu, rosu, scara 1:64",
@@ -90908,7 +90846,7 @@
     "brand": "librarie.net",
     "sourceSite": "librarie.net",
     "productUrl": "https://www.librarie.net/p/108349",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=z3pmmI5GG0jO&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=vzdeqzIyk_2w&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id108349.jpg",
     "category": "articole-scolare-jocuri",
     "price": "96,75 Lei"
@@ -90938,7 +90876,7 @@
     "brand": "librarie.net",
     "sourceSite": "librarie.net",
     "productUrl": "https://www.librarie.net/p/502961",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Frw4KmWQIQlN&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=vXE97pd_whSw&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id502961.jpg",
     "category": "articole-scolare-jocuri",
     "price": "25,20 Lei"
@@ -90984,7 +90922,7 @@
     "brand": "librarie.net",
     "sourceSite": "librarie.net",
     "productUrl": "https://www.librarie.net/p/520697",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=MQe2WLMQhJhN&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=t4gMyyOUFcMO&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id520697.jpg",
     "category": "articole-scolare-jocuri",
     "price": "129,90 Lei"
@@ -90995,9 +90933,11 @@
     "sourceSite": "librarie.net",
     "productUrl": "https://www.librarie.net/p/396396",
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=jKWK8_kSN1jv&aff_code=676a7e7d9&campaign_unique=da1148931",
-    "image": "https://www.librarie.net/coperti2/3/9/6/3/9/6/300x300.jpg",
+    "image": "https://www.librarie.net/coperta/id396396.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "71,77 Lei"
+    "price": "71,77 Lei",
+    "oldPrice": "84,44 Lei",
+    "discount": "15%"
   },
   {
     "title": "LEGO Pokemon - Premier Ball - 30729",
@@ -91263,7 +91203,7 @@
     "sourceSite": "librarie.net",
     "productUrl": "https://www.librarie.net/p/81621",
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Zl6GCgIhiL7j&aff_code=676a7e7d9&campaign_unique=da1148931",
-    "image": "https://www.librarie.net/coperti2/8/1/6/2/1/300x300.jpg",
+    "image": "https://www.librarie.net/coperta/id81621.jpg",
     "category": "articole-scolare-jocuri",
     "price": "46,60 Lei"
   },
@@ -91376,10 +91316,12 @@
     "brand": "librarie.net",
     "sourceSite": "librarie.net",
     "productUrl": "https://www.librarie.net/p/414990",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=pJFB7o8WTX_z&aff_code=676a7e7d9&campaign_unique=da1148931",
-    "image": "https://www.librarie.net/coperti2/4/1/4/9/9/0/300x300.jpg",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=aiP74B-ihbPk&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id414990.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "98,91 Lei"
+    "price": "98,91 Lei",
+    "oldPrice": "109,90 Lei",
+    "discount": "10%"
   },
   {
     "title": "Joc LEGO Ninjago Destiny's Bounty Adventures, limba romana",
@@ -91493,9 +91435,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=LS8RVwMA0ycr&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id409565.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "48,45 Lei",
+    "price": "50,16 Lei",
     "oldPrice": "57,00 Lei",
-    "discount": "15%"
+    "discount": "12%"
   },
   {
     "title": "Joc Smart Games, Cube Puzzler - Go",
@@ -91792,7 +91734,7 @@
     "brand": "librarie.net",
     "sourceSite": "librarie.net",
     "productUrl": "https://www.librarie.net/p/316681",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=GlcMU8-qe-Gv&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=xr7iaY4v9gdp&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id316681.jpg",
     "category": "articole-scolare-jocuri",
     "price": "25,76 Lei",
@@ -91881,9 +91823,7 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ILA4bm-5M_XE&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id396509.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "17,88 Lei",
-    "oldPrice": "59,60 Lei",
-    "discount": "70%"
+    "price": "59,60 Lei"
   },
   {
     "title": "Telescop mare 20x30x40",
@@ -91955,9 +91895,7 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=BmvefFoWatQJ&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id119310.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "127,49 Lei",
-    "oldPrice": "169,99 Lei",
-    "discount": "25%"
+    "price": "169,99 Lei"
   },
   {
     "title": "Puzzle Masina de Politie 120 piese",
@@ -92595,9 +92533,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=PFfYJ05IN7jY&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id478136.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "67,20 Lei",
+    "price": "71,40 Lei",
     "oldPrice": "84,00 Lei",
-    "discount": "20%"
+    "discount": "15%"
   },
   {
     "title": "Sarpe Boa Smarald de copac",
@@ -98461,9 +98399,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=f393a3c09&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id431038.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "30,60 Lei",
+    "price": "31,68 Lei",
     "oldPrice": "36,00 Lei",
-    "discount": "15%"
+    "discount": "12%"
   },
   {
     "title": "Papusica Bebe cu sistem Hopa-Mitica",
@@ -98847,9 +98785,7 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=lC-bp7sD87Pi&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id517094.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "97,49 Lei",
-    "oldPrice": "129,99 Lei",
-    "discount": "25%"
+    "price": "129,99 Lei"
   },
   {
     "title": "LEGO Friends - Petrecere de ziua de nastere a pisicii si casuta în copac - 42666",
@@ -98921,9 +98857,7 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=XZZ4bI-lms--&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id491598.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "69,90 Lei",
-    "oldPrice": "116,50 Lei",
-    "discount": "40%"
+    "price": "116,50 Lei"
   },
   {
     "title": "Sofia",
@@ -99008,7 +98942,7 @@
     "brand": "Momki",
     "sourceSite": "librarie.net",
     "productUrl": "https://www.librarie.net/p/493320",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=uYT2Os-E1u9p&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=szlX3dzKBoV2&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id493320.jpg",
     "category": "articole-scolare-jocuri",
     "price": "64,00 Lei"
@@ -99072,7 +99006,7 @@
     "brand": "Albi",
     "sourceSite": "librarie.net",
     "productUrl": "https://www.librarie.net/p/518484",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ON8Eyx864dy9&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=chA3b7LyQA5-&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id518484.jpg",
     "category": "articole-scolare-jocuri",
     "price": "350,91 Lei",
@@ -99451,9 +99385,7 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=IuSjWrAGBev4&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id496178.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "279,87 Lei",
-    "oldPrice": "319,00 Lei",
-    "discount": "12%"
+    "price": "319,00 Lei"
   },
   {
     "title": "Personality game. Provocari din viata ta",
@@ -99551,9 +99483,7 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=mEHCUP0vTYlG&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id418281.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "12,84 Lei",
-    "oldPrice": "15,10 Lei",
-    "discount": "15%"
+    "price": "15,10 Lei"
   },
   {
     "title": "Joc Scrabblino Magnetic",
@@ -100220,10 +100150,10 @@
     "brand": "LEGO",
     "sourceSite": "librarie.net",
     "productUrl": "https://www.librarie.net/p/512889",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=8i61mHQ0Vmhh&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=kXK3076tNeSv&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id512889.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "99,00 Lei"
+    "price": "109,99 Lei"
   },
   {
     "title": "LEGO Technic - Utilaj de tăiat și stivuit copaci John Deere 1470H - 42218",
@@ -100491,9 +100421,7 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=dF6kfV2AA5ai&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id524683.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "16,99 Lei",
-    "oldPrice": "19,99 Lei",
-    "discount": "15%"
+    "price": "19,99 Lei"
   },
   {
     "title": "LEGO Classic - Alimente creative - 11039",
@@ -100587,9 +100515,7 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=pXeLQGYsNRUV&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id512894.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "118,99 Lei",
-    "oldPrice": "139,00 Lei",
-    "discount": "14%"
+    "price": "139,00 Lei"
   },
   {
     "title": "LEGO Speed Champions -  Ferrari 499P - 77261",
@@ -100776,7 +100702,7 @@
     "brand": "LEGO",
     "sourceSite": "librarie.net",
     "productUrl": "https://www.librarie.net/p/524607",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=umTyKN9JyTdU&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=bN8gz6Txtg10&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id524607.jpg",
     "category": "articole-scolare-jocuri",
     "price": "19,53 Lei",
@@ -101485,9 +101411,7 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=jpkGwEfX7QAh&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id381902.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "71,82 Lei",
-    "oldPrice": "89,77 Lei",
-    "discount": "20%"
+    "price": "89,77 Lei"
   },
   {
     "title": "Jucarie de plus Kawaii Kuties - Pinguin, 12.5 cm, cu clema de agatat",
@@ -101775,9 +101699,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=DdHRBY-cGWSP&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id233912.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "79,20 Lei",
+    "price": "84,15 Lei",
     "oldPrice": "99,00 Lei",
-    "discount": "20%"
+    "discount": "15%"
   },
   {
     "title": "Tub Galapagos",
@@ -101787,9 +101711,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=J37-LQhZzpG9&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id235727.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "79,20 Lei",
+    "price": "84,15 Lei",
     "oldPrice": "99,00 Lei",
-    "discount": "20%"
+    "discount": "15%"
   },
   {
     "title": "Puzzle 35 piese - Alba ca Zapada si cei sapte pitici",
@@ -102129,9 +102053,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ii3qaj21Rs9s&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id379303.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "57,59 Lei",
+    "price": "61,19 Lei",
     "oldPrice": "71,99 Lei",
-    "discount": "20%"
+    "discount": "15%"
   },
   {
     "title": "Animale domestice: Loto",
@@ -102342,7 +102266,7 @@
     "brand": "Piccolino",
     "sourceSite": "librarie.net",
     "productUrl": "https://www.librarie.net/p/415966",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=HMEaeoaZ4kj8&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=-UYL2DMl0YVh&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id415966.jpg",
     "category": "articole-scolare-jocuri",
     "price": "30,64 Lei",
@@ -102605,21 +102529,21 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=0LjTcG1hPyUI&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id460467.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "118,40 Lei",
+    "price": "125,80 Lei",
     "oldPrice": "148,00 Lei",
-    "discount": "20%"
+    "discount": "15%"
   },
   {
     "title": "Tub Animale din desert",
     "brand": "Safari",
     "sourceSite": "librarie.net",
     "productUrl": "https://www.librarie.net/p/460503",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=uv0aXh-E4dt_&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=_C1xRpw2T6H5&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id460503.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "62,64 Lei",
+    "price": "66,56 Lei",
     "oldPrice": "78,30 Lei",
-    "discount": "20%"
+    "discount": "15%"
   },
   {
     "title": "Joc Smart Games, Plug & Play Ball",
@@ -102857,9 +102781,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=0-rsKQbClcOP&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id478133.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "9,76 Lei",
+    "price": "10,37 Lei",
     "oldPrice": "12,20 Lei",
-    "discount": "20%"
+    "discount": "15%"
   },
   {
     "title": "Masinuta de colectie in cutie transparenta, 6,5 cm (diverse modele)",
@@ -102869,9 +102793,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=fF8NHd7UqsVU&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id478134.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "19,52 Lei",
+    "price": "20,74 Lei",
     "oldPrice": "24,40 Lei",
-    "discount": "20%"
+    "discount": "15%"
   },
   {
     "title": "LEGO Colectia Botanica - Crizantema LEGO - 10368",
@@ -103118,7 +103042,7 @@
     "brand": "LEGO",
     "sourceSite": "librarie.net",
     "productUrl": "https://www.librarie.net/p/485096",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=1lEdM6Et34p8&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=LZufUJallsKx&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id485096.jpg",
     "category": "articole-scolare-jocuri",
     "price": "42,49 Lei",
@@ -103224,7 +103148,7 @@
     "brand": "Troetsch Verlag",
     "sourceSite": "librarie.net",
     "productUrl": "https://www.librarie.net/p/488647",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ltGoVKVW_Bzq&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=xZRdod70HntQ&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id488647.jpg",
     "category": "articole-scolare-jocuri",
     "price": "42,14 Lei",
@@ -103491,9 +103415,7 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=mJB9Q0Bx-Lx-&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id496249.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "84,99 Lei",
-    "oldPrice": "100,00 Lei",
-    "discount": "15%"
+    "price": "100,00 Lei"
   },
   {
     "title": "Patrula Catelusilor Mini Vehicul de Salvare Chase",
@@ -103868,7 +103790,7 @@
     "brand": "LEGO",
     "sourceSite": "librarie.net",
     "productUrl": "https://www.librarie.net/p/510109",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=2jYsR31DO2_C&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=VPRV4NyZhyOn&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id510109.jpg",
     "category": "articole-scolare-jocuri",
     "price": "43,41 Lei",
@@ -103962,7 +103884,7 @@
     "brand": "Noriel",
     "sourceSite": "librarie.net",
     "productUrl": "https://www.librarie.net/p/511969",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=rqZ3mFHbYJoV&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Zo1RuwYKxAkA&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id511969.jpg",
     "category": "articole-scolare-jocuri",
     "price": "68,49 Lei",
@@ -104094,7 +104016,7 @@
     "brand": "Magic Tim",
     "sourceSite": "librarie.net",
     "productUrl": "https://www.librarie.net/p/520687",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=1wBKrlFpvpvJ&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=9zEphJ7f-tWN&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id520687.jpg",
     "category": "articole-scolare-jocuri",
     "price": "139,90 Lei"
@@ -104131,9 +104053,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=I-d5oWAN1Q9J&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id522394.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "36,00 Lei",
+    "price": "38,25 Lei",
     "oldPrice": "45,00 Lei",
-    "discount": "20%"
+    "discount": "15%"
   },
   {
     "title": "Memo Zoo",
@@ -104143,9 +104065,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=UoguOyzn38fV&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id522396.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "36,00 Lei",
+    "price": "38,25 Lei",
     "oldPrice": "45,00 Lei",
-    "discount": "20%"
+    "discount": "15%"
   },
   {
     "title": "Puzzle junior Ferma",
@@ -104155,9 +104077,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=TbUy30RhAjFq&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id522397.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "36,00 Lei",
+    "price": "38,25 Lei",
     "oldPrice": "45,00 Lei",
-    "discount": "20%"
+    "discount": "15%"
   },
   {
     "title": "Loto Ferma",
@@ -104167,9 +104089,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=7SjbctKyIsDx&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id522399.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "38,40 Lei",
+    "price": "40,80 Lei",
     "oldPrice": "48,00 Lei",
-    "discount": "20%"
+    "discount": "15%"
   },
   {
     "title": "Loto Zoo",
@@ -104179,9 +104101,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=zfFFRXVbEM4z&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id522401.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "38,40 Lei",
+    "price": "40,80 Lei",
     "oldPrice": "48,00 Lei",
-    "discount": "20%"
+    "discount": "15%"
   },
   {
     "title": "Joc de logica By the Book, FoxMind",
@@ -104215,9 +104137,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=owXVRcIJ1Wrx&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id523432.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "79,20 Lei",
+    "price": "84,15 Lei",
     "oldPrice": "99,00 Lei",
-    "discount": "20%"
+    "discount": "15%"
   },
   {
     "title": "Aventura de Craciun",
@@ -104425,9 +104347,7 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=VN_Kaje4B3N2&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id523374.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "121,16 Lei",
-    "oldPrice": "142,54 Lei",
-    "discount": "15%"
+    "price": "142,54 Lei"
   },
   {
     "title": "Raspundel Istetel, carte interactiva Povesti de noapte buna",
@@ -107947,9 +107867,7 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=dAO6jyGLr9uH&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id52505.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "34,46 Lei",
-    "oldPrice": "39,30 Lei",
-    "discount": "12%"
+    "price": "39,30 Lei"
   },
   {
     "title": "Puzzle 100 piese - Ursul pacalit de vulpe",
@@ -108249,9 +108167,7 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=zUEmSoNxV7sf&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id509811.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "67,43 Lei",
-    "oldPrice": "89,90 Lei",
-    "discount": "25%"
+    "price": "89,90 Lei"
   },
   {
     "title": "Joc Smart Games, Plug & Play Puzzler",
@@ -109101,9 +109017,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Q6Gkk8anRwjx&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id403477.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "72,00 Lei",
+    "price": "76,50 Lei",
     "oldPrice": "90,00 Lei",
-    "discount": "20%"
+    "discount": "15%"
   },
   {
     "title": "Joc educativ Agerino Sa descoperim Romania: Invatarea geografiei",
@@ -109181,9 +109097,7 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=OAVXtU-QRl7-&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id514762.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "8,50 Lei",
-    "oldPrice": "10,00 Lei",
-    "discount": "15%"
+    "price": "10,00 Lei"
   },
   {
     "title": "Mamut lanos",
@@ -109605,9 +109519,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=v4Lqpf3dqLLm&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id469813.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "76,80 Lei",
+    "price": "81,60 Lei",
     "oldPrice": "96,00 Lei",
-    "discount": "20%"
+    "discount": "15%"
   },
   {
     "title": "Joc The Mind. Conectati-va mintile!",
@@ -109629,9 +109543,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=VCLOeZ91GdLq&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id469684.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "74,40 Lei",
+    "price": "79,05 Lei",
     "oldPrice": "93,00 Lei",
-    "discount": "20%"
+    "discount": "15%"
   },
   {
     "title": "10 Metal Puzzles Set Blue",
@@ -109641,9 +109555,7 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=PEDjC5JC3QLT&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id352790.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "38,03 Lei",
-    "oldPrice": "50,70 Lei",
-    "discount": "25%"
+    "price": "50,70 Lei"
   },
   {
     "title": "Operatiunea: Adevarul",
@@ -109847,9 +109759,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=LykfPgP3qLTh&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id469821.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "43,20 Lei",
+    "price": "45,90 Lei",
     "oldPrice": "54,00 Lei",
-    "discount": "20%"
+    "discount": "15%"
   },
   {
     "title": "Catelus de plus interactiv Max - prietenul tau cel mai bun",
@@ -109959,9 +109871,7 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=NPqfPcmAaTGj&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id208853.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "44,99 Lei",
-    "oldPrice": "59,99 Lei",
-    "discount": "25%"
+    "price": "59,99 Lei"
   },
   {
     "title": "Pisici vs Castraveti. Joc de societate (limba romana)",
@@ -109981,9 +109891,7 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=m1nq79fYGjrM&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id176989.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "53,92 Lei",
-    "oldPrice": "67,40 Lei",
-    "discount": "20%"
+    "price": "67,40 Lei"
   },
   {
     "title": "Laboratorul de chimie - 150 de experimente",
@@ -110189,9 +110097,7 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=a3tIb1SzY8m0&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id471437.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "68,39 Lei",
-    "oldPrice": "101,60 Lei",
-    "discount": "33%"
+    "price": "101,60 Lei"
   },
   {
     "title": "LEGO Harry Potter - Dobby, spiridușul liber - 76469",
@@ -110235,7 +110141,7 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=F1isb3OY-KvS&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id347204.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "32,99 Lei"
+    "price": "41,89 Lei"
   },
   {
     "title": "LEGO DUPLO - Rampe creative cu vehicule 3 în 1 - 10478",
@@ -110299,9 +110205,7 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=R63Ft2jxIc29&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id518020.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "72,44 Lei",
-    "oldPrice": "85,22 Lei",
-    "discount": "15%"
+    "price": "85,22 Lei"
   },
   {
     "title": "Minge hiper saritoare, cu sistem de prindere. Waboba Bounceback Gradient, culori asortate",
@@ -110399,9 +110303,7 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=pXm_6cr6IlUS&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id483336.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "81,75 Lei",
-    "oldPrice": "109,00 Lei",
-    "discount": "25%"
+    "price": "109,00 Lei"
   },
   {
     "title": "Experimentele micului geniu - Microscop Mini",
@@ -110457,9 +110359,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=5g1D-rbAPesI&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id409654.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "19,52 Lei",
+    "price": "20,74 Lei",
     "oldPrice": "24,40 Lei",
-    "discount": "20%"
+    "discount": "15%"
   },
   {
     "title": "Joc de societate Armadillo",
@@ -110517,9 +110419,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=0qryzu-ahj-e&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id469852.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "31,76 Lei",
+    "price": "33,75 Lei",
     "oldPrice": "39,70 Lei",
-    "discount": "20%"
+    "discount": "15%"
   },
   {
     "title": "Puzzle 1000 piese Castelul Corvinilor",
@@ -110653,8 +110555,8 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=PrGqRR9h53Je&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id352523.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "59,50 Lei",
-    "oldPrice": "66,10 Lei",
+    "price": "62,99 Lei",
+    "oldPrice": "69,99 Lei",
     "discount": "10%"
   },
   {
@@ -110687,9 +110589,7 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=65o6GGZ6pDGv&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id407655.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "63,68 Lei",
-    "oldPrice": "84,90 Lei",
-    "discount": "25%"
+    "price": "84,90 Lei"
   },
   {
     "title": "Puzzle 3D, Cotor de carte, Book Nook DIY, Sakura Densya, RoLife, 340 piese",
@@ -111167,9 +111067,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=mHabFCni94qh&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id460572.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "69,59 Lei",
+    "price": "73,94 Lei",
     "oldPrice": "86,99 Lei",
-    "discount": "20%"
+    "discount": "15%"
   },
   {
     "title": "Tub Continentul Australian",
@@ -111179,9 +111079,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=dKY3RhdNcRtl&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id481592.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "74,40 Lei",
+    "price": "79,05 Lei",
     "oldPrice": "93,00 Lei",
-    "discount": "20%"
+    "discount": "15%"
   },
   {
     "title": "Joc de societate Zauberzwerg  (Piticul Magic)",
@@ -111235,9 +111135,7 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=HQWof1R3wegv&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id485097.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "72,85 Lei",
-    "oldPrice": "100,00 Lei",
-    "discount": "27%"
+    "price": "100,00 Lei"
   },
   {
     "title": "King Louie",
@@ -111257,9 +111155,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=78mvoFMWl1GU&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id403358.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "72,00 Lei",
+    "price": "76,50 Lei",
     "oldPrice": "90,00 Lei",
-    "discount": "20%"
+    "discount": "15%"
   },
   {
     "title": "Puzzle 1000 piese Manastirea Voronet",
@@ -111303,9 +111201,7 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=V4Qb71jiXmGb&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id400622.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "26,25 Lei",
-    "oldPrice": "35,00 Lei",
-    "discount": "25%"
+    "price": "35,00 Lei"
   },
   {
     "title": "Escape Room Extensie Mister in Parcul de Distractii",
@@ -111457,9 +111353,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=FwiQrLkdYcl1&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id460553.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "26,88 Lei",
+    "price": "28,56 Lei",
     "oldPrice": "33,60 Lei",
-    "discount": "20%"
+    "discount": "15%"
   },
   {
     "title": "Joc educativ Agerino, Numerele. Asocierea numerelor si cantitatilor",
@@ -111561,9 +111457,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=CVz3uSZMG3NM&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id240968.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "26,40 Lei",
+    "price": "28,05 Lei",
     "oldPrice": "33,00 Lei",
-    "discount": "20%"
+    "discount": "15%"
   },
   {
     "title": "Puzzle 1000 piese - Imagini din Romania: Manastirea Curtea de Arges",
@@ -111627,8 +111523,8 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=a3loOzIhoAT3&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id352317.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "59,50 Lei",
-    "oldPrice": "66,10 Lei",
+    "price": "62,99 Lei",
+    "oldPrice": "69,99 Lei",
     "discount": "10%"
   },
   {
@@ -111659,8 +111555,8 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=LXI7gWLyQPed&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id352294.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "59,50 Lei",
-    "oldPrice": "66,10 Lei",
+    "price": "62,99 Lei",
+    "oldPrice": "69,99 Lei",
     "discount": "10%"
   },
   {
@@ -111671,8 +111567,8 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=1Jsd5Hw7L-qq&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id352311.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "59,50 Lei",
-    "oldPrice": "66,10 Lei",
+    "price": "62,99 Lei",
+    "oldPrice": "69,99 Lei",
     "discount": "10%"
   },
   {
@@ -111683,8 +111579,8 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ek2Mreb_WE8L&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id352522.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "59,50 Lei",
-    "oldPrice": "66,10 Lei",
+    "price": "62,99 Lei",
+    "oldPrice": "69,99 Lei",
     "discount": "10%"
   },
   {
@@ -112045,9 +111941,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=hkLuGggsIMBd&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id409634.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "33,60 Lei",
+    "price": "35,70 Lei",
     "oldPrice": "42,00 Lei",
-    "discount": "20%"
+    "discount": "15%"
   },
   {
     "title": "Puzzle 1000 piese Bon Voyage!",
@@ -112261,9 +112157,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=0OF7lipnBqGM&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id512602.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "19,19 Lei",
+    "price": "20,39 Lei",
     "oldPrice": "23,99 Lei",
-    "discount": "20%"
+    "discount": "15%"
   },
   {
     "title": "Turnul Instabil Clasic, joc de petrecere - TIKKA",
@@ -112339,9 +112235,7 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=zhQ7bu4PZCMz&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id352530.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "52,88 Lei",
-    "oldPrice": "66,10 Lei",
-    "discount": "20%"
+    "price": "66,10 Lei"
   },
   {
     "title": "Zoo Run",
@@ -112397,9 +112291,7 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=002ElGvO72Mm&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id488690.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "104,29 Lei",
-    "oldPrice": "140,00 Lei",
-    "discount": "26%"
+    "price": "140,00 Lei"
   },
   {
     "title": "Figurina Arici",
@@ -112433,9 +112325,7 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=R7V0fcgEphmY&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id499142.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "44,99 Lei",
-    "oldPrice": "59,99 Lei",
-    "discount": "25%"
+    "price": "59,99 Lei"
   },
   {
     "title": "Puzzle Clementoni Grecia: Santorini 1000 piese Compact",
@@ -112445,9 +112335,7 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Xui_jMZneuEI&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id500943.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "46,12 Lei",
-    "oldPrice": "59,00 Lei",
-    "discount": "22%"
+    "price": "59,00 Lei"
   },
   {
     "title": "Puzzle Clementoni Stumble Guys: Cleopatra 180 piese",
@@ -112457,9 +112345,7 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=w_a_Te89GuUn&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id501019.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "37,01 Lei",
-    "oldPrice": "47,00 Lei",
-    "discount": "21%"
+    "price": "47,00 Lei"
   },
   {
     "title": "Toma Pan - Joc pentru dezvoltarea vocabularului",
@@ -112479,9 +112365,7 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=1xHDsa54BGeD&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id511901.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "39,40 Lei",
-    "oldPrice": "56,28 Lei",
-    "discount": "30%"
+    "price": "56,28 Lei"
   },
   {
     "title": "LEGO City - Taxi galben - 60487",
@@ -112491,9 +112375,7 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=CShKnvFU0Md0&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id512885.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "65,52 Lei",
-    "oldPrice": "76,00 Lei",
-    "discount": "14%"
+    "price": "76,00 Lei"
   },
   {
     "title": "Zornaitoare colorata",
@@ -112567,9 +112449,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=b45Gjgb9hyrF&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id484098.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "41,00 Lei",
+    "price": "46,71 Lei",
     "oldPrice": "51,90 Lei",
-    "discount": "21%"
+    "discount": "10%"
   },
   {
     "title": "Rat a tat Cat. Joc de carti educativ cu pisici si soricei, pentru copii (limba romana)",
@@ -112808,16 +112690,6 @@
     "price": "120,00 Lei"
   },
   {
-    "title": "Joc: Alias junior",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/joc/joc-alias-junior/28594370",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=KR3bp1QGGHzI&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/28595/28594370-1-small-1.jpg",
-    "category": "articole-scolare-jocuri",
-    "price": "109,90 Lei"
-  },
-  {
     "title": "Joc: Detectivul Meow. Gabby’s Dollhouse",
     "brand": "libris.ro",
     "sourceSite": "libris.ro",
@@ -113035,7 +112907,7 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=NG--PqoLRWAL&aff_code=676a7e7d9&campaign_unique=d374fe7ee",
     "image": "https://www.brickplanet.ro/continut/produse/3xxx/3237/comparatoare/zoom/lego-city-calendar-de-advent-2026_27874.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "139,99 Lei"
+    "price": "159,99 Lei"
   },
   {
     "title": "Hidroavion alb",
@@ -113108,18 +112980,6 @@
     "price": "264,99 Lei"
   },
   {
-    "title": "O zi distractiva in parcul acvatic",
-    "brand": "LEGO",
-    "sourceSite": "brickplanet.ro",
-    "productUrl": "https://www.brickplanet.ro/lego-friends-o-zi-distractiva-in-parcul-acvatic-42676/",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=gW5hjoJDyYuP&aff_code=676a7e7d9&campaign_unique=d374fe7ee",
-    "image": "https://www.brickplanet.ro/continut/produse/0xxx/139/comparatoare/zoom/o-zi-distractiva-in-parcul-acvatic_835.jpg",
-    "category": "articole-scolare-jocuri",
-    "price": "135,99 Lei",
-    "oldPrice": "159,99 Lei",
-    "discount": "15%"
-  },
-  {
     "title": "Schelet amuzant de Halloween",
     "brand": "LEGO",
     "sourceSite": "brickplanet.ro",
@@ -113127,7 +112987,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=daidIVQTTHG_&aff_code=676a7e7d9&campaign_unique=d374fe7ee",
     "image": "https://www.brickplanet.ro/continut/produse/0xxx/138/comparatoare/zoom/schelet-amuzant-de-halloween_833.jpg",
     "category": "articole-scolare-jocuri",
-    "price": "24,99 Lei"
+    "price": "17,99 Lei",
+    "oldPrice": "24,99 Lei",
+    "discount": "28%"
   },
   {
     "title": "Cutie creativa cu Elsa si Olaf din Regatul de gheata",
@@ -113384,16 +113246,6 @@
     "price": "76,00 Lei"
   },
   {
-    "title": "Set de tesut din lemn",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/joc/set-de-tesut-din-lemn/28955255",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=vV7L4W2nj5xj&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/28956/28955255-1-small-1.jpg",
-    "category": "articole-scolare-jocuri",
-    "price": "77,27 Lei"
-  },
-  {
     "title": "Calendar de Advent Numberblocks. Magia Craciunului",
     "brand": "libris.ro",
     "sourceSite": "libris.ro",
@@ -113434,16 +113286,6 @@
     "price": "155,00 Lei"
   },
   {
-    "title": "Traseu cu obstacole cu trepte balance and build",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/joc/traseu-cu-obstacole-cu-trepte-balance-and-build/49120827",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=vMJ7mZo6SUY0&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/farapoza1.jpg",
-    "category": "articole-scolare-jocuri",
-    "price": "405,00 Lei"
-  },
-  {
     "title": "Marea carte cu jocuri de Crăciun",
     "brand": "Editura DPH",
     "sourceSite": "cartigeniale.ro",
@@ -113452,5 +113294,713 @@
     "image": "https://cartigeniale.ro/wp-content/uploads/2026/12/marea-carte-cu-jocuri-de-craciun351037.jpg",
     "category": "articole-scolare-jocuri",
     "price": "76,00 Lei"
+  },
+  {
+    "title": "LEGO Speed Champions - Masina de curse F1® Visa Cash App RB VCARB 01 - 77246",
+    "brand": "LEGO",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/488688",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=H07mivNjPf0S&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id488688.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "104,29 Lei",
+    "oldPrice": "140,00 Lei",
+    "discount": "26%"
+  },
+  {
+    "title": "Porc Marele Alb",
+    "brand": "Safari",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/460774",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=CDbA1p1QTElK&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id460774.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "35,70 Lei",
+    "oldPrice": "42,00 Lei",
+    "discount": "15%"
+  },
+  {
+    "title": "Joc de matematica - Aventura in mlastina",
+    "brand": "Learning Resources",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/393998",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=LB8kQmbpAIxP&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id393998.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "126,00 Lei",
+    "oldPrice": "140,00 Lei",
+    "discount": "10%"
+  },
+  {
+    "title": "Jucarie de plus parfumata, Bubble Pops, S1, Lemony Zest Mouse, 34 cm",
+    "brand": "Noriel",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/511921",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=sPXDzXr1S0Wt&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id511921.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "62,21 Lei",
+    "oldPrice": "88,87 Lei",
+    "discount": "30%"
+  },
+  {
+    "title": "Jucarie antistres Lucky Bao - Dumpling Misterios Squishy",
+    "brand": "Keycraft",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/521380",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=R03XEMye9F9Y&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id521380.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "36,00 Lei",
+    "oldPrice": "40,00 Lei",
+    "discount": "10%"
+  },
+  {
+    "title": "Gabbys Dollhouse Papusa Gabby Interactiva 33cm",
+    "brand": "Spin Master",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/504408",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=4dGLy3LjGxJe&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id504408.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "210,39 Lei",
+    "oldPrice": "280,52 Lei",
+    "discount": "25%"
+  },
+  {
+    "title": "Husky siberian",
+    "brand": "Safari",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/460786",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=YcNutPzllRCJ&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id460786.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "33,15 Lei",
+    "oldPrice": "39,00 Lei",
+    "discount": "15%"
+  },
+  {
+    "title": "Moyu - Nexcube 3x3",
+    "brand": "Moyu",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/409687",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=kTb0zJLp-Fxh&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id409687.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "38,03 Lei",
+    "oldPrice": "50,70 Lei",
+    "discount": "25%"
+  },
+  {
+    "title": "Carti de Joc - Scriitori Clasici (55 carti de joc cu scriitori clasici romani celebri)",
+    "brand": "Roovi",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/468931",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=_L9SUpB1XvM1&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id468931.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "19,79 Lei",
+    "oldPrice": "21,99 Lei",
+    "discount": "10%"
+  },
+  {
+    "title": "Joc Smart Games, IQ Six Pro",
+    "brand": "SMART GAMES",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/430273",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=NawiMj3h2AcH&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id430273.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "59,49 Lei",
+    "oldPrice": "69,99 Lei",
+    "discount": "15%"
+  },
+  {
+    "title": "Acasa la Mos Craciun - joc de memorie festiv pentru intreaga familie",
+    "brand": "Roovi",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/468634",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=b2ERh5mTZ7NT&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id468634.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "72,16 Lei",
+    "oldPrice": "90,20 Lei",
+    "discount": "20%"
+  },
+  {
+    "title": "Hat-trick",
+    "brand": "Tiki-Tan Games",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/500807",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Qo_PY_SdmGLG&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id500807.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "115,00 Lei"
+  },
+  {
+    "title": "Cub educational din lemn 5 in 1, multiple activitati senzoriale si educative, multicolor",
+    "brand": "Kruzzel",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/510660",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=d2DkAENDkrO9&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id510660.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "69,41 Lei",
+    "oldPrice": "98,41 Lei",
+    "discount": "29%"
+  },
+  {
+    "title": "Arici",
+    "brand": "Safari",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/250323",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=333jKFhOvL1C&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id250323.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "61,20 Lei",
+    "oldPrice": "72,00 Lei",
+    "discount": "15%"
+  },
+  {
+    "title": "Joc de societate M30. 30 de monumente din Romania",
+    "brand": "D-Toys",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/344185",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=OJAAwZGJE_tn&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id344185.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "49,77 Lei",
+    "oldPrice": "65,80 Lei",
+    "discount": "24%"
+  },
+  {
+    "title": "Mini - laboratorul de mingi saltarete",
+    "brand": "BUKI France",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/373076",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Jtt-CakgTDrz&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id373076.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "49,17 Lei",
+    "oldPrice": "57,02 Lei",
+    "discount": "14%"
+  },
+  {
+    "title": "Bratul hidraulic",
+    "brand": "BUKI France",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/380761",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=OYK7kje3PMe6&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id380761.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "188,46 Lei",
+    "oldPrice": "209,40 Lei",
+    "discount": "10%"
+  },
+  {
+    "title": "Jucarie din lemn - Triunghi, xilofon, tamburina, 2 maracas",
+    "brand": "Woodyland",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/459811",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=e-AkJC5-7jWs&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id459811.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "109,11 Lei",
+    "oldPrice": "138,60 Lei",
+    "discount": "21%"
+  },
+  {
+    "title": "LEGO Star Wars - Micronava de lupta Jedi Starfighter a lui Plo Koon - 75400",
+    "brand": "LEGO",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/496206",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=zjfxGZnJYRkA&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id496206.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "59,35 Lei",
+    "oldPrice": "77,00 Lei",
+    "discount": "23%"
+  },
+  {
+    "title": "Jucarie de plus parfumata, Bubble Pops, S1, Chunky Cocoa Monkey, 34 cm",
+    "brand": "Noriel",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/511919",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=A2JXiuCyJZkU&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id511919.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "62,21 Lei",
+    "oldPrice": "88,87 Lei",
+    "discount": "30%"
+  },
+  {
+    "title": "Mini Laborator- Caine Robot RC",
+    "brand": "BUKI France",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/520501",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=BbVlD1dqK7gp&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id520501.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "55,94 Lei",
+    "oldPrice": "62,15 Lei",
+    "discount": "10%"
+  },
+  {
+    "title": "Figurina POP! Animation Spy x Family - Anya Forger, 9 cm",
+    "brand": "Funko",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/524433",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=KM7tRCc_7Mlb&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id524433.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "99,95 Lei"
+  },
+  {
+    "title": "Joc de societate, Zanzoon, Provocari poznase",
+    "brand": "Noriel",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/525580",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=5t70jpdMnebO&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id525580.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "129,99 Lei"
+  },
+  {
+    "title": "Arca lui Noe, Sortarea animalelor, din lemn premium, Noah s Shape Sorter Ark, 23 de piese",
+    "brand": "Tender Leaf",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/391981",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=p0OYu6kim1Tz&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id391981.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "243,90 Lei"
+  },
+  {
+    "title": "Dragonul Zana",
+    "brand": "Safari",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/460646",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=fBsFeyWc72GV&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id460646.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "104,55 Lei",
+    "oldPrice": "123,00 Lei",
+    "discount": "15%"
+  },
+  {
+    "title": "LEGO Icons (Creator Expert) - Buchet de trandafiri - 10328",
+    "brand": "LEGO",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/469645",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=s6V_wM9QNZN2&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id469645.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "240,47 Lei",
+    "oldPrice": "319,00 Lei",
+    "discount": "25%"
+  },
+  {
+    "title": "Figurina POP! Star Wars Rise of Skywalker Rose",
+    "brand": "Funko",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/472007",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=uUn_XCYeOT4b&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id472007.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "67,70 Lei"
+  },
+  {
+    "title": "Puzzle Clementoni Snoopy 1000 piese Compact",
+    "brand": "Clementoni",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/501005",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=XCXs9HDWJxHE&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id501005.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "56,47 Lei",
+    "oldPrice": "72,00 Lei",
+    "discount": "22%"
+  },
+  {
+    "title": "LEGO Colectia Botanica - Cactus înflorit - 11509",
+    "brand": "LEGO",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/510117",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=1alRHK3ojwBd&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id510117.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "128,15 Lei",
+    "oldPrice": "159,00 Lei",
+    "discount": "19%"
+  },
+  {
+    "title": "Figurina articulata Chainsaw Man Nendoroid - Kobeni 10 cm",
+    "brand": "Good Smile Company",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/524464",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=qwr-XQK11bbI&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id524464.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "295,00 Lei"
+  },
+  {
+    "title": "Figurina Papo - Elan",
+    "brand": "Papo",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/326517",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=J_G-uuDNMkc1&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id326517.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "62,34 Lei"
+  },
+  {
+    "title": "Rinocer cu par - Figurina Papo",
+    "brand": "Papo",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/338110",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=x4YZZsAKiMWI&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id338110.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "70,42 Lei"
+  },
+  {
+    "title": "Figurina Papo - Smilodon tanar",
+    "brand": "Papo",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/422167",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=mzM38rc9jVOx&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id422167.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "44,15 Lei"
+  },
+  {
+    "title": "Puzzle 3D Masina de epoca, ROKR, Lemn, 298 piese",
+    "brand": "ROKR",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/483164",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=mkF8-_gy-UI0&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id483164.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "119,00 Lei"
+  },
+  {
+    "title": "Dixit Anniversary extensie joc Dixit",
+    "brand": "Libellud",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/509810",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=2G_PLeV-33m4&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id509810.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "114,90 Lei"
+  },
+  {
+    "title": "Carte cu abtibilduri si activitati Numberblocks - Magia Craciunului",
+    "brand": "Numberblocks",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/516038",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=rgdTBJRwi8G6&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id516038.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "56,00 Lei"
+  },
+  {
+    "title": "Marea mea carte cu activitati - Numberblocks pana la 100",
+    "brand": "Numberblocks",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/516051",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=HLYQa9mCV0cK&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id516051.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "56,00 Lei"
+  },
+  {
+    "title": "Maxtar set 3 fluturasi badminton",
+    "brand": "Maxtar",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/314527",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=hFkE_fR5_j6E&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id314527.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "9,10 Lei"
+  },
+  {
+    "title": "5 Secunde, 3 Raspunsuri. Joc de petrecere. Editie de buzunar (limba romana)",
+    "brand": "Goliath",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/517091",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=yfihnebONQzs&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id517091.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "59,99 Lei"
+  },
+  {
+    "title": "Matematica Distractiva, editia Travel - Joc de societate",
+    "brand": "Deico Games",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/395253",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Dvg5CDhjjKzb&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id395253.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "59,04 Lei"
+  },
+  {
+    "title": "LEGO Friends - Masina de calatorii a prieteniei - 42659",
+    "brand": "LEGO",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/490800",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=NANwp_ZowhJu&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id490800.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "99,99 Lei"
+  },
+  {
+    "title": "Set 3 Masini Off-Road-360 de Grade, MomKi",
+    "brand": "Momki",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/493332",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ko0xVh_O5RIy&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id493332.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "22,70 Lei"
+  },
+  {
+    "title": "Kit experimente STEAM. Tricotat si crosetat",
+    "brand": "libris.ro",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/joc/kit-experimente-steam-tricotat-si-crosetat/47979204",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=-xucUw2k2wSi&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/img/pozeprod/47980/47979204-1-small-1.jpg?ver=1787547925",
+    "category": "articole-scolare-jocuri",
+    "price": "194,00 Lei"
+  },
+  {
+    "title": "Kit constructie robot: Motorised Robot Hand",
+    "brand": "libris.ro",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/joc/kit-constructie-robot-motorised-robot-hand/48828500",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=jMyNDPdEumK-&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/img/pozeprod/48829/48828500-1-small-1.jpg?ver=1793364220",
+    "category": "articole-scolare-jocuri",
+    "price": "99,00 Lei"
+  },
+  {
+    "title": "Set papusi de mana - familia emotiilor",
+    "brand": "libris.ro",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/joc/set-papusi-de-mana-familia-emotiilor/49266665",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=abdH8ubtWJk8&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/farapoza1.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "209,00 Lei"
+  },
+  {
+    "title": "Set bile colorate 50 buc",
+    "brand": "libris.ro",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/joc/set-bile-colorate-50-buc/49266721",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=cGPC7cpCb_LJ&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/farapoza1.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "35,00 Lei"
+  },
+  {
+    "title": "Set constructie magnetic 3d 60 piese",
+    "brand": "libris.ro",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/joc/set-constructie-magnetic-3d-60-piese/49266756",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=0-kZFyNpy-FL&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/farapoza1.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "173,00 Lei"
+  },
+  {
+    "title": "Set constructie magnetic 3d 28 piese",
+    "brand": "libris.ro",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/joc/set-constructie-magnetic-3d-28-piese/49266749",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=YtfALDCRXuN2&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/farapoza1.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "75,00 Lei"
+  },
+  {
+    "title": "Set constructie magnetic 3d 103 piese",
+    "brand": "libris.ro",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/joc/set-constructie-magnetic-3d-103-piese/49266742",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=mcZ46QEWa7fB&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/farapoza1.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "233,00 Lei"
+  },
+  {
+    "title": "Oraselul vesel - joc de sortare",
+    "brand": "libris.ro",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/joc/oraselul-vesel-joc-de-sortare/49266735",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=50JkVH37Kts5&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/farapoza1.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "149,00 Lei"
+  },
+  {
+    "title": "Cuburi magnetice - in natura 99 piese",
+    "brand": "libris.ro",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/joc/cuburi-magnetice-in-natura-99-piese/49266714",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=0l84gXiCkSyB&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/farapoza1.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "152,00 Lei"
+  },
+  {
+    "title": "Cuburi magnetice - iarna 52 piese",
+    "brand": "libris.ro",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/joc/cuburi-magnetice-iarna-52-piese/49266707",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=gGg3jPzKxnFa&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/farapoza1.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "111,00 Lei"
+  },
+  {
+    "title": "Diamond 75 piese - joc magnetic cu lumini",
+    "brand": "libris.ro",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/joc/diamond-75-piese-joc-magnetic-cu-lumini/49266700",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Mp1hma8SLbEw&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/farapoza1.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "150,00 Lei"
+  },
+  {
+    "title": "Diamond 83 piese - joc magnetic cu lumini",
+    "brand": "libris.ro",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/joc/diamond-83-piese-joc-magnetic-cu-lumini/49266693",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=znnRC3RTW8yx&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/farapoza1.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "185,00 Lei"
+  },
+  {
+    "title": "Diamond - joc magnetic",
+    "brand": "libris.ro",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/joc/diamond-joc-magnetic/49266686",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=DL_awA9nrnWU&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/farapoza1.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "83,00 Lei"
+  },
+  {
+    "title": "Set constructie magnetic - forme 3d 42 piese",
+    "brand": "libris.ro",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/joc/set-constructie-magnetic-forme-3d-42-piese/49266679",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=HxWqmKaNz306&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/farapoza1.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "93,00 Lei"
+  },
+  {
+    "title": "Descopera emotiile - tavita cu activitati",
+    "brand": "libris.ro",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/joc/descopera-emotiile-tavita-cu-activitati/49266672",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ctJuGh0sdGp6&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/farapoza1.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "138,00 Lei"
+  },
+  {
+    "title": "Joc ghiceste cine sunt eu",
+    "brand": "libris.ro",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/joc/joc-ghiceste-cine-sunt-eu/49266651",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=NG9aKuyTZ_ZC&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/farapoza1.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "66,00 Lei"
+  },
+  {
+    "title": "Jocul cuvintelor rapide",
+    "brand": "libris.ro",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/joc/jocul-cuvintelor-rapide/49266644",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Y5sGQFaH0TxR&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/farapoza1.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "48,00 Lei"
+  },
+  {
+    "title": "Hangman - joc ghiceste cuvantul",
+    "brand": "libris.ro",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/joc/hangman-joc-ghiceste-cuvantul/49266637",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=j0Ex_vE58uAt&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/farapoza1.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "42,00 Lei"
+  },
+  {
+    "title": "Set de cusut diy - maimuta topper pentru creion",
+    "brand": "libris.ro",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/joc/set-de-cusut-diy-maimuta-topper-pentru-creion/49266826",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=__TMeSTY-ebE&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/farapoza1.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "27,00 Lei"
+  },
+  {
+    "title": "Set de cusut diy - broasca topper pentru creion",
+    "brand": "libris.ro",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/joc/set-de-cusut-diy-broasca-topper-pentru-creion/49266819",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=rrRtrAea0Kcv&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/farapoza1.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "27,00 Lei"
+  },
+  {
+    "title": "Box colors - cutiuta montessori",
+    "brand": "libris.ro",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/joc/box-colors-cutiuta-montessori/49266728",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=_r39VSwXTx5b&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/farapoza1.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "77,00 Lei"
+  },
+  {
+    "title": "Set de cusut diy - leu topper pentru creion",
+    "brand": "libris.ro",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/joc/set-de-cusut-diy-leu-topper-pentru-creion/49266812",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=WzshEyYMOGCu&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/farapoza1.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "27,00 Lei"
+  },
+  {
+    "title": "Unicorni - mini set de razuit",
+    "brand": "libris.ro",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/joc/unicorni-mini-set-de-razuit/49266805",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=_fEdTK-IVCEg&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/farapoza1.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "19,00 Lei"
+  },
+  {
+    "title": "Giant science lab - set experimente",
+    "brand": "libris.ro",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/joc/giant-science-lab-set-experimente/49266658",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=tvwnhbR8pCyG&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/farapoza1.jpg",
+    "category": "articole-scolare-jocuri",
+    "price": "220,00 Lei"
   }
 ]
