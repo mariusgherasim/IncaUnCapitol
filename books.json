@@ -5,11 +5,13 @@
     "author": "Ray Dalio",
     "category": "dezvoltare",
     "score": "9.7 / 10",
-    "price": "71,88 Lei",
+    "price": "50,32 Lei",
     "image": "imagini/principii.jpg",
     "affiliate": "https://www.actsipoliton.ro/ray-dalio-principii-jurnalul-tau-calauzitor-carte?tracking=69a17509d7810",
     "description": "Jurnalul acesta nu e pentru cei care vor să citească ceva inspirațional. E pentru cei care vor să înțeleagă cum iau decizii — și să le ia mai bine data viitoare.",
-    "available": true
+    "available": true,
+    "oldPrice": "71,88 Lei",
+    "discount": "30%"
   },
   {
     "title": "Arta de a-ți cheltui banii: Alegeri simple pentru o viață mai bogată",
@@ -17,11 +19,13 @@
     "author": "Morgan Housel",
     "category": "financiar",
     "score": "9.7 / 10",
-    "price": "54,00 Lei",
+    "price": "37,80 Lei",
     "image": "imagini/arta-cheltui-banii.jpg",
     "affiliate": "https://www.actsipoliton.ro/morgan-housel-arta-de-a-ti-cheltui-banii-carte?tracking=69a17509d7810",
     "description": "Dacă te-ai întrebat vreodată de ce câștigul mai mare nu a adus liniștea pe care o așteptai — exact pentru tine a fost scrisă.",
-    "available": true
+    "available": true,
+    "oldPrice": "54,00 Lei",
+    "discount": "30%"
   },
   {
     "title": "Inamicul este egoul",
@@ -29,11 +33,13 @@
     "author": "Ryan Holiday",
     "category": "dezvoltare",
     "score": "9.7 / 10",
-    "price": "51,80 Lei",
+    "price": "36,26 Lei",
     "image": "imagini/inamicul-este-egoul.jpg",
     "affiliate": "https://www.actsipoliton.ro/ryan-holiday-inamicul-este-ego-ul-carte?tracking=69a17509d7810",
     "description": "Știi senzația că ai muncit enorm, ai ajuns undeva — și totuși ceva sabotează tot ce construiești? Există un nume pentru lucrul acela. Și nu e ghinionul.",
-    "available": true
+    "available": true,
+    "oldPrice": "51,80 Lei",
+    "discount": "30%"
   },
   {
     "title": "Pachet cărți Wim Hof",
@@ -42,8 +48,8 @@
     "category": "dezvoltare",
     "score": "9.2 / 10",
     "oldPrice": "178,74",
-    "price": "160,86",
-    "discount": "10%",
+    "price": "107,24",
+    "discount": "40%",
     "image": "imagini/pachet-wim-hof.jpg",
     "affiliate": "https://www.actsipoliton.ro/pachet-carti-wim-hof?tracking=69a17509d7810",
     "description": "De câte ori ai ales confortul termic, cafeaua în plus, pastila pentru durere? Ce ar fi dacă corpul tău putea gestiona toate astea singur, fără niciun adaos?",
@@ -55,11 +61,13 @@
     "author": "Morgan Housel",
     "category": "financiar",
     "score": "9.5 / 10",
-    "price": "52,00 Lei",
+    "price": "36,40 Lei",
     "image": "imagini/psihologia-banilor.jpg",
     "affiliate": "https://www.actsipoliton.ro/morgan-housel-psihologia-banilor-carte?tracking=69a17509d7810",
     "description": "10 milioane de exemplare vândute în lume. Nu pentru că le-a spus oamenilor cum să investească. Ci pentru că le-a explicat de ce nu aplică ce știu deja.",
-    "available": true
+    "available": true,
+    "oldPrice": "52,00 Lei",
+    "discount": "30%"
   },
   {
     "title": "Avantajul AI: Strategii de vânzări pentru descătușarea puterii AI, ca să economisești timp, să vinzi mai mult și să zdrobești concurența",
@@ -67,11 +75,13 @@
     "author": "Anthony Iannarino, Jeb Blount",
     "category": "dezvoltare",
     "score": "9.7 / 10",
-    "price": "54,00 Lei",
+    "price": "37,80 Lei",
     "image": "imagini/avantajul-ai.jpg",
     "affiliate": "https://www.actsipoliton.ro/anthony-iannarino-jeb-blount-avantajul-ai-carte?tracking=69a17509d7810",
     "description": "AI nu îți ia job-ul de vânzări. Colegul tău care folosește AI îți ia job-ul de vânzări. Diferența dintre cele două propoziții e mai mare decât pare.",
-    "available": true
+    "available": true,
+    "oldPrice": "54,00 Lei",
+    "discount": "30%"
   },
   {
     "title": "Putere nemărginită. Descoperă știința împlinirii personale!",
@@ -79,11 +89,13 @@
     "author": "Tony Robbins",
     "category": "dezvoltare",
     "score": "9.4 / 10",
-    "price": "59,20 Lei",
+    "price": "41,44 Lei",
     "image": "imagini/putere-nemarginita.jpg",
     "affiliate": "https://www.actsipoliton.ro/tony-robbins-putere-nemarginita.html?tracking=69a17509d7810",
     "description": "Cu cât cauți mai multă motivație, cu atât mai puțin avansezi. Tony Robbins explică de ce — și ce funcționează în loc.",
-    "available": true
+    "available": true,
+    "oldPrice": "59,20 Lei",
+    "discount": "30%"
   },
   {
     "title": "Banii. Stăpânește jocul: 7 pași simpli spre libertate financiară.",
@@ -91,11 +103,13 @@
     "author": "Tony Robbins",
     "category": "financiar",
     "score": "9.4 / 10",
-    "price": "93,03 Lei",
+    "price": "65,12 Lei",
     "image": "imagini/banii-stapaneste-jocul.jpg",
     "affiliate": "https://www.actsipoliton.ro/tony-robbins-banii-stapaneste-jocul.html?tracking=69a17509d7810",
     "description": "România ocupă locul 122 din 143 de țări la cunoștințe financiare. Nu e rușine. E o gaură în educație pe care nimeni n-a umplut-o vreodată cu ceva practic.",
-    "available": true
+    "available": true,
+    "oldPrice": "93,03 Lei",
+    "discount": "30%"
   },
   {
     "title": "Sfântul Graal al investițiilor: cei mai mari investitori ai lumii își dezvăluie strategiile supreme pentru dobândirea libertății financiare",
@@ -103,11 +117,13 @@
     "author": "Tony Robbins, Christopher Zook",
     "category": "dezvoltare",
     "score": "9.3 / 10",
-    "price": "74,00 Lei",
+    "price": "51,80 Lei",
     "image": "imagini/Sfantul Graal al investitiilor.jpg",
     "affiliate": "https://www.actsipoliton.ro/tony-robbins-christopher-zook-sfantul-graal-al-investitiilor-carte?tracking=69a17509d7810",
     "description": "Dacă băncile, fondurile suverane și miliardarii au acces la o categorie de investiții cu randamente semnificativ mai mari decât bursa — de ce tu nu ai auzit niciodată de ea?",
-    "available": true
+    "available": true,
+    "oldPrice": "74,00 Lei",
+    "discount": "30%"
   },
   {
     "title": "Anatomia scuzelor: Cine ai fi fără scuzele tale? Ghid practic pentru cei care știu că între mâine și niciodată nu e mare diferență",
@@ -115,11 +131,13 @@
     "author": "Gina Veveriță",
     "category": "dezvoltare",
     "score": "9.1 / 10",
-    "price": "52,00",
+    "price": "36,40",
     "image": "imagini/anatomia_scuzelor.jpg",
     "affiliate": "https://www.actsipoliton.ro/gina-veverita-anatomia-scuzelor-carte?tracking=69a17509d7810",
     "description": "Fiecare „mâine încep” pe care l-ai spus vreodată a avut un preț. Nu neapărat vizibil. Dar acumulat. Anatomia scuzelor calculează ce înseamnă cu adevărat acel preț — și arată cum ieși din el.",
-    "available": true
+    "available": true,
+    "oldPrice": "52,00",
+    "discount": "30%"
   },
   {
     "title": "Atomic Habits",
@@ -156,11 +174,13 @@
     "author": "Wim Hof",
     "category": "dezvoltare",
     "score": "9.0 / 10",
-    "price": "50,74 Lei",
+    "price": "35,52 Lei",
     "image": "imagini/Metoda_Wim_Hof.jpg",
     "affiliate": "https://www.actsipoliton.ro/wim-hof-metoda-wim-hof-carte?tracking=69a17509d7810",
     "description": "Toată lumea îți spune să respiri „normal” ca să te calmezi. Olandezul ăsta a demonstrat știi­n­ți­fic că exact respirația normală te ține blocat în stres.",
-    "available": true
+    "available": true,
+    "oldPrice": "50,74 Lei",
+    "discount": "30%"
   },
   {
     "title": "Blocajul. Cum să scapi de inerție și să mergi mai departe",
@@ -182,11 +202,13 @@
     "author": "Richard Koch",
     "category": "leadership",
     "score": "9.0 / 10",
-    "price": "51,80 Lei",
+    "price": "36,26 Lei",
     "image": "imagini/Manager 80_20.jpg",
     "affiliate": "https://www.actsipoliton.ro/richard-koch-manager-80-20.html?tracking=69a17509d7810",
     "description": "Inbox plin. Listă de task-uri care nu se termină. Ședințe care nu duc nicăieri. Dacă ți se pare familiară descrierea, problema nu e disciplina ta. E cadrul mental în care lucrezi.",
-    "available": true
+    "available": true,
+    "oldPrice": "51,80 Lei",
+    "discount": "30%"
   },
   {
     "title": "4 ore-Săptămana de lucru.",
@@ -194,11 +216,13 @@
     "author": "Timothy Ferriss",
     "category": "business",
     "score": "9.3 / 10",
-    "price": "67,65 Lei",
+    "price": "47,36 Lei",
     "image": "imagini/4 ore-Săptămana de lucru.jpg",
     "affiliate": "https://www.actsipoliton.ro/tim-ferriss-4-ore-saptamana-de-lucru.html?tracking=69a17509d7810",
     "description": "Câte ore pe săptămână muncești acum? Și câte ore vrei să muncești peste 10 ani? Dacă răspunsul e același — există o problemă.",
-    "available": true
+    "available": true,
+    "oldPrice": "67,65 Lei",
+    "discount": "30%"
   },
   {
     "title": "Alegerea. Acceptă cu bucurie posibilul",
@@ -253,11 +277,13 @@
     "author": "Sébastien Spitzer",
     "category": "dezvoltare",
     "score": "9.3 / 10",
-    "price": "44,00 Lei",
+    "price": "30,80 Lei",
     "image": "imagini/Mica_filosofie_a_siestei.jpg",
     "affiliate": "https://www.actsipoliton.ro/sebastien-spitzer-mica-filosofie-a-siestei-carte?tracking=69a17509d7810",
     "description": "Einstein trăgea pui de somn după-amiaza. La fel și Edison, da Vinci, Picasso și Newton. Dacă geniul lor venea din muncă neîntreruptă, de ce niciuna dintre marile lor idei nu a apărut la birou, la ora 3 după-amiaza?",
-    "available": true
+    "available": true,
+    "oldPrice": "44,00 Lei",
+    "discount": "30%"
   },
   {
     "title": "Bulgărele de zăpadă. Warren Buffett și școala vieții",
@@ -312,13 +338,13 @@
     "author": "David Marquet, Ray Dalio, Mike Michalowicz, Patrick Lencioni",
     "category": "leadership",
     "score": "9.8 / 10",
-    "price": "395,89",
+    "price": "263,92",
     "image": "imagini/Pachet_10_carti.jpg",
     "affiliate": "https://www.actsipoliton.ro/pachet-10-carti-de-leadership?tracking=69a17509d7810",
     "description": "Toată lumea îți spune că un lider bun știe toate răspunsurile. 10 dintre cele mai citate cărți de leadership din ultimii 20 de ani demonstrează exact contrariul.",
     "available": true,
     "oldPrice": "439,87",
-    "discount": "10%"
+    "discount": "40%"
   },
   {
     "title": "Nu scuzelor. Puterea autodisciplinei",
@@ -326,11 +352,13 @@
     "author": "Brian Tracy",
     "category": "dezvoltare",
     "score": "9.5 / 10",
-    "price": "54,00 Lei",
+    "price": "37,80 Lei",
     "image": "imagini/Nu scuzelor.jpg",
     "affiliate": "https://www.actsipoliton.ro/brian-tracy-nu-scuzelor-carte-tiparita?tracking=69a17509d7810",
     "description": "Câte „voi face asta de mâine” ai adunat numai în ultimele 30 de zile?",
-    "available": true
+    "available": true,
+    "oldPrice": "54,00 Lei",
+    "discount": "30%"
   },
   {
     "title": "Metoda Ask",
@@ -382,11 +410,13 @@
     "productUrl": "",
     "category": "dezvoltare",
     "score": "9.5 / 10",
-    "price": "68,00 Lei",
+    "price": "47,60 Lei",
     "image": "imagini/placebo.jpg",
     "affiliate": "https://www.actsipoliton.ro/tu-esti-placebo-carte-tiparita?tracking=69a17509d7810",
     "description": "Cartea asta nu e pentru cei care vor confirmare. E pentru cei dispuși să-și pună la îndoială propriile credințe despre sănătate.",
-    "available": true
+    "available": true,
+    "oldPrice": "68,00 Lei",
+    "discount": "30%"
   },
   {
     "title": "Lebăda neagră",
@@ -422,9 +452,9 @@
     "productUrl": "",
     "category": "dezvoltare",
     "score": "9.5 / 10",
-    "oldPrice": "458,80 Lei",
-    "discount": "84%",
-    "price": "72,94 Lei",
+    "oldPrice": "72,94 Lei",
+    "discount": "30%",
+    "price": "51,06 Lei",
     "image": "imagini/Instrumentele titanilor.jpg",
     "offerEnds": "",
     "affiliate": "https://www.actsipoliton.ro/tim-ferriss-instrumentele-titanilor-carte?tracking=69a17509d7810",
@@ -469,11 +499,13 @@
     "productUrl": "",
     "category": "jurnale",
     "score": "9.8 / 10",
-    "price": "54,00 Lei",
+    "price": "37,80 Lei",
     "image": "imagini/Guinness.jpg",
     "affiliate": "https://www.actsipoliton.ro/stephen-mansfield-in-cautarea-lui-dumnezeu-si-a-guinness-carte?tracking=69a17509d7810",
     "description": "În 1900, muncitorii de la fabrica Guinness aveau beneficii pe care Google și Microsoft nu le oferă nici azi. Povestea din spate nu are legătură cu marketingul.",
-    "available": true
+    "available": true,
+    "oldPrice": "54,00 Lei",
+    "discount": "30%"
   },
   {
     "title": "444 de fragmente memorabile ale lui Neagu Djuvara",
@@ -499,11 +531,13 @@
     "productUrl": "",
     "category": "beletristică",
     "score": "9.8 / 10",
-    "price": "51,80 Lei",
+    "price": "36,26 Lei",
     "image": "imagini/Elixirul viselor.jpg",
     "affiliate": "https://www.actsipoliton.ro/silvia-cinelli-elixirul-viselor-carte?tracking=69a17509d7810",
     "description": "Fiul cel mare a ales biserica. Al doilea n-avea nicio pregătire. Așa a ajuns Bitter Campari pe rafturile din toată lumea.",
-    "available": true
+    "available": true,
+    "oldPrice": "51,80 Lei",
+    "discount": "30%"
   },
   {
     "title": "Efectul Gaslight",
@@ -544,11 +578,13 @@
     "productUrl": "",
     "category": "dezvoltare",
     "score": "9.4 / 10",
-    "price": "54,00 Lei",
+    "price": "37,80 Lei",
     "image": "imagini/Smarter.jpg",
     "affiliate": "https://www.actsipoliton.ro/emily-austen-metoda-smarter-carte?tracking=69a17509d7810",
     "description": "Cartea a câștigat Business Book Award 2025. Nu pentru că spune să muncești mai mult, ci pentru că-ți explică de ce să te oprești.",
-    "available": true
+    "available": true,
+    "oldPrice": "54,00 Lei",
+    "discount": "30%"
   },
   {
     "title": "Liderul poți fi tu.",
@@ -1316,8 +1352,8 @@
     "category": "jurnale",
     "score": "9.8/10",
     "oldPrice": "16,00 Lei",
-    "price": "12,80 Lei",
-    "discount": "-20%",
+    "price": "12,00 Lei",
+    "discount": "-25%",
     "image": "imagini/Charlot.jpg",
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&aff_code=676a7e7d9&campaign_unique=f3492fc89&unique=WsdltYlaCZzH",
     "productUrl": "https://www.printrecarti.ro/44274-fabio-stassi-ultimul-dans-al-lui-charlot.html",
@@ -1610,7 +1646,7 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=55a1cc539&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "productUrl": "https://www.libris.ro/carte/admiterea-la-inm-rationamentul-logic-ed-3-melentina-toma/11034828?utm_source=2parale&utm_medium=feed",
     "description": "Toată lumea se teme de proba de drept la INM. Nimeni nu îți spune că proba de logică te elimină din concurs înainte să ajungi acolo.",
-    "available": true
+    "available": false
   },
   {
     "title": "Cum să gândești ca Socrate",
@@ -1858,5 +1894,83 @@
     "productUrl": "https://www.libhumanitas.ro/etica-liderului-eficient-sau-conducerea-bazata-pe-principii-stephen-r-covey-a209730.html",
     "description": "Sam Walton a deschis primul Walmart în 1962, în Rogers, Arkansas. Zeci de ani mai târziu, a recomandat o carte despre conducere scrisă de un profesor fără niciun magazin. De ce? Pentru că nu vorbea despre tehnici. Vorbea despre principii.",
     "available": false
+  },
+  {
+    "title": "Poveste de Crăciun",
+    "source": "libris",
+    "author": "Charles Dickens",
+    "category": "beletristică",
+    "score": "9.8/10",
+    "oldPrice": "42,28 Lei",
+    "price": "33,82 Lei",
+    "discount": "-20%",
+    "image": "https://www.libris.ro/img/pozeprod/41580/41579629-1-small-1.jpg",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&aff_code=676a7e7d9&campaign_unique=9a6f02fef&unique=3382dc6e7",
+    "productUrl": "https://www.libris.ro/carte/poveste-de-craciun-charles-dickens/41579629?utm_source=2parale&utm_medium=feed",
+    "description": "19 decembrie 1843, Londra. Un scriitor cu datorii publică pe banii lui o cărticică de Crăciun. Prima ediție, 6.000 de exemplare, se vinde până în Ajun. De atunci, cartea n-a mai ieșit din tipar. Câte povești de Crăciun cunoști? Câte au schimbat felul în care sărbătorim? Câte au transformat numele unui personaj, Scrooge, în cuvânt de dicționar?",
+    "available": true,
+    "imageOriginala": "imagini/poveste_de_craciun.png"
+  },
+  {
+    "title": "Oliver Twist",
+    "source": "libris",
+    "author": "Charles Dickens",
+    "category": "beletristică",
+    "score": "9.6/10",
+    "oldPrice": "42,18 Lei",
+    "price": "35,85 Lei",
+    "discount": "-15%",
+    "image": "https://www.libris.ro/img/pozeprod/35978/35977214-1-small-1.jpg",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&aff_code=676a7e7d9&campaign_unique=9a6f02fef&unique=78538adac",
+    "productUrl": "https://www.libris.ro/carte/oliver-twist-charles-dickens/35977214?utm_source=2parale&utm_medium=feed",
+    "description": "„Vă rog, domnule, mai vreau.” O singură replică, a unui orfan flămând dintr-un azil londonez, și Anglia anului 1837 n-a mai putut să se prefacă că nu vede. Dickens avea 25 de ani și publica romanul în episoade lunare. Ce poate schimba o carte? Poate schimba legi? Poate schimba felul în care privești un copil de pe stradă?",
+    "available": true,
+    "imageOriginala": "imagini/oliver.jpg"
+  },
+  {
+    "title": "Pachet 2 volume: David Copperfield",
+    "source": "libris",
+    "author": "Charles Dickens",
+    "category": "beletristică",
+    "score": "9.7/10",
+    "oldPrice": "87,22 Lei",
+    "price": "82,86 Lei",
+    "discount": "-5%",
+    "image": "https://www.libris.ro/img/pozeprod/38426/38425303-1-small-1.jpg",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&aff_code=676a7e7d9&campaign_unique=9a6f02fef&unique=d22465b31",
+    "productUrl": "https://www.libris.ro/carte/pachet-2-volume-david-copperfield-charles-dickens/38425303?utm_source=2parale&utm_medium=feed",
+    "description": "La 12 ani, Charles Dickens lipea etichete pe cutii de cremă de ghete, într-un depozit cu șobolani, în timp ce tatăl lui stătea la închisoarea datornicilor. N-a vorbit niciodată despre asta. Până la David Copperfield. Dickens a numit-o „copilul meu preferat”. De ce e cea mai personală carte a lui? Și de ce încep atâția cititori cu ea?",
+    "available": true,
+    "imageOriginala": "imagini/copperfield.jpg"
+  },
+  {
+    "title": "Marile speranțe",
+    "source": "libris",
+    "author": "Charles Dickens",
+    "category": "beletristică",
+    "score": "9.7/10",
+    "price": "80,00 Lei",
+    "image": "https://www.libris.ro/img/pozeprod/48753/48752536-1-small-1.jpg?ver=1792410432",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&aff_code=676a7e7d9&campaign_unique=9a6f02fef&unique=AivCN3isJEBC",
+    "productUrl": "https://www.libris.ro/carte/marile-sperante-charles-dickens/48752536?utm_source=2parale&utm_medium=feed",
+    "description": "Un băiat sărac. O moștenire de la un binefăcător necunoscut. O mireasă părăsită care a oprit toate ceasurile din casă la ora la care a fost abandonată. Dickens a publicat romanul săptămânal, între 1860 și 1861, și a rescris finalul la sfatul unui prieten. Ce faci când primești tot ce ți-ai dorit? Și ce pierzi pe drum?",
+    "available": true,
+    "imageOriginala": "imagini/sperante.jpg"
+  },
+  {
+    "title": "Pachet 2 Vol. Casa umbrelor",
+    "source": "libris",
+    "author": "Charles Dickens",
+    "category": "beletristică",
+    "score": "9.6/10",
+    "oldPrice": "131,90 Lei",
+    "price": "125,31 Lei",
+    "discount": "-5%",
+    "image": "https://www.libris.ro/img/pozeprod/46609/46608975-1-small-1.jpg?ver=1777445999",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&aff_code=676a7e7d9&campaign_unique=9a6f02fef&unique=obu3kmfqyFNg",
+    "productUrl": "https://www.libris.ro/carte/pachet-2-vol-casa-umbrelor-charles-dickens/46608975?utm_source=2parale&utm_medium=feed",
+    "description": "Un proces de moștenire care durează atât de mult încât banii disputați se duc toți pe avocați. Ceața Londrei, care intră peste tot, chiar și în tribunal. Dickens a publicat Casa umbrelor în 20 de episoade lunare, între 1852 și 1853, iar Nabokov a predat-o studenților ca pe una dintre capodoperele romanului. Ai avut vreodată de-a face cu un sistem care te macină încet? Atunci știi deja despre ce e cartea asta.",
+    "available": true,
+    "imageOriginala": "imagini/umbrelor.jpg"
   }
 ]
