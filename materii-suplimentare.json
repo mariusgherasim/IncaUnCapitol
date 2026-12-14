@@ -16248,7 +16248,7 @@
     "brand": "cartepedia.ro",
     "sourceSite": "cartepedia.ro",
     "productUrl": "https://www.cartepedia.ro/carte/dramaturgia-vol-3-434904.html",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=858a0171d&aff_code=676a7e7d9&campaign_unique=6f33f2a39",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=aad2b6c2c&aff_code=676a7e7d9&campaign_unique=6f33f2a39",
     "image": "https://static.cartepedia.ro/image/361010/imagine_url.jpg",
     "category": "materii-suplimentare",
     "price": "58,35 Lei",
@@ -27242,7 +27242,7 @@
     "brand": "cartepedia.ro",
     "sourceSite": "cartepedia.ro",
     "productUrl": "https://www.cartepedia.ro/carte/literatura-romana-pentru-elevi-eseuri-structurate-proza-vol-2-434647.html",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=a0f865eb3&aff_code=676a7e7d9&campaign_unique=6f33f2a39",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=0a259e96d&aff_code=676a7e7d9&campaign_unique=6f33f2a39",
     "image": "https://static.cartepedia.ro/image/421720/imagine_url.jpg",
     "category": "materii-suplimentare",
     "price": "87,92 Lei",
@@ -27871,9 +27871,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=iPwUpUknywAU&aff_code=676a7e7d9&campaign_unique=bcc03a204",
     "image": "https://op.gomagcdn.ro/domains3/bestseller.ro/files/product/original/the-great-gatsby-f-scott-fitzgerald-813129.jpg",
     "category": "materii-suplimentare",
-    "price": "29,00 Lei",
+    "price": "39,00 Lei",
     "oldPrice": "59,00 Lei",
-    "discount": "51%"
+    "discount": "34%"
   },
   {
     "title": "The Richest Man in Babylon (în limba engleză)",
@@ -29561,9 +29561,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ynxB3o3HO_4h&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id448413.jpg",
     "category": "materii-suplimentare",
-    "price": "16,88 Lei",
+    "price": "17,94 Lei",
     "oldPrice": "21,10 Lei",
-    "discount": "20%"
+    "discount": "15%"
   },
   {
     "title": "Engleza pentru fiecare",
@@ -31664,5 +31664,103 @@
     "image": "https://www.librarie.net/coperta/id212965.jpg",
     "category": "materii-suplimentare",
     "price": "103,60 Lei"
+  },
+  {
+    "title": "Dictionar scolar german-roman si roman-german",
+    "brand": "Editura Linghea",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/283724",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=5NN-pRrnkVHS&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id283724.jpg",
+    "category": "materii-suplimentare",
+    "price": "29,50 Lei",
+    "oldPrice": "36,90 Lei",
+    "discount": "20%"
+  },
+  {
+    "title": "Sardinia: Incepe calatoria",
+    "brand": "Editura Linghea",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/313543",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=0Z2Wbwf9aKa5&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id313543.jpg",
+    "category": "materii-suplimentare",
+    "price": "25,30 Lei",
+    "oldPrice": "31,60 Lei",
+    "discount": "20%"
+  },
+  {
+    "title": "Spark 2 - Workbook",
+    "brand": "Jenny Dooley, Virginia Evans",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/302877",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=SzRXF46VPNnO&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id302877.jpg",
+    "category": "materii-suplimentare",
+    "price": "66,99 Lei"
+  },
+  {
+    "title": "Spark 2 - Grammar",
+    "brand": "Jenny Dooley, Virginia Evans",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/302878",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=i-hijrbLYUU-&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id302878.jpg",
+    "category": "materii-suplimentare",
+    "price": "47,00 Lei"
+  },
+  {
+    "title": "Spark 2 - Class CDs",
+    "brand": "Jenny Dooley, Virginia Evans",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/302879",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ZHGAF7NgX9Vs&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id302879.jpg",
+    "category": "materii-suplimentare",
+    "price": "84,00 Lei"
+  },
+  {
+    "title": "100-Year-Old Romanian Recipes and Advice from My Great Grandmother. My Family s Story",
+    "brand": "Cristina Popa Tache",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/392831",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=HzNqyiP2KBZl&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id392831.jpg",
+    "category": "materii-suplimentare",
+    "price": "28,50 Lei"
+  },
+  {
+    "title": "Gramatica limbii italiene contemporane cu exemple practice",
+    "brand": "Editura Linghea",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/189662",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=h42th70YtRpl&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id189662.jpg",
+    "category": "materii-suplimentare",
+    "price": "42,16 Lei",
+    "oldPrice": "52,70 Lei",
+    "discount": "20%"
+  },
+  {
+    "title": "Limba japoneza. Simplu si eficient. Caiet de exercitii (editia a IV-a revazuta si adaugita)",
+    "brand": "Neculai Amalinei, Ana-Maria Fujii",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/437653",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=itmOH-i3E2zV&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id437653.jpg",
+    "category": "materii-suplimentare",
+    "price": "47,52 Lei",
+    "oldPrice": "52,80 Lei",
+    "discount": "10%"
+  },
+  {
+    "title": "Les Miserables",
+    "brand": "Victor Hugo",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/488038",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=UfyrBfDeN82n&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id488038.jpg",
+    "category": "materii-suplimentare",
+    "price": "57,10 Lei"
   }
 ]
