@@ -63,7 +63,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=00146b1af&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/27056/27055133-1-small-1.jpg",
     "category": "carti-parenting",
-    "price": "96,00 Lei"
+    "price": "76,80 Lei",
+    "oldPrice": "96,00 Lei",
+    "discount": "20%"
   },
   {
     "title": "Cartea copilului supraincarcat emotional - Allison Edwards",
@@ -2260,18 +2262,6 @@
     "discount": "5%"
   },
   {
-    "title": "Metoda daneza de crestere a copilului - Jessica Joelle Alexander, Iben Dissing Sandahl",
-    "brand": "Jessica Joelle Alexander",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/carte/metoda-daneza-de-crestere-a-copilului-jessica-joelle-alexander-iben-dissing/1255138?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=950fcd3db&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/1256/1255138-1-small-1.jpg",
-    "category": "carti-parenting",
-    "price": "35,99 Lei",
-    "oldPrice": "44,99 Lei",
-    "discount": "20%"
-  },
-  {
     "title": "Cei sapte ani de acasa",
     "brand": "libris.ro",
     "sourceSite": "libris.ro",
@@ -2652,18 +2642,6 @@
     "image": "https://www.libris.ro/img/pozeprod/28816/28815948-1-small-1.jpg",
     "category": "carti-parenting",
     "price": "62,38 Lei"
-  },
-  {
-    "title": "Ghidul mamei maniace - Allison Mitchell",
-    "brand": "Allison Mitchell",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/carte/ghidul-mamei-maniace-allison-mitchell/689689?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=d9859b327&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/690/689689-1-small-1.jpg",
-    "category": "carti-parenting",
-    "price": "10,00 Lei",
-    "oldPrice": "18,00 Lei",
-    "discount": "44%"
   },
   {
     "title": "Acasa - Ioana Chicet-Macoveiciuc",
@@ -4038,18 +4016,6 @@
     "image": "https://www.libris.ro/img/pozeprod/44475/44474472-1-small-1.jpg?ver=1762774163",
     "category": "carti-parenting",
     "price": "61,00 Lei"
-  },
-  {
-    "title": "Albumul bebelusului (Bleu)",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/carte/albumul-bebelusului-bleu/568109?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=NPbc6CnShH36&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/569/568109-1-small-1.jpg",
-    "category": "carti-parenting",
-    "price": "75,05 Lei",
-    "oldPrice": "79,00 Lei",
-    "discount": "5%"
   },
   {
     "title": "Ce gateste mami - Rebecca Wilson",
@@ -8766,16 +8732,6 @@
     "price": "48,39 Lei"
   },
   {
-    "title": "Kit pentru dezvoltarea atentiei si a memoriei - Loredana Bejan",
-    "brand": "Loredana Bejan",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/carte/kit-pentru-dezvoltarea-atentiei-si-a-memoriei-loredana-bejan/44343467?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Yj1ArpIYdJkP&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/44344/44343467-1-small-1.jpg?ver=1761308203",
-    "category": "carti-parenting",
-    "price": "70,00 Lei"
-  },
-  {
     "title": "Kit de evaluare logopedica - Laura Hardalau, Loredana Bejan",
     "brand": "Laura Hardalau",
     "sourceSite": "libris.ro",
@@ -9710,5 +9666,25 @@
     "image": "https://www.libris.ro/farapoza1.jpg",
     "category": "carti-parenting",
     "price": "150,00 Lei"
+  },
+  {
+    "title": "Metoda daneza de crestere a copilului",
+    "brand": "Alexander Jessica Joelle, Iben Sandahl",
+    "sourceSite": "carturesti.ro",
+    "productUrl": "https://carturesti.ro/carte/metoda-daneza-de-crestere-a-copilului-23093000",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=4acd26e15&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "image": "https://product-images.dc5.ro/23093000-1.jpeg",
+    "category": "carti-parenting",
+    "price": "44,99 Lei"
+  },
+  {
+    "title": "Paletar logopedic - Loredana Bejan, Laura Hardalau",
+    "brand": "Loredana Bejan",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/carte/paletar-logopedic-loredana-bejan-laura-hardalau/44343572?utm_source=2parale&utm_medium=feed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=86Mw8j0mp6tE&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/img/pozeprod/44344/44343572-1-small-1.jpg?ver=1761553324",
+    "category": "carti-parenting",
+    "price": "70,00 Lei"
   }
 ]
