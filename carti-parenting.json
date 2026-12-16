@@ -2250,18 +2250,6 @@
     "discount": "5%"
   },
   {
-    "title": "Montessori de la nastere la 3 ani - Charlotte Poussin",
-    "brand": "Charlotte Poussin",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/carte/montessori-de-la-nastere-la-3-ani-charlotte-poussin/1162948?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=8f12cbd9c&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/1163/1162948-1-small-1.jpg",
-    "category": "carti-parenting",
-    "price": "48,20 Lei",
-    "oldPrice": "50,74 Lei",
-    "discount": "5%"
-  },
-  {
     "title": "Cei sapte ani de acasa",
     "brand": "libris.ro",
     "sourceSite": "libris.ro",
@@ -2578,18 +2566,6 @@
     "image": "https://www.libris.ro/img/pozeprod/35193/35192801-1-small-1.jpg",
     "category": "carti-parenting",
     "price": "40,18 Lei"
-  },
-  {
-    "title": "Drama copilului interior. Prizonieri ai copilariei in cautarea adevaratului sine - Alice Miller",
-    "brand": "Alice Miller",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/carte/drama-copilului-interior-prizonieri-ai-copilariei-in-cautarea-adevaratului-sine/35283696?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=27e49dc59&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/35284/35283696-1-small-1.jpg",
-    "category": "carti-parenting",
-    "price": "38,00 Lei",
-    "oldPrice": "40,00 Lei",
-    "discount": "5%"
   },
   {
     "title": "Iubire neconditionata pentru copilul tau - Alfie Kohn",
@@ -3153,9 +3129,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=c3db8b42d&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/38393/38392613-1-small-1.jpg?ver=1774956122",
     "category": "carti-parenting",
-    "price": "51,30 Lei",
+    "price": "48,60 Lei",
     "oldPrice": "54,00 Lei",
-    "discount": "5%"
+    "discount": "10%"
   },
   {
     "title": "Micul dictionar ilustrat al crizelor adolescentului - Anne-Claire Kleindienst, Lynda Corazza",
@@ -9663,7 +9639,7 @@
     "sourceSite": "libris.ro",
     "productUrl": "https://www.libris.ro/carte/dezvoltarea-abilitatilor-fundamentale-pentru-invatare-valeria-balaban/49326865?utm_source=2parale&utm_medium=feed",
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=RGn-mwYeWJv0&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/farapoza1.jpg",
+    "image": "https://www.libris.ro/img/pozeprod/49327/49326865-1-small-1.jpg?ver=1797329079",
     "category": "carti-parenting",
     "price": "150,00 Lei"
   },
@@ -9686,5 +9662,25 @@
     "image": "https://www.libris.ro/img/pozeprod/44344/44343572-1-small-1.jpg?ver=1761553324",
     "category": "carti-parenting",
     "price": "70,00 Lei"
+  },
+  {
+    "title": "Montessori de la nastere la 3 ani",
+    "brand": "Charlotte Poussin",
+    "sourceSite": "carturesti.ro",
+    "productUrl": "https://carturesti.ro/carte/montessori-de-la-nastere-la-3-ani-1660825",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=024103f25&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "image": "https://product-images.dc5.ro/1660825-1.jpeg",
+    "category": "carti-parenting",
+    "price": "51,00 Lei"
+  },
+  {
+    "title": "Sase Sasi In Sase Saci - Manual De Dictie - Carmen Ivanov",
+    "brand": "Carmen Ivanov",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/carte/sase-sasi-in-sase-saci-manual-de-dictie-carmen-ivanov/929802?utm_source=2parale&utm_medium=feed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=MgPbqRIxbs6b&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/img/pozeprod/930/929802-1-small-1.jpg",
+    "category": "carti-parenting",
+    "price": "99,00 Lei"
   }
 ]
