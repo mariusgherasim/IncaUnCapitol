@@ -9634,16 +9634,6 @@
     "price": "35,00 Lei"
   },
   {
-    "title": "Dezvoltarea abilitatilor fundamentale pentru invatare - valeria balaban",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/carte/dezvoltarea-abilitatilor-fundamentale-pentru-invatare-valeria-balaban/49326865?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=RGn-mwYeWJv0&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/49327/49326865-1-small-1.jpg?ver=1797329079",
-    "category": "carti-parenting",
-    "price": "150,00 Lei"
-  },
-  {
     "title": "Metoda daneza de crestere a copilului",
     "brand": "Alexander Jessica Joelle, Iben Sandahl",
     "sourceSite": "carturesti.ro",
@@ -9682,5 +9672,15 @@
     "image": "https://www.libris.ro/img/pozeprod/930/929802-1-small-1.jpg",
     "category": "carti-parenting",
     "price": "99,00 Lei"
+  },
+  {
+    "title": "Culegere de jocuri logopedice - Laura Hardalau",
+    "brand": "Laura Hardalau",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/carte/culegere-de-jocuri-logopedice-laura-hardalau/42455882?utm_source=2parale&utm_medium=feed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=8AvRfdQINjWz&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/img/pozeprod/42456/42455882-1-small-1.jpg",
+    "category": "carti-parenting",
+    "price": "60,00 Lei"
   }
 ]
