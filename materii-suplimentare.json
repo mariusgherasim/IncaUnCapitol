@@ -8167,7 +8167,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=981b4cd1e&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/41879/41878956-1-small-1.jpg",
     "category": "materii-suplimentare",
-    "price": "63,00 Lei"
+    "price": "56,70 Lei",
+    "oldPrice": "63,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Legal English: Lexicological Structures and Terminology - Marina-Cristiana Rotaru",
@@ -32036,5 +32038,101 @@
     "price": "23,13 Lei",
     "oldPrice": "36,90 Lei",
     "discount": "37%"
+  },
+  {
+    "title": "Complete Preliminary for Schools Student s Book without Answers with Online Practice and Workbook without Answers with Audio Download For the Revised Exam from 2020",
+    "brand": "Peter May, Emma Heyderman, Caroline Cooke",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/379218",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Qi6rzDcUj0kH&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id379218.jpg",
+    "category": "materii-suplimentare",
+    "price": "145,90 Lei"
+  },
+  {
+    "title": "Spark 3 - Grammar",
+    "brand": "Jenny Dooley, Virginia Evans",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/302887",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ioFW72XbZ5xL&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id302887.jpg",
+    "category": "materii-suplimentare",
+    "price": "47,00 Lei"
+  },
+  {
+    "title": "I miei primi esercizi di grammatica italiana livelli A1-A2",
+    "brand": "Corina Anton",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/510854",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=TbkJepI6ASc-&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id510854.jpg",
+    "category": "materii-suplimentare",
+    "price": "38,90 Lei"
+  },
+  {
+    "title": "501 verbe germane",
+    "brand": "Catalina Popovici, Henry Strutz",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/142592",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=WiYFbmAj7Xk_&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id142592.jpg",
+    "category": "materii-suplimentare",
+    "price": "80,82 Lei",
+    "oldPrice": "89,80 Lei",
+    "discount": "10%"
+  },
+  {
+    "title": "Dictionar Francez-Roman, Roman-Francez",
+    "brand": "Stefan Savescu",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/376715",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=3Zaun5AcjSvL&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id376715.jpg",
+    "category": "materii-suplimentare",
+    "price": "46,62 Lei",
+    "oldPrice": "51,80 Lei",
+    "discount": "10%"
+  },
+  {
+    "title": "Cambridge English Qualifications Young Learners Practice Tests Pre A1 Starters Pack. Updated for 2018",
+    "brand": "Petrina Cliff",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/308332",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=QV23lInPcwux&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id308332.jpg",
+    "category": "materii-suplimentare",
+    "price": "146,14 Lei"
+  },
+  {
+    "title": "Get smart Plus 3. Workbook & Audio CD",
+    "brand": "H. Q. Mitchell",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/319172",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=BHKo5MDHshUf&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id319172.jpg",
+    "category": "materii-suplimentare",
+    "price": "31,70 Lei"
+  },
+  {
+    "title": "Dictionar de simboluri (I+II)",
+    "brand": "Hans Biedermann",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/12131",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=65hPri_nF6wb&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id12131.jpg",
+    "category": "materii-suplimentare",
+    "price": "63,94 Lei",
+    "oldPrice": "79,92 Lei",
+    "discount": "20%"
+  },
+  {
+    "title": "Ghid de conversatie cu CD Roman-Englez",
+    "brand": "Cosmina Draghici",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/187491",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ne1mZkRa7P-O&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id187491.jpg",
+    "category": "materii-suplimentare",
+    "price": "28,50 Lei"
   }
 ]

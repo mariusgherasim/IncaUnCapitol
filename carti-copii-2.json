@@ -71,9 +71,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=6c74f1e61&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/27102/27101074-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "36,00 Lei",
+    "price": "34,10 Lei",
     "oldPrice": "37,89 Lei",
-    "discount": "5%"
+    "discount": "10%"
   },
   {
     "title": "Cum a ajuns regele din Elfhame sa urasca povestile - Holly Black",
@@ -83,7 +83,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=09337df32&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/21291/21290972-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "79,29 Lei"
+    "price": "71,36 Lei",
+    "oldPrice": "79,29 Lei",
+    "discount": "10%"
   },
   {
     "title": "Ghicitori cu indicii - Maria Chirtoaca",
@@ -93,7 +95,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=3ef260dc9&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/19030/19029572-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "13,00 Lei"
+    "price": "11,70 Lei",
+    "oldPrice": "13,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Jocuri si activitati matematice pentru grupa mare - Rodica Cislariu, Lucica Nicolau",
@@ -115,7 +119,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=acc01da8c&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/13302/13301725-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "23,25 Lei"
+    "price": "20,93 Lei",
+    "oldPrice": "23,25 Lei",
+    "discount": "10%"
   },
   {
     "title": "Mami si tati se poarta foarte ciudat - Ioana Chicet-Macoveiciuc",
@@ -125,9 +131,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=6ee5102b5&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/13218/13217485-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "44,65 Lei",
+    "price": "42,30 Lei",
     "oldPrice": "47,00 Lei",
-    "discount": "5%"
+    "discount": "10%"
   },
   {
     "title": "Momente si schite - Ion Luca Caragiale",
@@ -137,7 +143,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=8d8d743e2&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/12909/12908319-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "19,50 Lei"
+    "price": "17,55 Lei",
+    "oldPrice": "19,50 Lei",
+    "discount": "10%"
   },
   {
     "title": "Ne jucam cu dinozauri nr. 1",
@@ -147,7 +155,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=5a436bcc7&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/11009/11008144-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "15,86 Lei"
+    "price": "14,27 Lei",
+    "oldPrice": "15,86 Lei",
+    "discount": "10%"
   },
   {
     "title": "Razboi si pace - Lev Tolstoi, Mary Sebag-Montefiore",
@@ -157,9 +167,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=aa17753be&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/10868/10867376-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "32,15 Lei",
+    "price": "30,46 Lei",
     "oldPrice": "33,84 Lei",
-    "discount": "5%"
+    "discount": "10%"
   },
   {
     "title": "Pisicile Razboinice Vol.13: Puterea celor trei. Viziunea - Erin Hunter",
@@ -181,9 +191,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ea373daf3&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/1166/1165979-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "20,90 Lei",
+    "price": "19,80 Lei",
     "oldPrice": "22,00 Lei",
-    "discount": "5%"
+    "discount": "10%"
   },
   {
     "title": "Alfabetul sa-l invete toate mintile istete! - Liviu Stanila, Horia Crisan",
@@ -193,7 +203,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=bbc15df91&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/28337/28336595-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "11,89 Lei"
+    "price": "10,70 Lei",
+    "oldPrice": "11,89 Lei",
+    "discount": "10%"
   },
   {
     "title": "Casa Secretelor Vol.3: Infruntarea dintre lumi - Chris Columbus, Ned Vizzini",
@@ -203,7 +215,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=86f1ffbfc&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/21046/21045571-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "58,58 Lei"
+    "price": "52,72 Lei",
+    "oldPrice": "58,58 Lei",
+    "discount": "10%"
   },
   {
     "title": "Karlsson-de-pe-acoperis zboara din nou - Astrid Lindgren",
@@ -213,7 +227,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=e1363d963&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/27870/27869212-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "44,44 Lei"
+    "price": "40,00 Lei",
+    "oldPrice": "44,44 Lei",
+    "discount": "10%"
   },
   {
     "title": "Tati, vreau sa ne jucam! - Sandra Grimm",
@@ -223,9 +239,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=851228e10&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/1255/1254812-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "26,60 Lei",
+    "price": "25,20 Lei",
     "oldPrice": "28,00 Lei",
-    "discount": "5%"
+    "discount": "10%"
   },
   {
     "title": "Prima mea carte despre fizica cuantica - Sheddad Kaid-Salah Ferron, Eduard Altarriba",
@@ -235,9 +251,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=e1f4ebd60&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/20870/20869408-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "72,31 Lei",
+    "price": "68,51 Lei",
     "oldPrice": "76,12 Lei",
-    "discount": "5%"
+    "discount": "10%"
   },
   {
     "title": "Aurit - Marissa Meyer",
@@ -247,7 +263,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=4511533dd&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/27729/27728260-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "72,94 Lei"
+    "price": "65,65 Lei",
+    "oldPrice": "72,94 Lei",
+    "discount": "10%"
   },
   {
     "title": "Familia de pisici a lui Mog. Mog in gradina - Judith Kerr",
@@ -257,7 +275,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=d3f27221a&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/29128/29127994-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "45,00 Lei"
+    "price": "40,50 Lei",
+    "oldPrice": "45,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Luna si padurea magica. Un secret in gherute de pisica Vol.2 - Usch Luhn",
@@ -267,7 +287,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=d38d4f989&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/29158/29157051-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "48,00 Lei"
+    "price": "43,20 Lei",
+    "oldPrice": "48,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Recreatia mare - Mircea Santimbreanu",
@@ -277,9 +299,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=803b7f9b6&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/35099/35098133-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "55,14 Lei",
+    "price": "52,24 Lei",
     "oldPrice": "58,04 Lei",
-    "discount": "5%"
+    "discount": "10%"
   },
   {
     "title": "Trag cu ochiul - Ruth Brown",
@@ -289,7 +311,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=6adbd338f&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/32895/32894596-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "48,00 Lei"
+    "price": "43,20 Lei",
+    "oldPrice": "48,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Amintiri din copilarie - Ion Creanga",
@@ -311,7 +335,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=c0b4b43c2&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/35461/35460761-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "109,00 Lei"
+    "price": "98,10 Lei",
+    "oldPrice": "109,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Max petrece noaptea fara cort - Christian Tielmann",
@@ -321,7 +347,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=90133ca8b&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/35553/35552783-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "33,84 Lei"
+    "price": "30,46 Lei",
+    "oldPrice": "33,84 Lei",
+    "discount": "10%"
   },
   {
     "title": "Fabule - Grigore Alexandrescu",
@@ -331,9 +359,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=d538a28cf&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/625/624160-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "17,10 Lei",
+    "price": "16,20 Lei",
     "oldPrice": "18,00 Lei",
-    "discount": "5%"
+    "discount": "10%"
   },
   {
     "title": "Ciclul vietii. O calatorie despre evolutia naturii - Gabby Dawnay, Margaux Samson Abadie",
@@ -343,7 +371,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=80133ffdb&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/36458/36457057-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "135,31 Lei"
+    "price": "121,78 Lei",
+    "oldPrice": "135,31 Lei",
+    "discount": "10%"
   },
   {
     "title": "Luna si padurea magica. Un ras cu ochii verzi Vol.5 - Usch Luhn",
@@ -353,7 +383,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=5780caa65&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/35886/35885185-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "48,00 Lei"
+    "price": "43,20 Lei",
+    "oldPrice": "48,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Nicolaus Miazanoapte si Batalia cu Regele Cosmar. Seria Strajerii Copilariei Cartea 1 - Laura Geringer, William Joyce",
@@ -363,7 +395,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=f3a0fe5ad&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/35886/35885332-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "49,49 Lei"
+    "price": "44,54 Lei",
+    "oldPrice": "49,49 Lei",
+    "discount": "10%"
   },
   {
     "title": "Cifre istete. Matematica 5-6 ani - Viorica Zagorodniuc, Natalia Zotea, Lucia Mihaila, Tatiana Tcaci, Ecaterina Schimbator",
@@ -373,7 +407,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=40cecf0da&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/37950/37949723-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "18,00 Lei"
+    "price": "16,20 Lei",
+    "oldPrice": "18,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "O lume de colorat Vol.1: animale salbatice, animale domestice, animale marine - Dan Negrut",
@@ -383,7 +419,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=b47fcb251&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/38176/38175613-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "13,90 Lei"
+    "price": "12,51 Lei",
+    "oldPrice": "13,90 Lei",
+    "discount": "10%"
   },
   {
     "title": "Jurnal de lectura. Invata, viseaza, citeste!",
@@ -405,7 +443,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=7c8e6fff4&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/13320/13319704-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "190,00 Lei"
+    "price": "171,00 Lei",
+    "oldPrice": "190,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Uriasul Tyrannosaurus Rex - Nuria Roca, Alejandro Algarra",
@@ -427,7 +467,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=00e1395ac&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/39621/39620931-1-small-1.jpg?ver=1788163039",
     "category": "carti-copii",
-    "price": "48,00 Lei"
+    "price": "43,20 Lei",
+    "oldPrice": "48,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Invatam sa numaram. Metode eficiente",
@@ -437,7 +479,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=dd26d196d&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/41198/41197891-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "27,75 Lei"
+    "price": "24,98 Lei",
+    "oldPrice": "27,75 Lei",
+    "discount": "10%"
   },
   {
     "title": "Micutul Nicolas in vacanta - Rene Goscinny",
@@ -447,7 +491,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=461aa67af&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/41579/41578915-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "44,44 Lei"
+    "price": "40,00 Lei",
+    "oldPrice": "44,44 Lei",
+    "discount": "10%"
   },
   {
     "title": "Wolf Hollow - Lauren Wolk",
@@ -457,7 +503,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=aef167135&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/41583/41582919-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "44,44 Lei"
+    "price": "40,00 Lei",
+    "oldPrice": "44,44 Lei",
+    "discount": "10%"
   },
   {
     "title": "Emotiile lui Noni. Sunt vinovat! - Aurelie Chien Chow Chine",
@@ -467,9 +515,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=428ed453a&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/21341/21340775-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "28,13 Lei",
+    "price": "26,65 Lei",
     "oldPrice": "29,61 Lei",
-    "discount": "5%"
+    "discount": "10%"
   },
   {
     "title": "Permis pentru a fi copil - Martin Page, Ronan Badel",
@@ -479,7 +527,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=76e0938e4&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/42140/42139713-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "44,40 Lei"
+    "price": "39,96 Lei",
+    "oldPrice": "44,40 Lei",
+    "discount": "10%"
   },
   {
     "title": "Distractie educativa pentru prichindei Vol.2",
@@ -494,16 +544,6 @@
     "discount": "20%"
   },
   {
-    "title": "Copacul cu 26 etaje - Andy Griffiths",
-    "brand": "Andy Griffiths",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/carte/copacul-cu-26-etaje-andy-griffiths/42435995?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=7WSkWwWW8qyL&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/42436/42435995-1-small-1.jpg",
-    "category": "carti-copii",
-    "price": "58,58 Lei"
-  },
-  {
     "title": "Roata sfaramata - Gabriel Wilson",
     "brand": "Gabriel Wilson",
     "sourceSite": "libris.ro",
@@ -511,7 +551,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ZxcnmBnUikAu&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/42444/42443975-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "106,00 Lei"
+    "price": "95,40 Lei",
+    "oldPrice": "106,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "O aterizare cu peripetii - Walko",
@@ -521,9 +563,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=5maP-1xUTeIg&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/1195/1194489-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "36,17 Lei",
+    "price": "34,26 Lei",
     "oldPrice": "38,07 Lei",
-    "discount": "5%"
+    "discount": "10%"
   },
   {
     "title": "Soricelul Fursec si o intamplare neasteptata - Simona Epure",
@@ -533,7 +575,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ZMvzuJf0kSEK&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/42444/42443751-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "52,00 Lei"
+    "price": "46,80 Lei",
+    "oldPrice": "52,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Invatam sa spunem L si R. Carti de joc - Laura Hardalau",
@@ -543,7 +587,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=3nxhOn5TVUM8&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/42456/42455938-1-small-1.jpg?ver=1773149213",
     "category": "carti-copii",
-    "price": "37,00 Lei"
+    "price": "33,30 Lei",
+    "oldPrice": "37,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "In casa bunicilor - Ionel Teodoreanu",
@@ -565,7 +611,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=RXe4VA_MISyJ&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/44344/44343068-1-small-1.jpg?ver=1761301257",
     "category": "carti-copii",
-    "price": "49,49 Lei"
+    "price": "44,54 Lei",
+    "oldPrice": "49,49 Lei",
+    "discount": "10%"
   },
   {
     "title": "Dezvoltarea vorbirii. Notiuni opuse - Laura Hardalau",
@@ -575,7 +623,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Rn76fEFmcTXJ&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/44344/44343579-1-small-1.jpg?ver=1761308606",
     "category": "carti-copii",
-    "price": "37,00 Lei"
+    "price": "33,30 Lei",
+    "oldPrice": "37,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Emotijovia. Jocul emotiilor - Ion-Ovidiu Panisoara",
@@ -585,9 +635,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=bpk2Sbxq6ElL&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/12084/12083875-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "93,10 Lei",
+    "price": "88,20 Lei",
     "oldPrice": "98,00 Lei",
-    "discount": "5%"
+    "discount": "10%"
   },
   {
     "title": "Sofia si pantofii magici Vol.3: Aripile fermecate - Usch Luhn",
@@ -597,7 +647,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=lMSe5bY2SP0F&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/44345/44344356-1-small-1.jpg?ver=1761653174",
     "category": "carti-copii",
-    "price": "48,00 Lei"
+    "price": "43,20 Lei",
+    "oldPrice": "48,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Timm Thaler sau Rasul vandut - James Kruss",
@@ -607,7 +659,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=2m3G9vz8rm8q&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/44975/44974832-1-small-1.jpg?ver=1765530856",
     "category": "carti-copii",
-    "price": "49,49 Lei"
+    "price": "44,54 Lei",
+    "oldPrice": "49,49 Lei",
+    "discount": "10%"
   },
   {
     "title": "Micutul Nicolas si prietenii lui. Seria Micutul Nicolas Vol.4 - Rene Goscinny",
@@ -617,7 +671,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=_NL_oUyf32mH&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/45038/45037839-1-small-1.jpg?ver=1766389594",
     "category": "carti-copii",
-    "price": "44,44 Lei"
+    "price": "40,00 Lei",
+    "oldPrice": "44,44 Lei",
+    "discount": "10%"
   },
   {
     "title": "Povestiri dupa Shakespeare Vol.1 - Charles Lamb, Mary Lamb",
@@ -627,7 +683,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=dz6E6s0Z38Ei&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/45039/45038364-1-small-1.jpg?ver=1766478297",
     "category": "carti-copii",
-    "price": "68,68 Lei"
+    "price": "61,81 Lei",
+    "oldPrice": "68,68 Lei",
+    "discount": "10%"
   },
   {
     "title": "Calatoria lui Charlie - Christopher Paul Curtis",
@@ -637,7 +695,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Ym-5NyIS7ZWJ&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/45685/45684247-1-small-1.jpg?ver=1772019810",
     "category": "carti-copii",
-    "price": "44,44 Lei"
+    "price": "40,00 Lei",
+    "oldPrice": "44,44 Lei",
+    "discount": "10%"
   },
   {
     "title": "Lama Lama, ce dezordine! - Anna Dewdney",
@@ -659,7 +719,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=vj2Y8uQAIbwH&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/46926/46925662-1-small-1.jpg?ver=1779178551",
     "category": "carti-copii",
-    "price": "75,00 Lei"
+    "price": "67,50 Lei",
+    "oldPrice": "75,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Povesti, povestiri. Lecturi suplimentare - Ion Creanga",
@@ -669,7 +731,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=qoYdgDQ-TTNI&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47010/47009067-1-small-1.jpg?ver=1781691396",
     "category": "carti-copii",
-    "price": "30,00 Lei"
+    "price": "27,00 Lei",
+    "oldPrice": "30,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Careuri magice nr.6. Integrame pentru copii",
@@ -691,9 +755,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=TUF4GSTxUXnG&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/20873/20872151-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "60,26 Lei",
+    "price": "57,09 Lei",
     "oldPrice": "63,43 Lei",
-    "discount": "5%"
+    "discount": "10%"
   },
   {
     "title": "Firimitucarul - Aura Veres",
@@ -703,7 +767,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ViR0F6FzZ9PX&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47022/47021499-1-small-1.jpg?ver=1786080235",
     "category": "carti-copii",
-    "price": "57,00 Lei"
+    "price": "51,30 Lei",
+    "oldPrice": "57,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Spiridusul de Craciun si magia usii secrete - Usch Luhn, Yvonne Sundag",
@@ -713,7 +779,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=D3mZxaqsu6Am&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/38414/38413333-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "50,74 Lei"
+    "price": "45,67 Lei",
+    "oldPrice": "50,74 Lei",
+    "discount": "10%"
   },
   {
     "title": "Superfotbalistii. Misterul arbitrilor adormiti - Roberto Santiago",
@@ -723,7 +791,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=UtzCsiWeYBYd&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/43931/43930397-1-small-1.jpg?ver=1",
     "category": "carti-copii",
-    "price": "58,00 Lei"
+    "price": "52,20 Lei",
+    "oldPrice": "58,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Patrunderea in lumea subacvatica. Seria Pimpinella, printesa marilor Vol.1 - Usch Luhn",
@@ -733,7 +803,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=D71ASRywlnoQ&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47021/47020771-1-small-1.jpg?ver=1786099073",
     "category": "carti-copii",
-    "price": "42,00 Lei"
+    "price": "37,80 Lei",
+    "oldPrice": "42,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Noroc cu laptele... - Neil Gaiman",
@@ -743,7 +815,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=NzTn-1YHgXR1&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47022/47021716-1-small-1.jpg?ver=1786441034",
     "category": "carti-copii",
-    "price": "39,39 Lei"
+    "price": "35,45 Lei",
+    "oldPrice": "39,39 Lei",
+    "discount": "10%"
   },
   {
     "title": "Aventurile lui Tintin Vol.2: Tintin in Congo - Herge",
@@ -753,7 +827,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=7q9rbwSdC9KI&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47022/47021646-1-small-1.jpg?ver=1786443854",
     "category": "carti-copii",
-    "price": "48,48 Lei"
+    "price": "43,63 Lei",
+    "oldPrice": "48,48 Lei",
+    "discount": "10%"
   },
   {
     "title": "Bravo, Peppa! Carte de activitati cu abtibilduri - Mark Baker, Neville Astley",
@@ -763,7 +839,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=kkzg6e-AU2A2&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47022/47021723-1-small-1.jpg?ver=1786445795",
     "category": "carti-copii",
-    "price": "38,38 Lei"
+    "price": "34,54 Lei",
+    "oldPrice": "38,38 Lei",
+    "discount": "10%"
   },
   {
     "title": "Lupo si Tumba - Petia Kokudeva",
@@ -773,7 +851,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Tls3-G6w_2Ti&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47022/47021709-1-small-1.jpg?ver=1786443087",
     "category": "carti-copii",
-    "price": "48,48 Lei"
+    "price": "43,63 Lei",
+    "oldPrice": "48,48 Lei",
+    "discount": "10%"
   },
   {
     "title": "Invata cu Peppa. Primele experimente",
@@ -783,7 +863,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=yWGaM_AGP7tp&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47023/47022528-1-small-1.jpg?ver=1786444865",
     "category": "carti-copii",
-    "price": "38,38 Lei"
+    "price": "34,54 Lei",
+    "oldPrice": "38,38 Lei",
+    "discount": "10%"
   },
   {
     "title": "Rowley prezinta: Povesti de groaza superformidabile - Jeff Kinney",
@@ -793,7 +875,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=-3prjg0yTkzn&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47023/47022535-1-small-1.jpg?ver=1786436252",
     "category": "carti-copii",
-    "price": "49,49 Lei"
+    "price": "44,54 Lei",
+    "oldPrice": "49,49 Lei",
+    "discount": "10%"
   },
   {
     "title": "Peppa si prietenii subacvatici. Carte de activitati cu abtibilduri - Mark Baker, Neville Astley",
@@ -803,7 +887,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=tq1WtTlMfhuS&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47023/47022570-1-small-1.jpg?ver=1786446649",
     "category": "carti-copii",
-    "price": "38,38 Lei"
+    "price": "34,54 Lei",
+    "oldPrice": "38,38 Lei",
+    "discount": "10%"
   },
   {
     "title": "Musafirii (lui Micut) se poarat ciudat - Ioana Chicet-Macoveiciuc",
@@ -813,7 +899,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=lPg3VLH8LIT9&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47022/47021569-1-small-1.jpg?ver=1786523062",
     "category": "carti-copii",
-    "price": "56,00 Lei"
+    "price": "50,40 Lei",
+    "oldPrice": "56,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Cronicile padurii. Legenda lupilor albi - Alec Blenche",
@@ -823,9 +911,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=cBskQFmsN5AI&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/13310/13309031-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "46,55 Lei",
+    "price": "44,10 Lei",
     "oldPrice": "49,00 Lei",
-    "discount": "5%"
+    "discount": "10%"
   },
   {
     "title": "Pe scena - Raina Telgemeier",
@@ -835,7 +923,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=yYGKMTzpOQQ-&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/38402/38401286-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "58,58 Lei"
+    "price": "52,72 Lei",
+    "oldPrice": "58,58 Lei",
+    "discount": "10%"
   },
   {
     "title": "Atlasul animalelor - Federico Gomez",
@@ -845,7 +935,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=A3adoVGMbBDo&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47848/47847905-1-small-1.jpg?ver=1786702214",
     "category": "carti-copii",
-    "price": "79,00 Lei"
+    "price": "71,10 Lei",
+    "oldPrice": "79,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Atlasul pamantului - Ana Delgado",
@@ -855,7 +947,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=urd88waN6jKA&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47848/47847912-1-small-1.jpg?ver=1786702223",
     "category": "carti-copii",
-    "price": "79,00 Lei"
+    "price": "71,10 Lei",
+    "oldPrice": "79,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Continentele si animalele lumii - Daniela Dosa",
@@ -865,7 +959,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=fSled2cgN7eD&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47848/47847961-1-small-1.jpg?ver=1786962041",
     "category": "carti-copii",
-    "price": "28,00 Lei"
+    "price": "25,20 Lei",
+    "oldPrice": "28,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Rory Scanteie si elefantul din camera - Hugh Bonneville",
@@ -875,7 +971,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ZzfnSHEb_jIW&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47849/47848542-1-small-1.jpg?ver=1786954357",
     "category": "carti-copii",
-    "price": "60,50 Lei"
+    "price": "54,45 Lei",
+    "oldPrice": "60,50 Lei",
+    "discount": "10%"
   },
   {
     "title": "Dezvoltam logica cu abtibilduri: Casuta",
@@ -885,7 +983,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=d83b58bda&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/10899/10898682-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "13,00 Lei"
+    "price": "11,70 Lei",
+    "oldPrice": "13,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Sarbatori cu surprize (Carte gigant) - Florentina Chifu",
@@ -919,7 +1019,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=147324dd0&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/1167/1166114-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "49,49 Lei"
+    "price": "44,54 Lei",
+    "oldPrice": "49,49 Lei",
+    "discount": "10%"
   },
   {
     "title": "Danny Dingle. Grozavul Picior-de-Fier - Angie Lake",
@@ -953,7 +1055,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=61ccd93ae&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/1254/1253784-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "51,00 Lei"
+    "price": "45,90 Lei",
+    "oldPrice": "51,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Paco si fanfara. Carte sonora - Magali Le Huche",
@@ -963,7 +1067,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=f8d14163a&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/24315/24314430-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "76,00 Lei"
+    "price": "68,40 Lei",
+    "oldPrice": "76,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "O intalnire magica! Citesc usor! Nivelul 1 - Evelyne Barge, Marco Overzee",
@@ -985,9 +1091,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=07240bc92&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/569/568272-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "30,04 Lei",
+    "price": "28,46 Lei",
     "oldPrice": "31,62 Lei",
-    "discount": "5%"
+    "discount": "10%"
   },
   {
     "title": "Tabla inmultirii cu abtibilduri",
@@ -997,9 +1103,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=f94f1c810&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/831/830300-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "25,11 Lei",
+    "price": "23,79 Lei",
     "oldPrice": "26,43 Lei",
-    "discount": "5%"
+    "discount": "10%"
   },
   {
     "title": "Cele mai frumoase... Fabule de Grigore Alexandrescu",
@@ -1021,7 +1127,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=69729767c&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/11059/11058533-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "18,93 Lei"
+    "price": "17,04 Lei",
+    "oldPrice": "18,93 Lei",
+    "discount": "10%"
   },
   {
     "title": "Ratusca cea urata. Povestile copilariei - Carte de colorat",
@@ -1031,7 +1139,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=2912d9a30&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/21007/21006142-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "10,57 Lei"
+    "price": "9,51 Lei",
+    "oldPrice": "10,57 Lei",
+    "discount": "10%"
   },
   {
     "title": "Tifi Papadie. Cel mai bun prieten din lume - Andreas H. Schmachtl",
@@ -1041,9 +1151,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=18b6094d6&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/10887/10886259-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "42,18 Lei",
+    "price": "39,96 Lei",
     "oldPrice": "44,40 Lei",
-    "discount": "5%"
+    "discount": "10%"
   },
   {
     "title": "Dezvoltam logica cu abtibilduri: Locomotiva",
@@ -1053,7 +1163,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=f8af60194&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/10899/10898685-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "13,00 Lei"
+    "price": "11,70 Lei",
+    "oldPrice": "13,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Cand animalutele sunt obosite - Sabine Cuno",
@@ -1063,9 +1175,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=df36bde2d&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/21716/21715851-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "46,55 Lei",
+    "price": "44,10 Lei",
     "oldPrice": "49,00 Lei",
-    "discount": "5%"
+    "discount": "10%"
   },
   {
     "title": "Laboratorul de parfumuri - Anna Ruhe",
@@ -1099,19 +1211,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=a012fe009&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/27359/27358331-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "35,15 Lei",
+    "price": "33,30 Lei",
     "oldPrice": "37,00 Lei",
-    "discount": "5%"
-  },
-  {
-    "title": "Mac B. Micul spion Vol.2: Jaful imposibil - Mac Barnett",
-    "brand": "Mac Barnett",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/carte/mac-b-micul-spion-vol-2-jaful-imposibil-mac-barnett/28486997?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ab91c0fa6&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/28487/28486997-1-small-1.jpg",
-    "category": "carti-copii",
-    "price": "49,49 Lei"
+    "discount": "10%"
   },
   {
     "title": "De mergi astazi in padure - Rachel Piercey",
@@ -1121,7 +1223,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=d6c39a815&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/28541/28540127-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "75,00 Lei"
+    "price": "67,50 Lei",
+    "oldPrice": "75,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Razboiul Troian",
@@ -1155,7 +1259,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=fae64800d&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/29047/29046563-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "48,48 Lei"
+    "price": "43,63 Lei",
+    "oldPrice": "48,48 Lei",
+    "discount": "10%"
   },
   {
     "title": "Mark, baiatul care la 6 ani a salvat lumea - Kerekgyarto Istvan",
@@ -1177,7 +1283,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=6dc468737&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/12923/12922970-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "48,48 Lei"
+    "price": "43,63 Lei",
+    "oldPrice": "48,48 Lei",
+    "discount": "10%"
   },
   {
     "title": "Bela Bartok sau despre un print cioplit in lemn si alte lucruri interesante - Cristina Sarbu, Ana Sarbu",
@@ -1187,7 +1295,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=6fbc1b55d&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/35379/35378938-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "50,74 Lei"
+    "price": "45,67 Lei",
+    "oldPrice": "50,74 Lei",
+    "discount": "10%"
   },
   {
     "title": "Citeste in fiecare zi - Lucy Brownridge, Chloe Giordano",
@@ -1197,7 +1307,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=6ccfefc40&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/35553/35552258-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "61,31 Lei"
+    "price": "55,18 Lei",
+    "oldPrice": "61,31 Lei",
+    "discount": "10%"
   },
   {
     "title": "O scrisoare pierduta - I.L. Caragiale",
@@ -1231,7 +1343,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=60b231922&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/37325/37324441-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "29,61 Lei"
+    "price": "26,65 Lei",
+    "oldPrice": "29,61 Lei",
+    "discount": "10%"
   },
   {
     "title": "Cel mai bun prieten bun - Olivier Tallec",
@@ -1241,7 +1355,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=52366f5ce&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/38405/38404807-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "42,00 Lei"
+    "price": "37,80 Lei",
+    "oldPrice": "42,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Tom Sawyer - Mark Twain",
@@ -1263,7 +1379,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=8f710a971&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/1164/1163067-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "22,00 Lei"
+    "price": "19,80 Lei",
+    "oldPrice": "22,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Halle indrazneste - Paul David Tripp, Joe Hox",
@@ -1273,7 +1391,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=6498fc8cd&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/27290/27289472-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "49,00 Lei"
+    "price": "44,10 Lei",
+    "oldPrice": "49,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Tori iese din carapace - Jayne V. Clark, Joe Hox",
@@ -1283,7 +1403,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=c17efee4b&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/27290/27289479-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "49,00 Lei"
+    "price": "44,10 Lei",
+    "oldPrice": "49,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Secretele lui Dumbledore (Scenariul complet). Seria Animale fantastice Vol.3 - J. K. Rowling, Steve Kloves",
@@ -1293,7 +1415,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=dd08fcb2c&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/28488/28487074-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "58,58 Lei"
+    "price": "52,72 Lei",
+    "oldPrice": "58,58 Lei",
+    "discount": "10%"
   },
   {
     "title": "Imi place la gradinita! Start la invatare! Activitati integrate pentru grupa mare",
@@ -1315,7 +1439,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=z6EhKBQL-bIJ&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/44218/44217173-1-small-1.jpg?ver=1760507899",
     "category": "carti-copii",
-    "price": "43,00 Lei"
+    "price": "38,70 Lei",
+    "oldPrice": "43,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Marea enciclopedie ilustrata",
@@ -1325,7 +1451,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=wCIdbWD0RwkD&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/13275/13274646-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "40,00 Lei"
+    "price": "36,00 Lei",
+    "oldPrice": "40,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Descopera padurea! - Christine Kugler",
@@ -1335,7 +1463,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=1ytY7e1z4P86&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/27871/27870164-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "43,00 Lei"
+    "price": "38,70 Lei",
+    "oldPrice": "43,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Unicornii magici. Raul fermecat - Zanna Davidson",
@@ -1345,9 +1475,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=8EoKd-91nzRQ&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/27425/27424166-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "61,75 Lei",
+    "price": "58,50 Lei",
     "oldPrice": "65,00 Lei",
-    "discount": "5%"
+    "discount": "10%"
   },
   {
     "title": "Descopera primavara, vara, toamna si iarna! - Christine Kugler",
@@ -1357,7 +1487,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=g8HkzI1P7LIf&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47008/47007555-1-small-1.jpg?ver=1781263134",
     "category": "carti-copii",
-    "price": "47,00 Lei"
+    "price": "42,30 Lei",
+    "oldPrice": "47,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Invat despre natura. Regina bondar - Sandra Grimm",
@@ -1367,7 +1499,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Bx45EN0Toe-2&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47008/47007926-1-small-1.jpg?ver=1781516274",
     "category": "carti-copii",
-    "price": "47,00 Lei"
+    "price": "42,30 Lei",
+    "oldPrice": "47,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Minimoni, te plictisesti? - Rocio Bonilla",
@@ -1377,7 +1511,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=k4nXQF0hbaUH&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47013/47012546-1-small-1.jpg?ver=1782902466",
     "category": "carti-copii",
-    "price": "33,00 Lei"
+    "price": "29,70 Lei",
+    "oldPrice": "33,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Cum sa vorbesti si sa fii ascultat! - Sam Hutchinson",
@@ -1387,7 +1523,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=T6bWgxKqAwjR&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47849/47848521-1-small-1.jpg?ver=1787122389",
     "category": "carti-copii",
-    "price": "39,90 Lei"
+    "price": "35,91 Lei",
+    "oldPrice": "39,90 Lei",
+    "discount": "10%"
   },
   {
     "title": "Cum sa gandesti ca un om de stiinta! - Susan Martineau",
@@ -1397,7 +1535,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Xrugm1Qy4lWk&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47849/47848528-1-small-1.jpg?ver=1787124425",
     "category": "carti-copii",
-    "price": "39,90 Lei"
+    "price": "35,91 Lei",
+    "oldPrice": "39,90 Lei",
+    "discount": "10%"
   },
   {
     "title": "Cum sa intelegi si sa folosesti inteligenta artificiala! - Sam Hutchinson",
@@ -1407,7 +1547,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=MQUAk8zRr9uz&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47849/47848577-1-small-1.jpg?ver=1787123836",
     "category": "carti-copii",
-    "price": "39,90 Lei"
+    "price": "35,91 Lei",
+    "oldPrice": "39,90 Lei",
+    "discount": "10%"
   },
   {
     "title": "Cum sa pui totul sub semnul intrebarii! - Susan Martineau",
@@ -1417,7 +1559,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=_6cSDdHX1MM-&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47849/47848514-1-small-1.jpg?ver=1787121756",
     "category": "carti-copii",
-    "price": "39,90 Lei"
+    "price": "35,91 Lei",
+    "oldPrice": "39,90 Lei",
+    "discount": "10%"
   },
   {
     "title": "Sunt Pace: O carte despre Mindfulness - Susan Verde, Peter H. Reynolds",
@@ -1427,9 +1571,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=PI7BrHgScw8M&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/13326/13325177-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "39,17 Lei",
+    "price": "37,11 Lei",
     "oldPrice": "41,23 Lei",
-    "discount": "5%"
+    "discount": "10%"
   },
   {
     "title": "Cenusareasa. Povesti pentru cei foarte mici Ed.2026",
@@ -1535,7 +1679,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=n6vXoCiWc6M0&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47851/47850817-1-small-1.jpg?ver=1787211751",
     "category": "carti-copii",
-    "price": "34,00 Lei"
+    "price": "30,60 Lei",
+    "oldPrice": "34,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Bebe invata. Atinge, pipaie, priveste",
@@ -1557,7 +1703,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=5RQ5hUbluLd5&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47851/47850523-1-small-1.jpg?ver=1787218838",
     "category": "carti-copii",
-    "price": "53,00 Lei"
+    "price": "47,70 Lei",
+    "oldPrice": "53,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Joaca-te, invata si exploreaza. Spatiul",
@@ -1567,7 +1715,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=nepHyfJueXmF&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47851/47850831-1-small-1.jpg?ver=1787218105",
     "category": "carti-copii",
-    "price": "53,00 Lei"
+    "price": "47,70 Lei",
+    "oldPrice": "53,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Cartea mea de colorat: Kawaii. Albinuta Maia",
@@ -1577,7 +1727,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=KBsu0Gnb_c_q&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47851/47850838-1-small-1.jpg?ver=1787214019",
     "category": "carti-copii",
-    "price": "35,00 Lei"
+    "price": "31,50 Lei",
+    "oldPrice": "35,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Cartea mea cu ineluse. Cuvintele",
@@ -1587,7 +1739,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=I7MBSsGsg9mD&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47851/47850845-1-small-1.jpg?ver=1787209811",
     "category": "carti-copii",
-    "price": "39,00 Lei"
+    "price": "35,10 Lei",
+    "oldPrice": "39,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Cartea mea cu ineluse. Culorile",
@@ -1597,7 +1751,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=fy1UHOcn8o0a&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47851/47850852-1-small-1.jpg?ver=1787209801",
     "category": "carti-copii",
-    "price": "39,00 Lei"
+    "price": "35,10 Lei",
+    "oldPrice": "39,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Cartea mea de colorat: Kawaii. Pisicuta Rita",
@@ -1607,7 +1763,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=kKdjx1Q6z7aI&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47851/47850887-1-small-1.jpg?ver=1787214725",
     "category": "carti-copii",
-    "price": "35,00 Lei"
+    "price": "31,50 Lei",
+    "oldPrice": "35,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Strega Nona - Tomie dePaola",
@@ -1617,7 +1775,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=V_k44almAh1x&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/10870/10869630-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "48,48 Lei"
+    "price": "43,63 Lei",
+    "oldPrice": "48,48 Lei",
+    "discount": "10%"
   },
   {
     "title": "LEGO Spider-Man in actiune + Minifigurina LEGO",
@@ -1627,7 +1787,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=mWIND95i0K5N&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47849/47848612-1-small-1.jpg?ver=1787222352",
     "category": "carti-copii",
-    "price": "58,00 Lei"
+    "price": "52,20 Lei",
+    "oldPrice": "58,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Minecraft. Caiet de limba engleza 9-10 ani - Dan Whitehead, Jon Goulding",
@@ -1637,7 +1799,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Ef407B4fB6LB&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47851/47850873-1-small-1.jpg?ver=1787305346",
     "category": "carti-copii",
-    "price": "28,00 Lei"
+    "price": "25,20 Lei",
+    "oldPrice": "28,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Minecraft. Caiet de limba engleza 7-8 ani - Dan Whitehead, Jon Goulding",
@@ -1647,7 +1811,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=dyxEukzUZ0ml&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47851/47850859-1-small-1.jpg?ver=1787300993",
     "category": "carti-copii",
-    "price": "22,00 Lei"
+    "price": "19,80 Lei",
+    "oldPrice": "22,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Minecraft. Caiet de limba engleza 8-9 ani - Dan Whitehead, Jon Goulding",
@@ -1657,7 +1823,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=IrPw0mnQbljr&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47851/47850866-1-small-1.jpg?ver=1787304440",
     "category": "carti-copii",
-    "price": "22,00 Lei"
+    "price": "19,80 Lei",
+    "oldPrice": "22,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Minecraft. Caiet de informatica si programare 7-11 ani - Tom Bolton",
@@ -1667,7 +1835,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=KIqQdm64lvhS&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47851/47850894-1-small-1.jpg?ver=1787306990",
     "category": "carti-copii",
-    "price": "28,00 Lei"
+    "price": "25,20 Lei",
+    "oldPrice": "28,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Iese tata la balcon - Grigore Vieru",
@@ -1677,7 +1847,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=FWOUUAMBY9jJ&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/11055/11054040-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "15,86 Lei"
+    "price": "14,27 Lei",
+    "oldPrice": "15,86 Lei",
+    "discount": "10%"
   },
   {
     "title": "Puiul mamei puisor - Titus Stirbu",
@@ -1687,7 +1859,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=C74Hcgom__l-&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/10899/10898728-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "8,00 Lei"
+    "price": "7,20 Lei",
+    "oldPrice": "8,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Povesti de aur - Nicolae Batzaria",
@@ -1697,7 +1871,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=P_fOoYd5GqmP&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47980/47979071-1-small-1.jpg?ver=1787310617",
     "category": "carti-copii",
-    "price": "20,00 Lei"
+    "price": "18,00 Lei",
+    "oldPrice": "20,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Ne pregatim de scoala. O carte mare de teste 6-7 ani",
@@ -1707,7 +1883,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=nQ6bw_n-EcJS&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/26954/26953136-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "31,62 Lei"
+    "price": "28,46 Lei",
+    "oldPrice": "31,62 Lei",
+    "discount": "10%"
   },
   {
     "title": "O carte mare de teste pentru cei mici 3-4 ani - S.E. Gavrina",
@@ -1717,7 +1895,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=SXOH9IMxzjQv&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/13111/13110937-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "45,00 Lei"
+    "price": "40,50 Lei",
+    "oldPrice": "45,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Vulpisoara. Dezvoltam logica cu abtibilduri",
@@ -1727,7 +1907,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Cs0G_Vk9jJFn&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/29046/29045086-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "13,00 Lei"
+    "price": "11,70 Lei",
+    "oldPrice": "13,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "50 de exercitii de dezvoltare personala 3-4 ani",
@@ -1737,7 +1919,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=XHXMja4pSbbe&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/26954/26953150-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "11,00 Lei"
+    "price": "9,90 Lei",
+    "oldPrice": "11,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "O carte mare de teste pentru cei mici 5-6 ani - S.E. Gavrina",
@@ -1747,7 +1931,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ODlGfUbGI1en&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/13111/13110911-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "31,62 Lei"
+    "price": "28,46 Lei",
+    "oldPrice": "31,62 Lei",
+    "discount": "10%"
   },
   {
     "title": "Hai sa socotim - Alexandru Josu",
@@ -1757,7 +1943,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=HwYetBrVdb-r&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/11055/11054054-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "15,00 Lei"
+    "price": "13,50 Lei",
+    "oldPrice": "15,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Alfabet cu zambet - Titus Stirbu",
@@ -1767,7 +1955,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Ab3FVjfKNece&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/11055/11054053-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "21,04 Lei"
+    "price": "18,94 Lei",
+    "oldPrice": "21,04 Lei",
+    "discount": "10%"
   },
   {
     "title": "Animale vesele si amuzante. Carti de colorat, autocolante, exercitii - Gheorghe Ghetu",
@@ -1777,7 +1967,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=XiDU0Hz3hjAu&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/27381/27380570-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "16,00 Lei"
+    "price": "14,40 Lei",
+    "oldPrice": "16,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Brigada de pompieri. Carti de colorat, autocolante, exercitii - Gheorghe Ghetu",
@@ -1787,7 +1979,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=n-mGFrajObnZ&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/27381/27380549-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "16,00 Lei"
+    "price": "14,40 Lei",
+    "oldPrice": "16,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Transportul intr-un oras mare. Carti de colorat, autocolante, exercitii - Gheorghe Ghetu",
@@ -1797,7 +1991,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=qu_bpffCxnPK&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/27381/27380577-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "16,00 Lei"
+    "price": "14,40 Lei",
+    "oldPrice": "16,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Dinozaurii ies la plimbare. Carti de colorat, autocolante, exercitii - Gheorghe Ghetu",
@@ -1807,7 +2003,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ZfDtsXWw8GqR&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/27381/27380563-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "16,00 Lei"
+    "price": "14,40 Lei",
+    "oldPrice": "16,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "LEGO Harry Potter: Lectii de magie + Minifigurina LEGO",
@@ -1817,7 +2015,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=QfhvqaCOC-mm&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47849/47848626-1-small-1.jpg?ver=1787297701",
     "category": "carti-copii",
-    "price": "58,00 Lei"
+    "price": "52,20 Lei",
+    "oldPrice": "58,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "design creativ stralucitor",
@@ -1827,7 +2027,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=xcM62d9pRbv0&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47015/47014401-1-small-1.jpg?ver=1784890596",
     "category": "carti-copii",
-    "price": "35,00 Lei"
+    "price": "31,50 Lei",
+    "oldPrice": "35,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Animale. Carte cu autocolante",
@@ -1837,7 +2039,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=GIcLxDjZ42iH&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/26954/26953122-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "40,00 Lei"
+    "price": "36,00 Lei",
+    "oldPrice": "40,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Dezvoltam logica cu abtibilduri: Fluture",
@@ -1847,7 +2051,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=JVkn0ncvcW4G&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/10899/10898684-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "13,00 Lei"
+    "price": "11,70 Lei",
+    "oldPrice": "13,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Dezvoltam logica cu abtibilduri: Paun",
@@ -1857,7 +2063,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=dC0_qUX7b7Yk&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/10899/10898686-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "13,00 Lei"
+    "price": "11,70 Lei",
+    "oldPrice": "13,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Animale de casa. Colorez si inramez",
@@ -1867,7 +2075,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=CwPWbUKK08CX&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47979/47978854-1-small-1.jpg?ver=1787645638",
     "category": "carti-copii",
-    "price": "25,00 Lei"
+    "price": "22,50 Lei",
+    "oldPrice": "25,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Razboinici. Colorez si inramez",
@@ -1877,7 +2087,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=2ZnJQba6Wyky&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47979/47978882-1-small-1.jpg?ver=1787650603",
     "category": "carti-copii",
-    "price": "25,00 Lei"
+    "price": "22,50 Lei",
+    "oldPrice": "25,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Animale hazlii. Colorez si inramez",
@@ -1887,7 +2099,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=-ZVBDn231PRA&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47979/47978861-1-small-1.jpg?ver=1787648413",
     "category": "carti-copii",
-    "price": "25,00 Lei"
+    "price": "22,50 Lei",
+    "oldPrice": "25,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "La mare, la soare. Colorez si inramez",
@@ -1897,7 +2111,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=4FZNnK2O7vD3&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47979/47978875-1-small-1.jpg?ver=1787649460",
     "category": "carti-copii",
-    "price": "25,00 Lei"
+    "price": "22,50 Lei",
+    "oldPrice": "25,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Mijloace de transport. Coloreaza cu apa! + Exercitii de dezvoltare",
@@ -1907,7 +2123,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=SYcKvDj0IoTt&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/21796/21795580-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "16,00 Lei"
+    "price": "14,40 Lei",
+    "oldPrice": "16,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Cartea printesei. Carte cu autocolante",
@@ -1917,7 +2135,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=s2mq250d4LWf&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/26954/26953115-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "32,00 Lei"
+    "price": "28,80 Lei",
+    "oldPrice": "32,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Jucarii. Coloreaza cu apa! + Exercitii de dezvoltare",
@@ -1927,7 +2147,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ajk7N87B7yNC&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/21796/21795567-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "16,00 Lei"
+    "price": "14,40 Lei",
+    "oldPrice": "16,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Legume - Descopera si coloreaza",
@@ -1937,7 +2159,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Jhg0xj5y2gDe&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/10730/10729031-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "6,01 Lei"
+    "price": "5,41 Lei",
+    "oldPrice": "6,01 Lei",
+    "discount": "10%"
   },
   {
     "title": "Anotimpuri. Autocolante ilustrative",
@@ -1947,7 +2171,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=W_H7hObNN3Q9&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/11055/11054048-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "15,00 Lei"
+    "price": "13,50 Lei",
+    "oldPrice": "15,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Enciclopedie pentru copii. Animalele",
@@ -1957,7 +2183,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=5_e3P7uQCKWN&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47980/47979463-1-small-1.jpg?ver=1787315504",
     "category": "carti-copii",
-    "price": "72,00 Lei"
+    "price": "64,80 Lei",
+    "oldPrice": "72,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Toba ariciului - Grigore Vieru",
@@ -1967,7 +2195,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=l15gkfUWLHl_&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47981/47980226-1-small-1.jpg?ver=1787655933",
     "category": "carti-copii",
-    "price": "8,00 Lei"
+    "price": "7,20 Lei",
+    "oldPrice": "8,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "De-a huta, Mariuta - Constantin Dragomir",
@@ -1977,7 +2207,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=zpc8mQzkYSZb&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47981/47980233-1-small-1.jpg?ver=1787652741",
     "category": "carti-copii",
-    "price": "16,00 Lei"
+    "price": "14,40 Lei",
+    "oldPrice": "16,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Invat sa scriu numerele. Exersez iar si iar!",
@@ -1987,7 +2219,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=CtZZvOhk-Dp0&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47981/47980051-1-small-1.jpg?ver=1787644774",
     "category": "carti-copii",
-    "price": "25,00 Lei"
+    "price": "22,50 Lei",
+    "oldPrice": "25,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Atlas cu animale. Contine 80 de abtibilduri",
@@ -1997,7 +2231,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=JNEmy8o2kHtX&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47981/47980058-1-small-1.jpg?ver=1787643430",
     "category": "carti-copii",
-    "price": "17,50 Lei"
+    "price": "15,75 Lei",
+    "oldPrice": "17,50 Lei",
+    "discount": "10%"
   },
   {
     "title": "Carte sonora. Creionasul: Cifrele - Titus Stirbu",
@@ -2007,7 +2243,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=EcVU0tnvLcfZ&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47981/47980072-1-small-1.jpg?ver=1790245068",
     "category": "carti-copii",
-    "price": "70,00 Lei"
+    "price": "63,00 Lei",
+    "oldPrice": "70,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Carte sonora. Creionasul: La ferma - Titus Stirbu",
@@ -2017,7 +2255,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=CppDFdkFJ3tA&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47981/47980079-1-small-1.jpg?ver=1787645191",
     "category": "carti-copii",
-    "price": "70,00 Lei"
+    "price": "63,00 Lei",
+    "oldPrice": "70,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Primele pagini de colorat cu contur color pentru pici. Masinute",
@@ -2027,7 +2267,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=PZDcqoHAC8WV&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47981/47980100-1-small-1.jpg?ver=1787654252",
     "category": "carti-copii",
-    "price": "20,00 Lei"
+    "price": "18,00 Lei",
+    "oldPrice": "20,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Primele pagini de colorat cu contur color pentru pici. Printese",
@@ -2037,7 +2279,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=lMaU9NX2Xyt0&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47981/47980107-1-small-1.jpg?ver=1787654207",
     "category": "carti-copii",
-    "price": "20,00 Lei"
+    "price": "18,00 Lei",
+    "oldPrice": "20,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Primele pagini de colorat cu contur color pentru pici. Pui de animale",
@@ -2047,7 +2291,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=qDkkoiNLsg3Z&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47981/47980114-1-small-1.jpg?ver=1787654302",
     "category": "carti-copii",
-    "price": "20,00 Lei"
+    "price": "18,00 Lei",
+    "oldPrice": "20,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Carte sonora. Creionasul: In padure - Titus Stirbu",
@@ -2057,7 +2303,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=_m4zwBeR6qZL&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47981/47980261-1-small-1.jpg?ver=1787645132",
     "category": "carti-copii",
-    "price": "70,00 Lei"
+    "price": "63,00 Lei",
+    "oldPrice": "70,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Invat sa scriu alfabetul. Exersez iar si iar!",
@@ -2067,7 +2315,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=S7W2VBqFK51q&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47981/47980317-1-small-1.jpg?ver=1787644104",
     "category": "carti-copii",
-    "price": "25,00 Lei"
+    "price": "22,50 Lei",
+    "oldPrice": "25,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Primele pagini de colorat cu contur color pentru pici. Animale domestice",
@@ -2077,7 +2327,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=awcsXBjbblSO&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47981/47980331-1-small-1.jpg?ver=1787654279",
     "category": "carti-copii",
-    "price": "20,00 Lei"
+    "price": "18,00 Lei",
+    "oldPrice": "20,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Primele pagini de colorat cu contur color pentru pici. Fructe si legume",
@@ -2087,7 +2339,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=eEps3fJktEQT&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47981/47980338-1-small-1.jpg?ver=1787654756",
     "category": "carti-copii",
-    "price": "20,00 Lei"
+    "price": "18,00 Lei",
+    "oldPrice": "20,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Primele pagini de colorat cu contur color pentru pici. Insecte",
@@ -2097,7 +2351,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=moUZHHgnigow&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47981/47980352-1-small-1.jpg?ver=1787654234",
     "category": "carti-copii",
-    "price": "20,00 Lei"
+    "price": "18,00 Lei",
+    "oldPrice": "20,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Nemaiauzitele intamplari cu Rita Veverita si prietena ei Sofia - Dorina Apetrei",
@@ -2107,7 +2363,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=-3NIj7cCPUCh&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47981/47980807-1-small-1.jpg?ver=1787818228",
     "category": "carti-copii",
-    "price": "42,18 Lei"
+    "price": "37,96 Lei",
+    "oldPrice": "42,18 Lei",
+    "discount": "10%"
   },
   {
     "title": "Ma spal pe dinti, folosesc olita - Frauke Nahrgang, Susanne Szesny",
@@ -2117,7 +2375,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=_IhhUEVAS2n1&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/10910/10909837-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "55,00 Lei"
+    "price": "49,50 Lei",
+    "oldPrice": "55,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Alfabet: puzzle pentru podea 3-6 ani - 20 Piese",
@@ -2127,9 +2387,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=A4Y7MVc_c9w7&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/1059/1058142-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "36,71 Lei",
+    "price": "34,78 Lei",
     "oldPrice": "38,64 Lei",
-    "discount": "5%"
+    "discount": "10%"
   },
   {
     "title": "Cifre in relief - Charlotte Poussin, Marie Ollier",
@@ -2139,7 +2399,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ltogPzaPfWcs&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/1166/1165440-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "72,94 Lei"
+    "price": "65,65 Lei",
+    "oldPrice": "72,94 Lei",
+    "discount": "10%"
   },
   {
     "title": "Numere: puzzle pentru podea 3-6 ani - 20 piese",
@@ -2149,9 +2411,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=WlfJLkgP8dKx&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/1059/1058143-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "36,71 Lei",
+    "price": "34,78 Lei",
     "oldPrice": "38,64 Lei",
-    "discount": "5%"
+    "discount": "10%"
   },
   {
     "title": "Plansa: Reguli de circulatie",
@@ -2161,7 +2423,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=PWeB8raDQigD&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/1257/1256866-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "14,80 Lei"
+    "price": "13,32 Lei",
+    "oldPrice": "14,80 Lei",
+    "discount": "10%"
   },
   {
     "title": "Plansa culori si forme geometrice",
@@ -2171,9 +2435,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=5MJK2izp2NSK&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/21838/21837518-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "14,06 Lei",
+    "price": "13,32 Lei",
     "oldPrice": "14,80 Lei",
-    "discount": "5%"
+    "discount": "10%"
   },
   {
     "title": "Plansa Gimnosperme si Angiosperme - Florica Alexandrescu",
@@ -2183,9 +2447,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=vt3-CGWiWRPi&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/1255/1254850-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "12,06 Lei",
+    "price": "11,42 Lei",
     "oldPrice": "12,69 Lei",
-    "discount": "5%"
+    "discount": "10%"
   },
   {
     "title": "Alfabetul ilustrat al limbii franceze. Plansa",
@@ -2195,9 +2459,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=jM15xI-mlShC&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/11041/11040207-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "14,06 Lei",
+    "price": "13,32 Lei",
     "oldPrice": "14,80 Lei",
-    "discount": "5%"
+    "discount": "10%"
   },
   {
     "title": "Alfabetul animalelor in limba germana. Plansa",
@@ -2207,9 +2471,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=P7LOCO-sEPCq&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/11041/11040212-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "14,06 Lei",
+    "price": "13,32 Lei",
     "oldPrice": "14,80 Lei",
-    "discount": "5%"
+    "discount": "10%"
   },
   {
     "title": "Incep sa scriu",
@@ -2219,9 +2483,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=rViC1yMZSfxB&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/1258/1257743-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "16,98 Lei",
+    "price": "16,08 Lei",
     "oldPrice": "17,87 Lei",
-    "discount": "5%"
+    "discount": "10%"
   },
   {
     "title": "Carte cu activitati de Craciun - Elke Broska",
@@ -2231,7 +2495,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=awpjKmKaUIRM&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47981/47980688-1-small-1.jpg?ver=1787812575",
     "category": "carti-copii",
-    "price": "37,00 Lei"
+    "price": "33,30 Lei",
+    "oldPrice": "37,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Schite si povestiri - Barbu Stefanescu Delavrancea",
@@ -2241,9 +2507,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=vcG-GUEjGyJE&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/27772/27771877-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "22,10 Lei",
+    "price": "20,93 Lei",
     "oldPrice": "23,26 Lei",
-    "discount": "5%"
+    "discount": "10%"
   },
   {
     "title": "Cum functioneaza? Aparetele si instalatiile din casa - Ulrike Holzwarth-Raether",
@@ -2253,9 +2519,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=iYC6dE36oLLY&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/21837/21836439-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "78,85 Lei",
+    "price": "74,70 Lei",
     "oldPrice": "83,00 Lei",
-    "discount": "5%"
+    "discount": "10%"
   },
   {
     "title": "Pamantul nostru - Angela Weinhold",
@@ -2265,9 +2531,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=DneyY9JmICyB&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/24549/24548048-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "75,33 Lei",
+    "price": "71,36 Lei",
     "oldPrice": "79,29 Lei",
-    "discount": "5%"
+    "discount": "10%"
   },
   {
     "title": "Craciunul hoinarilor - Rotraut Susanne Berner",
@@ -2277,7 +2543,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=SPiommN14BM1&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47981/47980695-1-small-1.jpg?ver=1787813264",
     "category": "carti-copii",
-    "price": "55,00 Lei"
+    "price": "49,50 Lei",
+    "oldPrice": "55,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Supa de plastic. Ecogasca - Judith Koppens, Andy Engel",
@@ -2287,7 +2555,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=rgIltuyTzQhs&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47981/47980723-1-small-1.jpg?ver=1787807197",
     "category": "carti-copii",
-    "price": "16,90 Lei"
+    "price": "15,21 Lei",
+    "oldPrice": "16,90 Lei",
+    "discount": "10%"
   },
   {
     "title": "Mai mult decat suficient. Ecogasca - Judith Koppens, Andy Engel",
@@ -2297,7 +2567,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Cr8US25wp2cX&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47981/47980730-1-small-1.jpg?ver=1787808542",
     "category": "carti-copii",
-    "price": "16,90 Lei"
+    "price": "15,21 Lei",
+    "oldPrice": "16,90 Lei",
+    "discount": "10%"
   },
   {
     "title": "Un tipar neobisnuit. Clubul pustilor matematicieni - David Cole",
@@ -2307,7 +2579,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=cqOTNAN5dCLt&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47981/47980751-1-small-1.jpg?ver=1787811954",
     "category": "carti-copii",
-    "price": "37,00 Lei"
+    "price": "33,30 Lei",
+    "oldPrice": "37,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Un indiciu cifrat. Clubul pustilor matematicieni - David Cole",
@@ -2317,7 +2591,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=0oIfiWOMwCFn&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47981/47980758-1-small-1.jpg?ver=1787811093",
     "category": "carti-copii",
-    "price": "37,00 Lei"
+    "price": "33,30 Lei",
+    "oldPrice": "37,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Ce face Conni vara? - Liane Schneider",
@@ -2327,7 +2603,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Nhtc3G1PBX_V&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47981/47980765-1-small-1.jpg?ver=1787747561",
     "category": "carti-copii",
-    "price": "16,90 Lei"
+    "price": "15,21 Lei",
+    "oldPrice": "16,90 Lei",
+    "discount": "10%"
   },
   {
     "title": "Conni merge cu cortul - Liane Schneider",
@@ -2337,7 +2615,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=jx-ZbcfhCryH&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47981/47980772-1-small-1.jpg?ver=1787748370",
     "category": "carti-copii",
-    "price": "16,90 Lei"
+    "price": "15,21 Lei",
+    "oldPrice": "16,90 Lei",
+    "discount": "10%"
   },
   {
     "title": "Ce cald e! Ecogasca - Judith Koppens, Andy Engel",
@@ -2347,7 +2627,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=6he4jci3qpEy&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47981/47980716-1-small-1.jpg?ver=1787809176",
     "category": "carti-copii",
-    "price": "16,90 Lei"
+    "price": "15,21 Lei",
+    "oldPrice": "16,90 Lei",
+    "discount": "10%"
   },
   {
     "title": "Bobita si buburuza sar in ajutor - Bartos Erika",
@@ -2357,9 +2639,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Z6DgvllTJ0hT&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/1166/1165823-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "34,15 Lei",
+    "price": "32,36 Lei",
     "oldPrice": "35,95 Lei",
-    "discount": "5%"
+    "discount": "10%"
   },
   {
     "title": "Doi ani de vacanta - Jules Verne",
@@ -2369,7 +2651,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Fq1WcOjqmseb&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47981/47980184-1-small-1.jpg?ver=1787640583",
     "category": "carti-copii",
-    "price": "31,00 Lei"
+    "price": "27,90 Lei",
+    "oldPrice": "31,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Robinson Crusoe - Daniel Defoe",
@@ -2379,7 +2663,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=HyA76aw99n_h&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47981/47980177-1-small-1.jpg?ver=1787639949",
     "category": "carti-copii",
-    "price": "27,00 Lei"
+    "price": "24,30 Lei",
+    "oldPrice": "27,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Ocolul Pamantului in 80 de zile - Jules Verne",
@@ -2389,7 +2675,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=dPCGIjzXGFUG&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47981/47980163-1-small-1.jpg?ver=1787641393",
     "category": "carti-copii",
-    "price": "25,00 Lei"
+    "price": "22,50 Lei",
+    "oldPrice": "25,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Gram, kilogram - Ulrike Motschiunig, Gisela Durr",
@@ -2399,9 +2687,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=SYToaieKdRdy&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/21095/21094386-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "32,15 Lei",
+    "price": "30,46 Lei",
     "oldPrice": "33,84 Lei",
-    "discount": "5%"
+    "discount": "10%"
   },
   {
     "title": "Poveste de Craciun - Charles Dickens",
@@ -2411,7 +2699,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=rp_811CwGjvS&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/28514/28513954-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "23,26 Lei"
+    "price": "20,93 Lei",
+    "oldPrice": "23,26 Lei",
+    "discount": "10%"
   },
   {
     "title": "Carte de activitati cu autocolante fosforescente! Ma joc si descopar. Animale de prada",
@@ -2469,7 +2759,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=-ZqNY5Ww-VR4&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47982/47981367-1-small-1.jpg?ver=1787826713",
     "category": "carti-copii",
-    "price": "26,43 Lei"
+    "price": "23,79 Lei",
+    "oldPrice": "26,43 Lei",
+    "discount": "10%"
   },
   {
     "title": "Jocuri de calatorie: Aventuri",
@@ -2479,7 +2771,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=GbeRn3Avv5CS&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/43931/43930537-1-small-1.jpg?ver=1757675494",
     "category": "carti-copii",
-    "price": "49,99 Lei"
+    "price": "44,99 Lei",
+    "oldPrice": "49,99 Lei",
+    "discount": "10%"
   },
   {
     "title": "Comoara din munti - Madalina Tanasa",
@@ -2489,7 +2783,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=qCqVWBTxw05h&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48067/48066326-1-small-1.jpg?ver=1787910959",
     "category": "carti-copii",
-    "price": "38,50 Lei"
+    "price": "34,65 Lei",
+    "oldPrice": "38,50 Lei",
+    "discount": "10%"
   },
   {
     "title": "Jurnalul unei zane Vol.2: Francusa si micul arici care nu voia sa porneasca la drum - Diana Hideg",
@@ -2499,7 +2795,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=yHeD3wEj38Dh&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48067/48066564-1-small-1.jpg?ver=1787917817",
     "category": "carti-copii",
-    "price": "42,00 Lei"
+    "price": "37,80 Lei",
+    "oldPrice": "42,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Jurnalul unei zane Vol.1: Ciresica si ciresul care nu voia sa infloreasca - Diana Hideg",
@@ -2509,7 +2807,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=RyXQmCHTUx1O&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48067/48066557-1-small-1.jpg?ver=1787918617",
     "category": "carti-copii",
-    "price": "42,00 Lei"
+    "price": "37,80 Lei",
+    "oldPrice": "42,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Animale. Picteaza cu degetelele. Carte cu activitati",
@@ -2519,7 +2819,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=_9DFDjbkawCJ&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48068/48067089-1-small-1.jpg?ver=1788169425",
     "category": "carti-copii",
-    "price": "35,00 Lei"
+    "price": "31,50 Lei",
+    "oldPrice": "35,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Hai la Circ - Carte de colorat",
@@ -2529,7 +2831,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=F8v1JZc3E8Sv&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/1257/1256052-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "6,10 Lei"
+    "price": "5,49 Lei",
+    "oldPrice": "6,10 Lei",
+    "discount": "10%"
   },
   {
     "title": "Cele 12 fete de imparat - Petre Ispirescu",
@@ -2539,7 +2843,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=2mwgBOEdzwpe&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/795/794450-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "41,23 Lei"
+    "price": "37,11 Lei",
+    "oldPrice": "41,23 Lei",
+    "discount": "10%"
   },
   {
     "title": "Misteriosul cavaler Fara-de-Nume - Cornelia Funke",
@@ -2549,7 +2855,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=j9FNJsbnaLb3&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47982/47981542-1-small-1.jpg?ver=1788172390",
     "category": "carti-copii",
-    "price": "24,24 Lei"
+    "price": "21,82 Lei",
+    "oldPrice": "24,24 Lei",
+    "discount": "10%"
   },
   {
     "title": "Cartea despre Pluto - R.J. Palacio",
@@ -2559,7 +2867,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=02SjbuhIRM3x&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47982/47981549-1-small-1.jpg?ver=1788173136",
     "category": "carti-copii",
-    "price": "44,44 Lei"
+    "price": "40,00 Lei",
+    "oldPrice": "44,44 Lei",
+    "discount": "10%"
   },
   {
     "title": "Lipim si coloram. Fashion",
@@ -2569,7 +2879,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=WHo0KK3FIype&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48069/48068020-1-small-1.jpg?ver=1788248610",
     "category": "carti-copii",
-    "price": "15,26 Lei"
+    "price": "13,73 Lei",
+    "oldPrice": "15,26 Lei",
+    "discount": "10%"
   },
   {
     "title": "Lipim si coloram. Curcubeu",
@@ -2579,7 +2891,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=jbyfPpjRv4zI&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48069/48068027-1-small-1.jpg?ver=1788248614",
     "category": "carti-copii",
-    "price": "15,26 Lei"
+    "price": "13,73 Lei",
+    "oldPrice": "15,26 Lei",
+    "discount": "10%"
   },
   {
     "title": "Leo. Gradinita coloreaza",
@@ -2589,7 +2903,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=IV2DGmcc0E2Y&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48069/48068034-1-small-1.jpg?ver=1788251268",
     "category": "carti-copii",
-    "price": "22,37 Lei"
+    "price": "20,13 Lei",
+    "oldPrice": "22,37 Lei",
+    "discount": "10%"
   },
   {
     "title": "Lipim si coloram. Printese",
@@ -2599,7 +2915,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=FMLCzaTrdOgf&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48069/48068041-1-small-1.jpg?ver=1788248600",
     "category": "carti-copii",
-    "price": "15,26 Lei"
+    "price": "13,73 Lei",
+    "oldPrice": "15,26 Lei",
+    "discount": "10%"
   },
   {
     "title": "Carte de colorat. Curcubeu",
@@ -2609,7 +2927,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=toCeIoTDBCYZ&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48069/48068048-1-small-1.jpg?ver=1788250535",
     "category": "carti-copii",
-    "price": "6,10 Lei"
+    "price": "5,49 Lei",
+    "oldPrice": "6,10 Lei",
+    "discount": "10%"
   },
   {
     "title": "Carte de colorat. Fashion",
@@ -2619,7 +2939,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=yWBIBrssgOsp&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48069/48068062-1-small-1.jpg?ver=1788245937",
     "category": "carti-copii",
-    "price": "6,10 Lei"
+    "price": "5,49 Lei",
+    "oldPrice": "6,10 Lei",
+    "discount": "10%"
   },
   {
     "title": "Carte de colorat. Sirene",
@@ -2629,7 +2951,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=D7azfL7ogBgb&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48069/48068069-1-small-1.jpg?ver=1788245942",
     "category": "carti-copii",
-    "price": "6,10 Lei"
+    "price": "5,49 Lei",
+    "oldPrice": "6,10 Lei",
+    "discount": "10%"
   },
   {
     "title": "Colorez si exersez impreuna cu Mitzi. Anotimpurile. Grupa mica - Roxana Liritis",
@@ -2639,7 +2963,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Yf_osuPox8EV&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48069/48068167-1-small-1.jpg?ver=1788260643",
     "category": "carti-copii",
-    "price": "15,54 Lei"
+    "price": "13,99 Lei",
+    "oldPrice": "15,54 Lei",
+    "discount": "10%"
   },
   {
     "title": "Ma joc si invat impreuna cu Bim-Bam. Grupa mijlocie - Roxana Liritis",
@@ -2649,7 +2975,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=XjuGPv4FHf9j&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48069/48068174-1-small-1.jpg?ver=1788260894",
     "category": "carti-copii",
-    "price": "15,54 Lei"
+    "price": "13,99 Lei",
+    "oldPrice": "15,54 Lei",
+    "discount": "10%"
   },
   {
     "title": "Ma pregatesc pentru scoala impreuna cu Lucky. Grupa mare - Roxana Liritis",
@@ -2659,7 +2987,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=R0esMRD02JsQ&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48069/48068160-1-small-1.jpg?ver=1788261336",
     "category": "carti-copii",
-    "price": "15,54 Lei"
+    "price": "13,99 Lei",
+    "oldPrice": "15,54 Lei",
+    "discount": "10%"
   },
   {
     "title": "Lupul cel nazdravan si Fat-Frumos. Carte de citit cu litere mari de tipar",
@@ -2669,7 +2999,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=DaF8ZYW5Ebtm&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48069/48068783-1-small-1.jpg?ver=1788419893",
     "category": "carti-copii",
-    "price": "8,99 Lei"
+    "price": "8,09 Lei",
+    "oldPrice": "8,99 Lei",
+    "discount": "10%"
   },
   {
     "title": "Tinerete fara batranete si viata fara de moarte. Carte de citit cu litere mari de tipar",
@@ -2679,7 +3011,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=eSiK9wmhlOxB&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48069/48068797-1-small-1.jpg?ver=1788419567",
     "category": "carti-copii",
-    "price": "8,99 Lei"
+    "price": "8,09 Lei",
+    "oldPrice": "8,99 Lei",
+    "discount": "10%"
   },
   {
     "title": "Carte de colorat cu abtibilduri. Animale acvatice",
@@ -2761,7 +3095,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=0QQHT0SQ7yuT&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/13027/13026320-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "15,76 Lei"
+    "price": "14,18 Lei",
+    "oldPrice": "15,76 Lei",
+    "discount": "10%"
   },
   {
     "title": "Caietul prescolarului Grupa mica Ed.2025 - Smaranda Maria Cioflica, Daniela Dosa",
@@ -2771,7 +3107,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=FX7iv8YjVzr7&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48137/48136340-1-small-1.jpg?ver=1788502901",
     "category": "carti-copii",
-    "price": "30,00 Lei"
+    "price": "27,00 Lei",
+    "oldPrice": "30,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Cu Piticut ne dezvoltam limbajul si comunicarea 3-4 ani Ed.2025 - Smaranda Maria Cioflica, Daniela Dosa",
@@ -2781,7 +3119,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ve2WfQ-7JS9p&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48137/48136368-1-small-1.jpg?ver=1788504681",
     "category": "carti-copii",
-    "price": "15,00 Lei"
+    "price": "13,50 Lei",
+    "oldPrice": "15,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Pasari domestice - Daniela Dosa",
@@ -2791,7 +3131,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=5PM5t2ONcj3R&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/1164/1163954-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "10,00 Lei"
+    "price": "9,00 Lei",
+    "oldPrice": "10,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Ne jucam, propozitii formulam! - Daniela Dosa",
@@ -2801,7 +3143,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=8hdBa7cNfrbG&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/28266/28265482-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "30,00 Lei"
+    "price": "27,00 Lei",
+    "oldPrice": "30,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Jocul cuvintelor cu rime",
@@ -2811,7 +3155,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=qvplGAWxq0kR&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/29047/29046773-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "30,00 Lei"
+    "price": "27,00 Lei",
+    "oldPrice": "30,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Plansa: Fauna si flora din padure",
@@ -2821,9 +3167,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=4gRWl0wnZ4n2&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/1257/1256863-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "14,06 Lei",
+    "price": "13,32 Lei",
     "oldPrice": "14,80 Lei",
-    "discount": "5%"
+    "discount": "10%"
   },
   {
     "title": "Norisor - Catalin Lungu",
@@ -2833,7 +3179,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=VRCj-wdNVE3w&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/28077/28076195-1-small-1.jpg?ver=1788514609",
     "category": "carti-copii",
-    "price": "54,27 Lei"
+    "price": "48,84 Lei",
+    "oldPrice": "54,27 Lei",
+    "discount": "10%"
   },
   {
     "title": "Carte de activitati cu diamante 3 in 1",
@@ -2843,7 +3191,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=2plr9Vsn1Y--&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48069/48068678-1-small-1.jpg?ver=1788514633",
     "category": "carti-copii",
-    "price": "58,28 Lei"
+    "price": "52,45 Lei",
+    "oldPrice": "58,28 Lei",
+    "discount": "10%"
   },
   {
     "title": "Carte de colorat cu activitati metalice 3 in 1",
@@ -2853,7 +3203,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=wD2al6KqSHW7&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48069/48068685-1-small-1.jpg?ver=1788513599",
     "category": "carti-copii",
-    "price": "58,28 Lei"
+    "price": "52,45 Lei",
+    "oldPrice": "58,28 Lei",
+    "discount": "10%"
   },
   {
     "title": "Carte de colorat. Unicorn",
@@ -2863,7 +3215,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=XvIZP4XFy834&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48069/48068671-1-small-1.jpg?ver=1788510661",
     "category": "carti-copii",
-    "price": "58,28 Lei"
+    "price": "52,45 Lei",
+    "oldPrice": "58,28 Lei",
+    "discount": "10%"
   },
   {
     "title": "Carte de colorat: Glow in The Dark 3 in 1",
@@ -2873,7 +3227,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ShS5-rwPQ9pZ&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48069/48068692-1-small-1.jpg?ver=1788515285",
     "category": "carti-copii",
-    "price": "58,28 Lei"
+    "price": "52,45 Lei",
+    "oldPrice": "58,28 Lei",
+    "discount": "10%"
   },
   {
     "title": "Elmer si intrecerea - David McKee",
@@ -2883,7 +3239,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=J4l4zP-FWvp1&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/29129/29128673-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "39,90 Lei"
+    "price": "35,91 Lei",
+    "oldPrice": "39,90 Lei",
+    "discount": "10%"
   },
   {
     "title": "Hai la gradinita, draga oita! - Brigitte Weninger",
@@ -2893,7 +3251,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=L1V0-egLLGH5&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48137/48136697-1-small-1.jpg?ver=1788781203",
     "category": "carti-copii",
-    "price": "32,00 Lei"
+    "price": "28,80 Lei",
+    "oldPrice": "32,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "O altfel de vacanta - Catalin Lungu",
@@ -2903,7 +3263,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=pNgbXFUEBzIZ&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48138/48137516-1-small-1.jpg?ver=1788515300",
     "category": "carti-copii",
-    "price": "38,73 Lei"
+    "price": "34,86 Lei",
+    "oldPrice": "38,73 Lei",
+    "discount": "10%"
   },
   {
     "title": "Bufnitele magice. Un secret auriu - Ina Brandt",
@@ -2913,7 +3275,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=y4PmJ11ydLe-&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48137/48136795-1-small-1.jpg?ver=1788784993",
     "category": "carti-copii",
-    "price": "48,00 Lei"
+    "price": "43,20 Lei",
+    "oldPrice": "48,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Profesorul D preia controlul - Dan Ariely",
@@ -2923,7 +3287,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=awwq4d4SsPeN&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48137/48136802-1-small-1.jpg?ver=1788847568",
     "category": "carti-copii",
-    "price": "48,00 Lei"
+    "price": "43,20 Lei",
+    "oldPrice": "48,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Noapte buna, draga oita! - Brigitte Weninger",
@@ -2933,7 +3299,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=4XECOrqbeoCs&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48137/48136816-1-small-1.jpg?ver=1788784925",
     "category": "carti-copii",
-    "price": "32,00 Lei"
+    "price": "28,80 Lei",
+    "oldPrice": "32,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Jurnalul lui Gurty: Vacanta in Proventa - Bertrand Santini",
@@ -2943,7 +3311,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Ui1Z2ddtMH5n&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48138/48137096-1-small-1.jpg?ver=1788848304",
     "category": "carti-copii",
-    "price": "38,00 Lei"
+    "price": "34,20 Lei",
+    "oldPrice": "38,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Disney. Mickey si pilotii de curse - Ma joc si descopar - Caiet de activitati. Grupa mijlocie",
@@ -3085,7 +3455,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=KBkqQ5n36MEk&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48138/48137481-1-small-1.jpg?ver=1788776897",
     "category": "carti-copii",
-    "price": "32,00 Lei"
+    "price": "28,80 Lei",
+    "oldPrice": "32,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Amintiri din copilarie - Ion Creanga",
@@ -3119,7 +3491,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Xv3fUMknqXym&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48069/48068447-1-small-1.jpg?ver=1788865051",
     "category": "carti-copii",
-    "price": "44,44 Lei"
+    "price": "40,00 Lei",
+    "oldPrice": "44,44 Lei",
+    "discount": "10%"
   },
   {
     "title": "Micul print - Antoine de Saint-Exupery",
@@ -3153,7 +3527,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=T9mDFzVZelUB&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48138/48137495-1-small-1.jpg?ver=1788780240",
     "category": "carti-copii",
-    "price": "16,90 Lei"
+    "price": "15,21 Lei",
+    "oldPrice": "16,90 Lei",
+    "discount": "10%"
   },
   {
     "title": "Prietena mea, veterinara - Ralf Butschkow",
@@ -3163,7 +3539,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ROq1pxhbeYEh&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48138/48137572-1-small-1.jpg?ver=1788783903",
     "category": "carti-copii",
-    "price": "16,90 Lei"
+    "price": "15,21 Lei",
+    "oldPrice": "16,90 Lei",
+    "discount": "10%"
   },
   {
     "title": "Disney Garda Felina - Abia astept sa fiu regina - Carte gigant",
@@ -3221,7 +3599,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=805Cqshc2rKn&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48139/48138370-1-small-1.jpg?ver=1789018959",
     "category": "carti-copii",
-    "price": "48,00 Lei"
+    "price": "43,20 Lei",
+    "oldPrice": "48,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Lumea copilariei. Activitati 5+",
@@ -92391,7 +92771,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=92744856c&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/24616/24615570-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "59,00 Lei"
+    "price": "53,10 Lei",
+    "oldPrice": "59,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "O reteta de curaj - Victoria Patrascu, Petru Dumbravician",
@@ -92401,9 +92783,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=f745fd821&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/20914/20913608-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "36,10 Lei",
+    "price": "34,20 Lei",
     "oldPrice": "38,00 Lei",
-    "discount": "5%"
+    "discount": "10%"
   },
   {
     "title": "O insula numai a noastra - Sally Nicholls",
@@ -92425,9 +92807,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=e81f71f36&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/371/370718-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "19,00 Lei",
+    "price": "18,00 Lei",
     "oldPrice": "20,00 Lei",
-    "discount": "5%"
+    "discount": "10%"
   },
   {
     "title": "Joc cu povesti: Masa si ursul. Soarecele si pisica 5 ani+",
@@ -92459,7 +92841,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=fda5b0b8b&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/885/884724-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "20,00 Lei"
+    "price": "18,00 Lei",
+    "oldPrice": "20,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "O vizita in tara ciupercilor - Margareta Garnet Rosca",
@@ -92469,7 +92853,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=baacd43a4&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/10750/10749370-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "15,00 Lei"
+    "price": "13,50 Lei",
+    "oldPrice": "15,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Micul print - Antoine de Saint-Exupery",
@@ -92479,7 +92865,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=b8d680467&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/38422/38421026-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "9,90 Lei"
+    "price": "8,91 Lei",
+    "oldPrice": "9,90 Lei",
+    "discount": "10%"
   },
   {
     "title": "Vesta soricelului - Yoshio Nakae",
@@ -92489,7 +92877,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=a58b076fd&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/42433/42432761-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "37,00 Lei"
+    "price": "33,30 Lei",
+    "oldPrice": "37,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Povesti si povestiri - Ion Creanga",
@@ -92499,7 +92889,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=me6w_tiHTclz&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/46319/46318146-1-small-1.jpg?ver=1775721745",
     "category": "carti-copii",
-    "price": "31,00 Lei"
+    "price": "27,90 Lei",
+    "oldPrice": "31,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Banutul de Argint si domnisoara Pusculita - Angela Gheorghita, Marius Spataru, Ciprian Babita",
@@ -92509,7 +92901,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=I9h9lH0UPklx&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48139/48138741-1-small-1.jpg?ver=1788861887",
     "category": "carti-copii",
-    "price": "45,00 Lei"
+    "price": "40,50 Lei",
+    "oldPrice": "45,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Bulinele vesele: Fructe si pomusoare",
@@ -92519,7 +92913,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=72Ynx0Cx0v9J&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/10899/10898884-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "15,00 Lei"
+    "price": "13,50 Lei",
+    "oldPrice": "15,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Lectii amuzante 4-5 ani. Exercitii pentru dezvoltarea memoriei, gandirii, atentiei, motoricii secundare",
@@ -92529,7 +92925,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=doiCWgI3468l&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/13302/13301127-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "6,00 Lei"
+    "price": "5,40 Lei",
+    "oldPrice": "6,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Lumea lui Dodo. Fac ordine in camera mea - Cecile Marbehant",
@@ -92539,7 +92937,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=pHSCsoRf0urA&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/29034/29033998-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "27,49 Lei"
+    "price": "24,74 Lei",
+    "oldPrice": "27,49 Lei",
+    "discount": "10%"
   },
   {
     "title": "Disney Elena din Avalor - Cele mai bune surori - Caiet de activitati. Grupa mica",
@@ -92552,18 +92952,6 @@
     "price": "10,06 Lei",
     "oldPrice": "12,58 Lei",
     "discount": "20%"
-  },
-  {
-    "title": "Masini. Ma joc si descopar. Caiet de activitati - Grupa Mare - Silvia Borteanu",
-    "brand": "Silvia Borteanu",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/carte/masini-ma-joc-si-descopar-caiet-de-activitati-grupa-mare-silvia-borteanu/48138972?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=p2iNC3-G9lMh&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/48139/48138972-1-small-1.jpg?ver=1788944776",
-    "category": "carti-copii",
-    "price": "15,19 Lei",
-    "oldPrice": "17,87 Lei",
-    "discount": "15%"
   },
   {
     "title": "Cine este Bau Bau? - Alexandru Peptanariu",
@@ -92585,7 +92973,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=rDrB1q3FGouw&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/13302/13301114-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "6,00 Lei"
+    "price": "5,40 Lei",
+    "oldPrice": "6,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Printesa Orientala. Coloram-Citim",
@@ -92595,7 +92985,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=rQbe-CWXRjkV&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/10730/10729027-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "6,25 Lei"
+    "price": "5,62 Lei",
+    "oldPrice": "6,25 Lei",
+    "discount": "10%"
   },
   {
     "title": "Cenusareasa",
@@ -92605,7 +92997,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=vFVG5qhV15r0&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/10730/10729071-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "15,00 Lei"
+    "price": "13,50 Lei",
+    "oldPrice": "15,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Coloram-citim: Alba ca Zapada",
@@ -92615,7 +93009,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=fS6LDmWxOXIC&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/10899/10898708-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "6,25 Lei"
+    "price": "5,62 Lei",
+    "oldPrice": "6,25 Lei",
+    "discount": "10%"
   },
   {
     "title": "Lectii amuzante +5 ani. Exercitii pentru dezvoltarea memoriei, gandirii, atentiei, motoricii secundare",
@@ -92625,7 +93021,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=sKsdO4gEYrv-&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/13302/13301140-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "6,00 Lei"
+    "price": "5,40 Lei",
+    "oldPrice": "6,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Soldatelul de plumb (Carte gigant)",
@@ -92647,7 +93045,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=mZojaN3q4y3Q&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/1167/1166066-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "16,00 Lei"
+    "price": "14,40 Lei",
+    "oldPrice": "16,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Al cui sa fie glasul? - Titus Stirbu",
@@ -92657,7 +93057,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Y7CfToh6pd4O&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/1167/1166067-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "16,00 Lei"
+    "price": "14,40 Lei",
+    "oldPrice": "16,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Bulinele vesele: Bi-bi",
@@ -92667,7 +93069,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=queQut248k-n&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/10899/10898811-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "15,00 Lei"
+    "price": "13,50 Lei",
+    "oldPrice": "15,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Punguta cu doi bani",
@@ -92677,7 +93081,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=cpnViug1XEpT&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/10730/10729059-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "16,00 Lei"
+    "price": "14,40 Lei",
+    "oldPrice": "16,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Motanul incaltat",
@@ -92687,7 +93093,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ovpyIWYT98tt&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/10730/10729073-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "16,00 Lei"
+    "price": "14,40 Lei",
+    "oldPrice": "16,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Coloram-citim: Miss Univers",
@@ -92697,7 +93105,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=QnzR8JUeGS55&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/10899/10898717-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "6,25 Lei"
+    "price": "5,62 Lei",
+    "oldPrice": "6,25 Lei",
+    "discount": "10%"
   },
   {
     "title": "Bucurie. Povestiri pentru copii - Elena Cehpilka",
@@ -92707,7 +93117,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=qxrNCoPHAaqG&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48140/48139504-1-small-1.jpg?ver=1788957244",
     "category": "carti-copii",
-    "price": "14,00 Lei"
+    "price": "12,60 Lei",
+    "oldPrice": "14,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Alex si prietenii in lumea meseriilor. Povesti si activitati - Lisa Rajan",
@@ -92753,7 +93165,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=0p10jSIcfQ_6&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48140/48139364-1-small-1.jpg?ver=1788946652",
     "category": "carti-copii",
-    "price": "65,00 Lei"
+    "price": "58,50 Lei",
+    "oldPrice": "65,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Dani si prietenii in lumea meseriilor. Povesti si activitati - Lisa Rajan",
@@ -92871,7 +93285,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=y8_XPl6cYACe&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48140/48139980-1-small-1.jpg?ver=1788950930",
     "category": "carti-copii",
-    "price": "75,00 Lei"
+    "price": "67,50 Lei",
+    "oldPrice": "75,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Dinozauri cu incredibile imagini animate",
@@ -92881,7 +93297,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Ec2onZoLc9pI&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48140/48139987-1-small-1.jpg?ver=1788947393",
     "category": "carti-copii",
-    "price": "75,00 Lei"
+    "price": "67,50 Lei",
+    "oldPrice": "75,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Carte cu pop-up. Animale salbatice - Jordi Busquets",
@@ -92891,7 +93309,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=B2_CuuMeBpT8&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48140/48139994-1-small-1.jpg?ver=1788950698",
     "category": "carti-copii",
-    "price": "40,00 Lei"
+    "price": "36,00 Lei",
+    "oldPrice": "40,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Carte cu pop-up. Dinozauri - Jordi Busquets",
@@ -92901,7 +93321,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=KAAMWIEKUy8u&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48141/48140099-1-small-1.jpg?ver=1788948700",
     "category": "carti-copii",
-    "price": "40,00 Lei"
+    "price": "36,00 Lei",
+    "oldPrice": "40,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Carte cu pop-up. Unicorni - Jordi Busquets",
@@ -92911,7 +93333,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=rqqj5T7AqdEb&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48141/48140106-1-small-1.jpg?ver=1788950689",
     "category": "carti-copii",
-    "price": "40,00 Lei"
+    "price": "36,00 Lei",
+    "oldPrice": "40,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "La culcare, ursulet! - Claire Mowat",
@@ -92921,7 +93345,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=wKeCDN4OC4dv&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48141/48140113-1-small-1.jpg?ver=1788949335",
     "category": "carti-copii",
-    "price": "45,00 Lei"
+    "price": "40,50 Lei",
+    "oldPrice": "45,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Hansel si Gretel. Caiet de lucru - Clasa pregatitoare. Semestrul 2 - Sorina Barbu",
@@ -92979,7 +93405,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=eqAeOtzjXZjU&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/33788/33787012-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "21,04 Lei"
+    "price": "18,94 Lei",
+    "oldPrice": "21,04 Lei",
+    "discount": "10%"
   },
   {
     "title": "Fabule - La Fontaine",
@@ -92989,7 +93417,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=L5uTDilJ0gb-&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48141/48140162-1-small-1.jpg?ver=1789018862",
     "category": "carti-copii",
-    "price": "40,00 Lei"
+    "price": "36,00 Lei",
+    "oldPrice": "40,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "175 de jocuri pentru prescolari si scolari mici - Gabriela Barbulescu, Silvia Borteanu, Marilena Calin, Cecilia Iuga, Elvira Toma",
@@ -93035,7 +93465,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=2AU-iY3QfbSa&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48141/48140449-1-small-1.jpg?ver=1789019217",
     "category": "carti-copii",
-    "price": "45,00 Lei"
+    "price": "40,50 Lei",
+    "oldPrice": "45,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Recreatia mare - Mircea Santimbreanu",
@@ -93045,7 +93477,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Qtdtp7B3YArU&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/42444/42443485-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "21,90 Lei"
+    "price": "19,71 Lei",
+    "oldPrice": "21,90 Lei",
+    "discount": "10%"
   },
   {
     "title": "Descoperiri si inventii 3D",
@@ -93055,7 +93489,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=hYxs7McWckGV&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/28380/28379638-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "45,00 Lei"
+    "price": "40,50 Lei",
+    "oldPrice": "45,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Pregatim mana pentru scris - Estera Tintesan",
@@ -93065,7 +93501,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=-cX6HDtFEu-M&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48141/48140071-1-small-1.jpg?ver=1789106652",
     "category": "carti-copii",
-    "price": "13,00 Lei"
+    "price": "11,70 Lei",
+    "oldPrice": "13,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Domeniul om si societate - Grupa mare - Cristina Beldianu, Estera Tintesan",
@@ -93075,7 +93513,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=SyRW9ga1CDHN&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48141/48140085-1-small-1.jpg?ver=1789108643",
     "category": "carti-copii",
-    "price": "18,00 Lei"
+    "price": "16,20 Lei",
+    "oldPrice": "18,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Domeniul Stiinte: Cunoasterea mediului - Grupa mare - Cristina Beldianu, Estera Tintesan",
@@ -93085,7 +93525,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=KOUFi8t32lg0&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48141/48140092-1-small-1.jpg?ver=1789109595",
     "category": "carti-copii",
-    "price": "18,00 Lei"
+    "price": "16,20 Lei",
+    "oldPrice": "18,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Folia magica. Animale",
@@ -93095,7 +93537,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Fnc7HSJo_5SW&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48332/48331913-1-small-1.jpg?ver=1789105027",
     "category": "carti-copii",
-    "price": "69,00 Lei"
+    "price": "62,10 Lei",
+    "oldPrice": "69,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Folia magica. Printese",
@@ -93105,7 +93549,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=GjYMIr1FSp-g&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48332/48331920-1-small-1.jpg?ver=1789105871",
     "category": "carti-copii",
-    "price": "69,00 Lei"
+    "price": "62,10 Lei",
+    "oldPrice": "69,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Un Craciun stralucitor. Carte de colorat",
@@ -93115,7 +93561,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=uHGja4dzBvPa&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48141/48140232-1-small-1.jpg?ver=1789043881",
     "category": "carti-copii",
-    "price": "39,00 Lei"
+    "price": "35,10 Lei",
+    "oldPrice": "39,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Povesti la gura sobei - Karine-Marie Amiot, Julie Mellan",
@@ -93125,7 +93573,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=cxchbz__XNP8&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/38397/38396400-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "59,00 Lei"
+    "price": "53,10 Lei",
+    "oldPrice": "59,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Jocuri de Craciun. Stickere din gel",
@@ -93135,7 +93585,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Q56vMwVlIWdm&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48141/48140225-1-small-1.jpg?ver=1789104327",
     "category": "carti-copii",
-    "price": "35,00 Lei"
+    "price": "31,50 Lei",
+    "oldPrice": "35,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Atlas cu animale",
@@ -93145,7 +93597,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=_XahY8VZYknP&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/35686/35685048-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "59,00 Lei"
+    "price": "53,10 Lei",
+    "oldPrice": "59,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Pachet: Vrajitorul din Oz + Jurnal de lectura - L. Frank Baum",
@@ -93155,7 +93609,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=NWszWXBwqjBQ&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48141/48140400-1-small-1.jpg?ver=1789109896",
     "category": "carti-copii",
-    "price": "29,00 Lei"
+    "price": "26,10 Lei",
+    "oldPrice": "29,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "De la ou la gaina. Rucsacelul cu povesti 3-5 ani",
@@ -93165,7 +93621,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=iGjy4RrToGZJ&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/1258/1257755-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "5,29 Lei"
+    "price": "4,76 Lei",
+    "oldPrice": "5,29 Lei",
+    "discount": "10%"
   },
   {
     "title": "Dinozaurii. Ochelari 3D inclusi",
@@ -93175,7 +93633,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=wOzzCFmSXKl7&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48141/48140008-1-small-1.jpg?ver=1789044412",
     "category": "carti-copii",
-    "price": "49,00 Lei"
+    "price": "44,10 Lei",
+    "oldPrice": "49,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Animale jucause. Recitam si coloram",
@@ -93185,7 +93645,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=U4X51mDLR9ku&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/38409/38408881-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "35,00 Lei"
+    "price": "31,50 Lei",
+    "oldPrice": "35,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Literele. Jocuri si exercitii",
@@ -93195,7 +93657,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=IRQV3lHwVTU2&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/42449/42448329-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "39,90 Lei"
+    "price": "35,91 Lei",
+    "oldPrice": "39,90 Lei",
+    "discount": "10%"
   },
   {
     "title": "Cifrele. Jocuri si exercitii",
@@ -93205,7 +93669,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=i3Q51vaXd-XQ&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/42449/42448336-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "39,90 Lei"
+    "price": "35,91 Lei",
+    "oldPrice": "39,90 Lei",
+    "discount": "10%"
   },
   {
     "title": "Pachet: Alice in Tara Minunilor + Jurnal de lectura - Lewis Carroll",
@@ -93215,7 +93681,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=4Gn3qBEBdUhB&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48140/48139966-1-small-1.jpg?ver=1789107561",
     "category": "carti-copii",
-    "price": "29,00 Lei"
+    "price": "26,10 Lei",
+    "oldPrice": "29,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Sirene fermecate. Recitam si coloram",
@@ -93225,7 +93693,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=X7kU1gM8GRpq&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48141/48140127-1-small-1.jpg?ver=1789103905",
     "category": "carti-copii",
-    "price": "35,00 Lei"
+    "price": "31,50 Lei",
+    "oldPrice": "35,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Pachet: Aventurile lui Robin Hood + Jurnal de lectura - Howard Pyle",
@@ -93235,7 +93705,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=5wJ9f7dDRs31&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48141/48140148-1-small-1.jpg?ver=1789109315",
     "category": "carti-copii",
-    "price": "29,00 Lei"
+    "price": "26,10 Lei",
+    "oldPrice": "29,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Pachet: Ultimul mohican + Jurnal de lectura - James Fenimore Cooper",
@@ -93245,7 +93717,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=PBgNJzgFq4Eb&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48141/48140155-1-small-1.jpg?ver=1789106484",
     "category": "carti-copii",
-    "price": "29,00 Lei"
+    "price": "26,10 Lei",
+    "oldPrice": "29,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Ce este AI? - Wes Locker",
@@ -93255,7 +93729,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=NVhnhYdi1sth&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48333/48332480-1-small-1.jpg?ver=1789119643",
     "category": "carti-copii",
-    "price": "39,90 Lei"
+    "price": "35,91 Lei",
+    "oldPrice": "39,90 Lei",
+    "discount": "10%"
   },
   {
     "title": "Decebal si un solomonar misterios. Seria Istoria povestita copiilor Vol.1 - Simona Antonescu",
@@ -93265,7 +93741,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=FsXxZn6nWrvo&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/38710/38709181-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "39,95 Lei"
+    "price": "35,96 Lei",
+    "oldPrice": "39,95 Lei",
+    "discount": "10%"
   },
   {
     "title": "TrioPuzzle: Adunari usoare 4 ani+",
@@ -93395,7 +93873,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=INqfPNybMSGT&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48334/48333306-1-small-1.jpg?ver=1789461096",
     "category": "carti-copii",
-    "price": "15,26 Lei"
+    "price": "13,73 Lei",
+    "oldPrice": "15,26 Lei",
+    "discount": "10%"
   },
   {
     "title": "Gata de scoala! Citire si intelegere a textului",
@@ -93417,7 +93897,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=pu019FX_bDqM&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48334/48333922-1-small-1.jpg?ver=1789472681",
     "category": "carti-copii",
-    "price": "49,49 Lei"
+    "price": "44,54 Lei",
+    "oldPrice": "49,49 Lei",
+    "discount": "10%"
   },
   {
     "title": "TrioPuzzle: Ce urmeaza? 3 ani+",
@@ -93439,7 +93921,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=UmgqGDM0KMTx&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/11676/11675480-1-small-1.jpg",
     "category": "carti-copii",
-    "price": "30,99 Lei"
+    "price": "27,89 Lei",
+    "oldPrice": "30,99 Lei",
+    "discount": "10%"
   },
   {
     "title": "Crestem cu strumfii Vol.1 Strumful caruia ii era frica de intuneric - Falzar culliford, Thierry Culliford",
@@ -93449,7 +93933,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=2TjuptDOTnuz&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48335/48334244-1-small-1.jpg?ver=1789452934",
     "category": "carti-copii",
-    "price": "48,48 Lei"
+    "price": "43,63 Lei",
+    "oldPrice": "48,48 Lei",
+    "discount": "10%"
   },
   {
     "title": "Insemnarile unei pustoaice Vol.11: Povestirile unei rivalitati nu chiar atat de prietenoase - Rachel Renee Russell",
@@ -93459,7 +93945,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=-p9Q6-44Qf7n&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48335/48334258-1-small-1.jpg?ver=1789473428",
     "category": "carti-copii",
-    "price": "49,49 Lei"
+    "price": "44,54 Lei",
+    "oldPrice": "49,49 Lei",
+    "discount": "10%"
   },
   {
     "title": "Insemnarile unei pustoaice 12: Povestirile unei catastrofe amoroase nu chiar atat de secrete - Rachel Renee Russell",
@@ -93469,7 +93957,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Wkuhkk-w7apH&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48335/48334265-1-small-1.jpg?ver=1789539379",
     "category": "carti-copii",
-    "price": "49,49 Lei"
+    "price": "44,54 Lei",
+    "oldPrice": "49,49 Lei",
+    "discount": "10%"
   },
   {
     "title": "O lume fara printi. Seria Scoala pentru Bine si Rau. Vol.2 - Soman Chainani",
@@ -93479,7 +93969,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=VsZ5dAGk4RZf&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48335/48334293-1-small-1.jpg?ver=1789465391",
     "category": "carti-copii",
-    "price": "58,58 Lei"
+    "price": "52,72 Lei",
+    "oldPrice": "58,58 Lei",
+    "discount": "10%"
   },
   {
     "title": "Strumfii si dragonul lacului - Pierre Culliford Peyo",
@@ -93489,7 +93981,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=gMU4doKtsb8a&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48335/48334314-1-small-1.jpg?ver=1789457860",
     "category": "carti-copii",
-    "price": "48,48 Lei"
+    "price": "43,63 Lei",
+    "oldPrice": "48,48 Lei",
+    "discount": "10%"
   },
   {
     "title": "Zeii. Seria Legendele Olimpului Vol.1 - Alexandru Mitru",
@@ -93499,7 +93993,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=IzjUnIjwB2Rz&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48335/48334377-1-small-1.jpg?ver=1789450990",
     "category": "carti-copii",
-    "price": "68,68 Lei"
+    "price": "61,81 Lei",
+    "oldPrice": "68,68 Lei",
+    "discount": "10%"
   },
   {
     "title": "Pachet 2 carti: Legende sau basmele romanilor + Snoave. Povesti morale. Povestiri istorice - Petre Ispirescu",
@@ -93509,7 +94005,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=00bvx7kjOyPk&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48335/48334237-1-small-1.jpg?ver=1789557768",
     "category": "carti-copii",
-    "price": "54,80 Lei"
+    "price": "49,32 Lei",
+    "oldPrice": "54,80 Lei",
+    "discount": "10%"
   },
   {
     "title": "Calatorie prin Univers - Daniela Dosa",
@@ -93519,7 +94017,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=j8FoeSHQEWy0&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48335/48334846-1-small-1.jpg?ver=1789559923",
     "category": "carti-copii",
-    "price": "20,00 Lei"
+    "price": "18,00 Lei",
+    "oldPrice": "20,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Joaca-te cu creionasul magic! Caiet de exercitii grafice. Grupa mijlocie - Gabriela Berbeceanu, Elena Ilie, Smaranda Maria Cioflica, Daniela Dosa",
@@ -93529,7 +94029,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=D98GRJZ_ACNO&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48335/48334860-1-small-1.jpg?ver=1789562371",
     "category": "carti-copii",
-    "price": "15,00 Lei"
+    "price": "13,50 Lei",
+    "oldPrice": "15,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Pachet 4 volume: Corpul meu in interior si in exterior! - Ruth Owen",
@@ -93539,7 +94041,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=f7WNV2c_NSBa&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48335/48334902-1-small-1.jpg?ver=1789558478",
     "category": "carti-copii",
-    "price": "67,24 Lei"
+    "price": "60,52 Lei",
+    "oldPrice": "67,24 Lei",
+    "discount": "10%"
   },
   {
     "title": "Pachet 2 caiete: Invatam sa scriem cifre + Pregatim mana pentru scris. Sugestii pentru ALA - Estera Tintesan",
@@ -93549,7 +94053,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=yV0fXswgoZT_&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48335/48334909-1-small-1.jpg?ver=1789556844",
     "category": "carti-copii",
-    "price": "26,00 Lei"
+    "price": "23,40 Lei",
+    "oldPrice": "26,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "In cautarea prieteniei - Ilinca Maria Danila",
@@ -93559,7 +94065,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=C72jPHgnD13i&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48335/48334636-1-small-1.jpg?ver=1789555539",
     "category": "carti-copii",
-    "price": "35,00 Lei"
+    "price": "31,50 Lei",
+    "oldPrice": "35,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Ariciul comun. Enciclopedie pentru copii - Tudor Cozari",
@@ -93569,7 +94077,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=-ErXQi6S9P_3&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48335/48334657-1-small-1.jpg?ver=1789550044",
     "category": "carti-copii",
-    "price": "55,00 Lei"
+    "price": "49,50 Lei",
+    "oldPrice": "55,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Broasca-raioasa-bruna. Enciclopedie pentru copii - Tudor Cozari",
@@ -93579,7 +94089,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=MWh9BCVZTktk&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48335/48334664-1-small-1.jpg?ver=1789554848",
     "category": "carti-copii",
-    "price": "55,00 Lei"
+    "price": "49,50 Lei",
+    "oldPrice": "55,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Ciuful-de-padure. Enciclopedie pentru copii - Tudor Cozari",
@@ -93589,7 +94101,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=fF_esDNuKDhu&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48335/48334671-1-small-1.jpg?ver=1789547274",
     "category": "carti-copii",
-    "price": "55,00 Lei"
+    "price": "49,50 Lei",
+    "oldPrice": "55,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Cucul. Enciclopedie pentru copii - Tudor Cozari",
@@ -93599,7 +94113,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=x1HBihItIc7W&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48335/48334678-1-small-1.jpg?ver=1789552150",
     "category": "carti-copii",
-    "price": "55,00 Lei"
+    "price": "49,50 Lei",
+    "oldPrice": "55,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Fazanul. Enciclopedie pentru copii - Tudor Cozari",
@@ -93609,7 +94125,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=mGnXajkwy9UG&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48335/48334685-1-small-1.jpg?ver=1789546816",
     "category": "carti-copii",
-    "price": "55,00 Lei"
+    "price": "49,50 Lei",
+    "oldPrice": "55,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Lebada-de-vara. Enciclopedie pentru copii - Tudor Cozari",
@@ -93619,7 +94137,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=MAGCZ61Bdqan&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48335/48334720-1-small-1.jpg?ver=1789549231",
     "category": "carti-copii",
-    "price": "55,00 Lei"
+    "price": "49,50 Lei",
+    "oldPrice": "55,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Pelicanul comun. Enciclopedie pentru copii - Tudor Cozari",
@@ -93629,7 +94149,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=8ysTQxItMpde&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48335/48334727-1-small-1.jpg?ver=1789553744",
     "category": "carti-copii",
-    "price": "55,00 Lei"
+    "price": "49,50 Lei",
+    "oldPrice": "55,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Sarpele-de-casa. Enciclopedie pentru copii - Tudor Cozari",
@@ -93639,7 +94161,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=fOGDi-HUxu_t&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48335/48334734-1-small-1.jpg?ver=1789550691",
     "category": "carti-copii",
-    "price": "55,00 Lei"
+    "price": "49,50 Lei",
+    "oldPrice": "55,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Ursul-brun. Enciclopedie pentru copii - Tudor Cozari",
@@ -93649,7 +94173,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=faVFdojIKjum&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48335/48334741-1-small-1.jpg?ver=1789551260",
     "category": "carti-copii",
-    "price": "55,00 Lei"
+    "price": "49,50 Lei",
+    "oldPrice": "55,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Vulpea. Enciclopedie pentru copii - Tudor Cozari",
@@ -93659,7 +94185,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=13QO5e40VMSC&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48335/48334755-1-small-1.jpg?ver=1789552828",
     "category": "carti-copii",
-    "price": "55,00 Lei"
+    "price": "49,50 Lei",
+    "oldPrice": "55,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "marea carte a jocurilor cu sens - cristina ivan",
@@ -93669,7 +94197,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=f1Ah71hI3N26&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48335/48334776-1-small-1.jpg?ver=1789623668",
     "category": "carti-copii",
-    "price": "49,00 Lei"
+    "price": "44,10 Lei",
+    "oldPrice": "49,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Amintiri din copilărie",
@@ -97192,18 +97722,6 @@
     "discount": "13%"
   },
   {
-    "title": "Girlology. În lumea fetelor",
-    "brand": "Editura Corint",
-    "sourceSite": "edituracorint.ro",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=73141e502&aff_code=676a7e7d9&campaign_unique=8dad9830f",
-    "image": "https://edituracorint.ro/pub/media/catalog/product/g/i/girlology_mic.jpg",
-    "category": "carti-copii",
-    "productUrl": "https://edituracorint.ro/girlology-in-lumea-fetelor.html",
-    "price": "15,28 Lei",
-    "oldPrice": "23,50 Lei",
-    "discount": "35%"
-  },
-  {
     "title": "Cum să fii de-a dreptul... uluitoare",
     "brand": "Editura Corint",
     "sourceSite": "edituracorint.ro",
@@ -97610,18 +98128,6 @@
     "price": "5,00 Lei",
     "oldPrice": "28,90 Lei",
     "discount": "83%"
-  },
-  {
-    "title": "Piciul",
-    "brand": "Editura Corint",
-    "sourceSite": "edituracorint.ro",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=194a40126&aff_code=676a7e7d9&campaign_unique=8dad9830f",
-    "image": "https://edituracorint.ro/pub/media/catalog/product/p/i/piciul_01_1.jpg",
-    "category": "carti-copii",
-    "productUrl": "https://edituracorint.ro/piciul.html",
-    "price": "10,00 Lei",
-    "oldPrice": "28,90 Lei",
-    "discount": "65%"
   },
   {
     "title": "Mașina timpului",

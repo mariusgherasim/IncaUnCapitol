@@ -247,7 +247,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=8e98c565f&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/24396/24395056-1-small-1.jpg",
     "category": "articole-scolare-accesorii",
-    "price": "27,25 Lei"
+    "price": "24,52 Lei",
+    "oldPrice": "27,25 Lei",
+    "discount": "10%"
   },
   {
     "title": "Unealta multifunctionala pentru bicicleta",
@@ -2049,7 +2051,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=bbb0fb35e&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/37326/37325708-1-small-1.jpg",
     "category": "articole-scolare-accesorii",
-    "price": "184,00 Lei"
+    "price": "156,40 Lei",
+    "oldPrice": "184,00 Lei",
+    "discount": "15%"
   },
   {
     "title": "Sticla pentru apa: Kook Enfants. Dragon",
@@ -4042,16 +4046,6 @@
     "image": "https://www.libris.ro/img/pozeprod/38568/38567207-1-small-1.jpg",
     "category": "articole-scolare-accesorii",
     "price": "25,00 Lei"
-  },
-  {
-    "title": "Cutiuta muzicala cu tematica si muzica de iarna: Merry Christmas",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/produs/cutiuta-muzicala-cu-tematica-si-muzica-de-iarna-merry-christmas/38567200?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=7bf324dc7&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/38568/38567200-1-small-1.jpg",
-    "category": "articole-scolare-accesorii",
-    "price": "64,00 Lei"
   },
   {
     "title": "Cutiuta muzicala: Fur Elise. Leonardo da Vinci",
@@ -6707,7 +6701,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=zGhXkHHyR14q&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/44478/44477314-1-small-1.jpg?ver=1763454198",
     "category": "articole-scolare-accesorii",
-    "price": "39,00 Lei"
+    "price": "35,10 Lei",
+    "oldPrice": "39,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Semne de carte de colorat: Natura",
@@ -6717,7 +6713,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=gLk-PnvJirTb&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/44478/44477321-1-small-1.jpg?ver=1763454695",
     "category": "articole-scolare-accesorii",
-    "price": "39,00 Lei"
+    "price": "35,10 Lei",
+    "oldPrice": "39,00 Lei",
+    "discount": "10%"
   },
   {
     "title": "Jurnal cu inchidere magnetica. My dog loves me. Bej",
@@ -8506,16 +8504,6 @@
     "productUrl": "https://www.libris.ro/produs/jurnal-secret-cu-lacat-football-time-play-to-win/46995921?utm_source=2parale&utm_medium=feed",
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=DCFaTvukOH-9&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/46996/46995921-1-small-1.jpg?ver=1780899642",
-    "category": "articole-scolare-accesorii",
-    "price": "36,05 Lei"
-  },
-  {
-    "title": "Jurnal secret cu lacat: Football Time. Focus on your goal",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/produs/jurnal-secret-cu-lacat-football-time-focus-on-your-goal/46996019?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=VaQRTOM0G4sz&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/46997/46996019-1-small-1.jpg?ver=1780900086",
     "category": "articole-scolare-accesorii",
     "price": "36,05 Lei"
   },
@@ -19909,7 +19897,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=155e62564&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/37326/37325540-1-small-1.jpg",
     "category": "articole-scolare-accesorii",
-    "price": "34,00 Lei"
+    "price": "28,90 Lei",
+    "oldPrice": "34,00 Lei",
+    "discount": "15%"
   },
   {
     "title": "Mini-Caleidoscop: Spatiu",
@@ -19919,7 +19909,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=f5b369df3&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/37326/37325526-1-small-1.jpg",
     "category": "articole-scolare-accesorii",
-    "price": "34,00 Lei"
+    "price": "28,90 Lei",
+    "oldPrice": "34,00 Lei",
+    "discount": "15%"
   },
   {
     "title": "Mini-Caleidoscop: Zile senine in Paris",
@@ -19929,7 +19921,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=1478bf765&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/37484/37483908-1-small-1.jpg",
     "category": "articole-scolare-accesorii",
-    "price": "34,00 Lei"
+    "price": "28,90 Lei",
+    "oldPrice": "34,00 Lei",
+    "discount": "15%"
   },
   {
     "title": "Mini-Caleidoscop: Vara in munti",
@@ -19939,7 +19933,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=4e7e1d3b4&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/37485/37484013-1-small-1.jpg",
     "category": "articole-scolare-accesorii",
-    "price": "34,00 Lei"
+    "price": "28,90 Lei",
+    "oldPrice": "34,00 Lei",
+    "discount": "15%"
   },
   {
     "title": "Mini caleidoscop cu tub lichid",
@@ -19949,7 +19945,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=56c04421f&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/37950/37949534-1-small-1.jpg",
     "category": "articole-scolare-accesorii",
-    "price": "39,00 Lei"
+    "price": "33,15 Lei",
+    "oldPrice": "39,00 Lei",
+    "discount": "15%"
   },
   {
     "title": "Mini-Caleidoscop: Girafe",
@@ -19959,7 +19957,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=57af82a16&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/38020/38019037-1-small-1.jpg",
     "category": "articole-scolare-accesorii",
-    "price": "34,00 Lei"
+    "price": "28,90 Lei",
+    "oldPrice": "34,00 Lei",
+    "discount": "15%"
   },
   {
     "title": "Mini-Caleidoscop: Lemuri",
@@ -19969,7 +19969,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=220575b17&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/38020/38019030-1-small-1.jpg",
     "category": "articole-scolare-accesorii",
-    "price": "34,00 Lei"
+    "price": "28,90 Lei",
+    "oldPrice": "34,00 Lei",
+    "discount": "15%"
   },
   {
     "title": "Caleidoscop: Rosina Wachtmeister. 3 pisici",
@@ -19979,7 +19981,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=c154f1ac4&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/38020/38019100-1-small-1.jpg",
     "category": "articole-scolare-accesorii",
-    "price": "72,00 Lei"
+    "price": "61,20 Lei",
+    "oldPrice": "72,00 Lei",
+    "discount": "15%"
   },
   {
     "title": "Caleidoscop: Barcelona",
@@ -19989,17 +19993,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=523ab8486&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/37950/37949380-1-small-1.jpg",
     "category": "articole-scolare-accesorii",
-    "price": "64,00 Lei"
-  },
-  {
-    "title": "Caleidoscop: Rosina Wachtmeister. 4 pisici",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/joc/caleidoscop-rosina-wachtmeister-4-pisici/38019135?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=4bed86ef5&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/38020/38019135-1-small-1.jpg",
-    "category": "articole-scolare-accesorii",
-    "price": "68,00 Lei"
+    "price": "54,40 Lei",
+    "oldPrice": "64,00 Lei",
+    "discount": "15%"
   },
   {
     "title": "Jucarie optica: Racheta",
@@ -20079,7 +20075,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=713268232&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/38382/38381777-1-small-1.jpg",
     "category": "articole-scolare-accesorii",
-    "price": "64,00 Lei"
+    "price": "54,40 Lei",
+    "oldPrice": "64,00 Lei",
+    "discount": "15%"
   },
   {
     "title": "Caleidoscop Van Gogh. Lan de grau cu chiparosi",
@@ -20099,7 +20097,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=2974fb8ec&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/37326/37325533-1-small-1.jpg",
     "category": "articole-scolare-accesorii",
-    "price": "34,00 Lei"
+    "price": "28,90 Lei",
+    "oldPrice": "34,00 Lei",
+    "discount": "15%"
   },
   {
     "title": "Caleidoscop Van Gogh. Lan de grau cu secerator",
@@ -20119,7 +20119,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=18fb37ddb&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/28058/28057176-1-small-1.jpg",
     "category": "articole-scolare-accesorii",
-    "price": "34,00 Lei"
+    "price": "28,90 Lei",
+    "oldPrice": "34,00 Lei",
+    "discount": "15%"
   },
   {
     "title": "Mini-Caleidoscop: Pirati",
@@ -20129,7 +20131,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=45c5d05b3&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/38383/38382155-1-small-1.jpg",
     "category": "articole-scolare-accesorii",
-    "price": "34,00 Lei"
+    "price": "28,90 Lei",
+    "oldPrice": "34,00 Lei",
+    "discount": "15%"
   },
   {
     "title": "Caleidoscop, Sarutul. Gustav Klimt",
@@ -20159,7 +20163,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=948d93235&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/37326/37325477-1-small-1.jpg",
     "category": "articole-scolare-accesorii",
-    "price": "64,00 Lei"
+    "price": "54,40 Lei",
+    "oldPrice": "64,00 Lei",
+    "discount": "15%"
   },
   {
     "title": "Caleidoscop: Exploratori",
@@ -20169,7 +20175,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=19d4cd51a&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/37326/37325729-1-small-1.jpg",
     "category": "articole-scolare-accesorii",
-    "price": "84,00 Lei"
+    "price": "71,40 Lei",
+    "oldPrice": "84,00 Lei",
+    "discount": "15%"
   },
   {
     "title": "Caleidoscop: Klimt. Sarutul",
@@ -20179,7 +20187,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=AVBCWpHmBg2i&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/38383/38382162-1-small-1.jpg",
     "category": "articole-scolare-accesorii",
-    "price": "79,00 Lei"
+    "price": "67,15 Lei",
+    "oldPrice": "79,00 Lei",
+    "discount": "15%"
   },
   {
     "title": "Etui ochelari:  Daisy",
@@ -20199,7 +20209,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=YlfSzlrLh72n&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/38417/38416938-1-small-1.jpg",
     "category": "articole-scolare-accesorii",
-    "price": "79,00 Lei"
+    "price": "67,15 Lei",
+    "oldPrice": "79,00 Lei",
+    "discount": "15%"
   },
   {
     "title": "Matcha pulbere ECO/BIO 60g - Niavis",
@@ -20219,7 +20231,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=qu4VL_dZ3uNV&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/37485/37484069-1-small-1.jpg",
     "category": "articole-scolare-accesorii",
-    "price": "27,00 Lei"
+    "price": "22,95 Lei",
+    "oldPrice": "27,00 Lei",
+    "discount": "15%"
   },
   {
     "title": "Mini-Caleidoscop: Flamingo",
@@ -20229,7 +20243,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=15rfbJAaXiPe&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/38382/38381833-1-small-1.jpg",
     "category": "articole-scolare-accesorii",
-    "price": "34,00 Lei"
+    "price": "28,90 Lei",
+    "oldPrice": "34,00 Lei",
+    "discount": "15%"
   },
   {
     "title": "Jucarie optica: Albina",
@@ -20279,7 +20295,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Rb-1R8zLilbR&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/46031/46030684-1-small-1.jpg?ver=1774250041",
     "category": "articole-scolare-accesorii",
-    "price": "79,00 Lei"
+    "price": "67,15 Lei",
+    "oldPrice": "79,00 Lei",
+    "discount": "15%"
   },
   {
     "title": "Caleidoscop: Van Gogh. Cafeneaua",
@@ -20289,7 +20307,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=2vviqtc4E0km&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/46031/46030698-1-small-1.jpg?ver=1774250535",
     "category": "articole-scolare-accesorii",
-    "price": "79,00 Lei"
+    "price": "67,15 Lei",
+    "oldPrice": "79,00 Lei",
+    "discount": "15%"
   },
   {
     "title": "Caleidoscop: Van Gogh. Autoportret",
@@ -20299,7 +20319,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=6UkY7WMf8rZ4&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/46031/46030705-1-small-1.jpg?ver=1774251095",
     "category": "articole-scolare-accesorii",
-    "price": "79,00 Lei"
+    "price": "67,15 Lei",
+    "oldPrice": "79,00 Lei",
+    "discount": "15%"
   },
   {
     "title": "Caleidoscop: Senecio",
@@ -20309,7 +20331,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=NjeJEtEYyr6f&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/46031/46030845-1-small-1.jpg?ver=1774252461",
     "category": "articole-scolare-accesorii",
-    "price": "79,00 Lei"
+    "price": "67,15 Lei",
+    "oldPrice": "79,00 Lei",
+    "discount": "15%"
   },
   {
     "title": "Caleidoscop: Strigatul",
@@ -20319,7 +20343,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Z2AmjAM2kgQe&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/46031/46030852-1-small-1.jpg?ver=1774253038",
     "category": "articole-scolare-accesorii",
-    "price": "79,00 Lei"
+    "price": "67,15 Lei",
+    "oldPrice": "79,00 Lei",
+    "discount": "15%"
   },
   {
     "title": "Etui pentru ochelari: See You Soon. Daisy",
@@ -20669,7 +20695,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=JFOOjgl9RQua&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47982/47981556-1-small-1.jpg?ver=1787828225",
     "category": "articole-scolare-accesorii",
-    "price": "29,99 Lei"
+    "price": "25,49 Lei",
+    "oldPrice": "29,99 Lei",
+    "discount": "15%"
   },
   {
     "title": "Set semne de carte mini magnetice: Books",
@@ -20680,16 +20708,6 @@
     "image": "https://www.libris.ro/img/pozeprod/34728/34727252-1-small-1.jpg",
     "category": "articole-scolare-accesorii",
     "price": "25,00 Lei"
-  },
-  {
-    "title": "Inel prindere poseta: Gustav Klimt. Sarutul",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/produs/inel-prindere-poseta-gustav-klimt-sarutul/37483887?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=34a873c63&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/37484/37483887-1-small-1.jpg",
-    "category": "articole-scolare-accesorii",
-    "price": "60,00 Lei"
   },
   {
     "title": "Semn de carte: Butterflies",
@@ -20820,16 +20838,6 @@
     "image": "https://www.libris.ro/img/pozeprod/28509/28508473-1-small-1.jpg",
     "category": "articole-scolare-accesorii",
     "price": "19,00 Lei"
-  },
-  {
-    "title": "Set semne de carte mini magnetice: Fluturi",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/produs/set-semne-de-carte-mini-magnetice-fluturi/28870457?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=KspTcxgDXCl8&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/28871/28870457-1-small-1.jpg",
-    "category": "articole-scolare-accesorii",
-    "price": "25,00 Lei"
   },
   {
     "title": "Semn de carte: Vintage. Flori si albine",
@@ -30541,7 +30549,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=87df858a6&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/37566/37565598-1-small-1.jpg",
     "category": "articole-scolare-accesorii",
-    "price": "59,00 Lei"
+    "price": "47,20 Lei",
+    "oldPrice": "59,00 Lei",
+    "discount": "20%"
   },
   {
     "title": "Sacosa: Citeala. Kotkodak",
@@ -36964,26 +36974,6 @@
     "price": "40,00 Lei"
   },
   {
-    "title": "Planner birou 2027. Rosu",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/produs/planner-birou-2027-rosu/48672799?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=jCP-DHJocmC7&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/48673/48672799-1-small-1.jpg?ver=1791885609",
-    "category": "articole-scolare-accesorii",
-    "price": "54,00 Lei"
-  },
-  {
-    "title": "Planner birou 2027. Maro",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/produs/planner-birou-2027-maro/48672911?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=6EzKga3kSjiU&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/48673/48672911-1-small-1.jpg?ver=1791885759",
-    "category": "articole-scolare-accesorii",
-    "price": "54,00 Lei"
-  },
-  {
     "title": "Calendar perete 2027: Triptic pliat. 1 luna",
     "brand": "libris.ro",
     "sourceSite": "libris.ro",
@@ -42951,7 +42941,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=pzP49PcB9BaT&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/37485/37484020-1-small-1.jpg",
     "category": "articole-scolare-accesorii",
-    "price": "36,00 Lei"
+    "price": "30,60 Lei",
+    "oldPrice": "36,00 Lei",
+    "discount": "15%"
   },
   {
     "title": "Caleidoscop: Natura. Melci",
@@ -42991,7 +42983,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=7iSZjUAgMmAr&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48907/48906193-1-small-1.jpg?ver=1793364907",
     "category": "articole-scolare-accesorii",
-    "price": "72,00 Lei"
+    "price": "61,20 Lei",
+    "oldPrice": "72,00 Lei",
+    "discount": "15%"
   },
   {
     "title": "Calendar regal 2027 - a.s.r. principele radu",
@@ -44620,16 +44614,6 @@
     "productUrl": "https://www.libris.ro/produs/semn-de-carte-buchetul-de-pisici/47849683?utm_source=2parale&utm_medium=feed",
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=UDFUcn2k6Ize&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/47850/47849683-1-small-1.jpg?ver=1787291189",
-    "category": "articole-scolare-accesorii",
-    "price": "20,00 Lei"
-  },
-  {
-    "title": "Semn de carte: Pisici pe carti",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/produs/semn-de-carte-pisici-pe-carti/47849725?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=elDZ4uKw1z9O&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/47850/47849725-1-small-1.jpg?ver=1787218517",
     "category": "articole-scolare-accesorii",
     "price": "20,00 Lei"
   },
@@ -48194,16 +48178,6 @@
     "price": "43,00 Lei"
   },
   {
-    "title": "Sapun in cutie metalica, 100 g - Mucha 1",
-    "brand": "La Savonnerie de Nyons",
-    "sourceSite": "carturesti.ro",
-    "productUrl": "https://carturesti.ro/cosmetice/sapun-in-cutie-metalica-100-g-mucha-1-277035818",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Ef9mdJTunBzw&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
-    "image": "https://product-images.dc5.ro/277035818-9069739.jpeg",
-    "category": "articole-scolare-accesorii",
-    "price": "39,00 Lei"
-  },
-  {
     "title": "Sapun in cutie metalica - Chien Jack R",
     "brand": "La Savonnerie de Nyons",
     "sourceSite": "carturesti.ro",
@@ -49176,16 +49150,6 @@
     "price": "36,00 Lei"
   },
   {
-    "title": "Set cadou - Vetiver & Sandalwood - Men Grooming",
-    "brand": "Scottish Fine Soaps",
-    "sourceSite": "carturesti.ro",
-    "productUrl": "https://carturesti.ro/cosmetice/set-cadou-vetiver-sandalwood-men-grooming-367869328",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=anh_k8-g6E6n&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
-    "image": "https://product-images.dc5.ro/367869328-0.jpeg",
-    "category": "articole-scolare-accesorii",
-    "price": "136,00 Lei"
-  },
-  {
     "title": "Set pentru par si ochi - Yummy",
     "brand": "Martinelia",
     "sourceSite": "carturesti.ro",
@@ -50000,16 +49964,6 @@
     "price": "19,99 Lei"
   },
   {
-    "title": "Set complet de Makeup pentru copii - Magic ballet",
-    "brand": "Martinelia",
-    "sourceSite": "carturesti.ro",
-    "productUrl": "https://carturesti.ro/cosmetice/set-complet-de-makeup-pentru-copii-magic-ballet-3556917333",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=yt6N3BlpUAfy&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
-    "image": "https://product-images.dc5.ro/3556917333-1.jpeg",
-    "category": "articole-scolare-accesorii",
-    "price": "39,99 Lei"
-  },
-  {
     "title": "Set 3 elastice de par impletite - Turcoaz",
     "brand": "Canenco",
     "sourceSite": "carturesti.ro",
@@ -50108,16 +50062,6 @@
     "image": "https://product-images.dc5.ro/4814424946-1.png",
     "category": "articole-scolare-accesorii",
     "price": "69,00 Lei"
-  },
-  {
-    "title": "Luciu de buze - Confetti Star",
-    "brand": "Canenco",
-    "sourceSite": "carturesti.ro",
-    "productUrl": "https://carturesti.ro/cosmetice/luciu-de-buze-confetti-star-4728068678",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=7Q7lD_1aEIXU&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
-    "image": "https://product-images.dc5.ro/4728068678-1.png",
-    "category": "articole-scolare-accesorii",
-    "price": "25,00 Lei"
   },
   {
     "title": "Set cadou - Sare de baie si flori de sapun - Zenuria Lavanda",
@@ -50699,7 +50643,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=yRoo-g3joo_Z&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/38020/38019128-1-small-1.jpg",
     "category": "articole-scolare-accesorii",
-    "price": "72,00 Lei"
+    "price": "61,20 Lei",
+    "oldPrice": "72,00 Lei",
+    "discount": "15%"
   },
   {
     "title": "Pix Round Stic Bic albastru 1 mm",
@@ -50755,9 +50701,7 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=a86c6f5a4&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id375103.jpg",
     "category": "articole-scolare-accesorii",
-    "price": "1,59 Lei",
-    "oldPrice": "2,00 Lei",
-    "discount": "20%"
+    "price": "2,00 Lei"
   },
   {
     "title": "Caiet A5 de exersat pentru prescolari si scolari mici, liniatura speciala dictando 10mm, cu linie ajutatoare",
@@ -52771,9 +52715,11 @@
     "sourceSite": "librarie.net",
     "productUrl": "https://www.librarie.net/p/412360",
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ev1i6cR2_aWU&aff_code=676a7e7d9&campaign_unique=da1148931",
-    "image": "https://www.librarie.net/coperti2/4/1/2/3/6/0/300x300.jpg",
+    "image": "https://www.librarie.net/coperta/id412360.jpg",
     "category": "articole-scolare-accesorii",
-    "price": "1,23 Lei"
+    "price": "1,23 Lei",
+    "oldPrice": "1,90 Lei",
+    "discount": "35%"
   },
   {
     "title": "Banda adeziva 12 mm x 33 m",
@@ -56134,16 +56080,6 @@
     "price": "65,00 Lei"
   },
   {
-    "title": "Sapun - Savons d` Artistes",
-    "brand": "SentoSphere",
-    "sourceSite": "carturesti.ro",
-    "productUrl": "https://carturesti.ro/cosmetice/sapun-savons-d-artistes-187953",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=NnHlzfEm_bk_&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
-    "image": "https://product-images.dc5.ro/187953-0.jpeg",
-    "category": "articole-scolare-accesorii",
-    "price": "149,00 Lei"
-  },
-  {
     "title": "Calendar birou 2027: Strazi",
     "brand": "libris.ro",
     "sourceSite": "libris.ro",
@@ -57516,16 +57452,6 @@
     "price": "89,00 Lei"
   },
   {
-    "title": "Cana - Sinergie divergenta - Verde Mat, 250ml",
-    "brand": "Carturesti",
-    "sourceSite": "carturesti.ro",
-    "productUrl": "https://carturesti.ro/cani-cesti-ceainice/cana-sinergie-divergenta-verde-mat-250ml-5243064750",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=PI-uR4ZJVRuK&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
-    "image": "https://product-images.dc5.ro/5243064750-9049219.jpeg",
-    "category": "articole-scolare-accesorii",
-    "price": "89,00 Lei"
-  },
-  {
     "title": "Cana - Vedem, vorbim - Roz Lucios, 250ml",
     "brand": "Carturesti",
     "sourceSite": "carturesti.ro",
@@ -57742,16 +57668,6 @@
     "productUrl": "https://carturesti.ro/genti-ghiozdane/tote-bag-evolutionary-biology-4786962230",
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=jRN49zt265y_&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/4786962230-9058911.webp",
-    "category": "articole-scolare-accesorii",
-    "price": "149,00 Lei"
-  },
-  {
-    "title": "Tote Bag - Dinosaurs",
-    "brand": "Cognitive Surplus",
-    "sourceSite": "carturesti.ro",
-    "productUrl": "https://carturesti.ro/genti-ghiozdane/tote-bag-dinosaurs-4786962229",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=hnoOjJ0k3S-E&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
-    "image": "https://product-images.dc5.ro/4786962229-9058914.webp",
     "category": "articole-scolare-accesorii",
     "price": "149,00 Lei"
   },
@@ -58540,16 +58456,6 @@
     "image": "https://product-images.dc5.ro/4406944130-1.jpeg",
     "category": "articole-scolare-accesorii",
     "price": "79,00 Lei"
-  },
-  {
-    "title": "Cana - Daisy yellow",
-    "brand": "Eigenart",
-    "sourceSite": "carturesti.ro",
-    "productUrl": "https://carturesti.ro/cani-cesti-ceainice/cana-daisy-yellow-4400813066",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=KvkJd1ZK_Y1H&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
-    "image": "https://product-images.dc5.ro/4400813066-1.jpeg",
-    "category": "articole-scolare-accesorii",
-    "price": "159,00 Lei"
   },
   {
     "title": "Set 16 piese vesela - Bej",
@@ -59988,18 +59894,6 @@
     "price": "40,59 Lei",
     "oldPrice": "57,99 Lei",
     "discount": "30%"
-  },
-  {
-    "title": "Kit plantat - All you need is love",
-    "brand": "Radis et Capucine",
-    "sourceSite": "carturesti.ro",
-    "productUrl": "https://carturesti.ro/decoratiuni/kit-plantat-all-you-need-is-love-3159018025",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=QsyepCXRE2Bh&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
-    "image": "https://product-images.dc5.ro/3159018025-1.jpeg",
-    "category": "articole-scolare-accesorii",
-    "price": "46,39 Lei",
-    "oldPrice": "57,99 Lei",
-    "discount": "20%"
   },
   {
     "title": "Suport farfurie - Bug Art - Chatons Bibli",
@@ -62286,16 +62180,6 @@
     "price": "230,00 Lei"
   },
   {
-    "title": "Cana termosensibila - Coffeeshop Magic",
-    "brand": "Fisura",
-    "sourceSite": "carturesti.ro",
-    "productUrl": "https://carturesti.ro/cani-cesti-ceainice/cana-termosensibila-coffeeshop-magic-1911912709",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=9lKZJ0kO5B6w&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
-    "image": "https://product-images.dc5.ro/1911912709-1.jpeg",
-    "category": "articole-scolare-accesorii",
-    "price": "70,00 Lei"
-  },
-  {
     "title": "Ceas de perete - DIY Copper",
     "brand": "Fisura",
     "sourceSite": "carturesti.ro",
@@ -63542,16 +63426,6 @@
     "discount": "35%"
   },
   {
-    "title": "Geanta de umar - LEGO Sling Bag 1x2, negru",
-    "brand": "LEGO",
-    "sourceSite": "carturesti.ro",
-    "productUrl": "https://carturesti.ro/genti-ghiozdane/geanta-de-umar-lego-sling-bag-1x2-negru-1212041611",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=QFrYqMCC6lDf&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
-    "image": "https://product-images.dc5.ro/1212041611-0.jpeg",
-    "category": "articole-scolare-accesorii",
-    "price": "125,00 Lei"
-  },
-  {
     "title": "Perna - Kitty - Green",
     "brand": "Balvi",
     "sourceSite": "carturesti.ro",
@@ -63954,16 +63828,6 @@
     "price": "204,79 Lei",
     "oldPrice": "255,99 Lei",
     "discount": "20%"
-  },
-  {
-    "title": "Incarcator auto Quick Charger 3.0 Super TOUCH, negru",
-    "brand": "Super Touch",
-    "sourceSite": "carturesti.ro",
-    "productUrl": "https://carturesti.ro/gadget/incarcator-auto-quick-charger-3-0-super-touch-negru-1072776845",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ivmrjsa7LQVP&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
-    "image": "https://product-images.dc5.ro/1072776845-1.png",
-    "category": "articole-scolare-accesorii",
-    "price": "64,00 Lei"
   },
   {
     "title": "Incarcator auto 3 x USB",
@@ -64604,16 +64468,6 @@
     "image": "https://product-images.dc5.ro/684199692-4.jpeg",
     "category": "articole-scolare-accesorii",
     "price": "69,00 Lei"
-  },
-  {
-    "title": "Suport card de credit - Sophisticase",
-    "brand": "Troika",
-    "sourceSite": "carturesti.ro",
-    "productUrl": "https://carturesti.ro/genti-ghiozdane/suport-card-de-credit-sophisticase-655466065",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=XZpoRWqTWI3K&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
-    "image": "https://product-images.dc5.ro/655466065-1.jpeg",
-    "category": "articole-scolare-accesorii",
-    "price": "73,00 Lei"
   },
   {
     "title": "Set 6 clipsuri pentru pungi - Cats",
@@ -65343,18 +65197,6 @@
     "category": "articole-scolare-accesorii",
     "price": "40,30 Lei",
     "oldPrice": "62,00 Lei",
-    "discount": "35%"
-  },
-  {
-    "title": "Ceasca - Gobelet - The Trop-Vint - mai multe modele",
-    "brand": "Sema Design",
-    "sourceSite": "carturesti.ro",
-    "productUrl": "https://carturesti.ro/cani-cesti-ceainice/ceasca-gobelet-the-trop-vint-mai-multe-modele-280664388",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=GKCIkq1d3Jk_&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
-    "image": "https://product-images.dc5.ro/280664388-1.jpeg",
-    "category": "articole-scolare-accesorii",
-    "price": "18,85 Lei",
-    "oldPrice": "29,00 Lei",
     "discount": "35%"
   },
   {
@@ -68058,16 +67900,6 @@
     "price": "24,00 Lei"
   },
   {
-    "title": "Set semne de carte magnetice: Turta dulce",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/produs/set-semne-de-carte-magnetice-turta-dulce/49120988?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=91APoCX1C7V0&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/49121/49120988-1-small-1.jpg?ver=1796366825",
-    "category": "articole-scolare-accesorii",
-    "price": "24,00 Lei"
-  },
-  {
     "title": "Semn de carte: Tip pix + 2 rezerve. Gogosi",
     "brand": "libris.ro",
     "sourceSite": "libris.ro",
@@ -69114,16 +68946,6 @@
     "price": "13,90 Lei"
   },
   {
-    "title": "Calendar 2027 magnetic. Pisici",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/produs/calendar-2027-magnetic-pisici/48827114?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Oe57VcUV-EK4&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/48828/48827114-1-small-1.jpg?ver=1793092861",
-    "category": "articole-scolare-accesorii",
-    "price": "6,90 Lei"
-  },
-  {
     "title": "Calendar de buzunar: Catel juniors 2027",
     "brand": "libris.ro",
     "sourceSite": "libris.ro",
@@ -69224,16 +69046,6 @@
     "price": "12,90 Lei"
   },
   {
-    "title": "Calendar 2027. Planner ingust",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/produs/calendar-2027-planner-ingust/48826960?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ii8pnMqVPvTF&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/48827/48826960-1-small-1.jpg?ver=1793171049",
-    "category": "articole-scolare-accesorii",
-    "price": "9,90 Lei"
-  },
-  {
     "title": "Candar 2027. Caini si pisici A3",
     "brand": "libris.ro",
     "sourceSite": "libris.ro",
@@ -69270,16 +69082,6 @@
     "productUrl": "https://www.libris.ro/produs/calendar-perete-2027-cai-a3/48906949?utm_source=2parale&utm_medium=feed",
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=_gudQE9d7e13&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48907/48906949-1-small-1.jpg?ver=1793688072",
-    "category": "articole-scolare-accesorii",
-    "price": "17,90 Lei"
-  },
-  {
-    "title": "Calendar perete 2027. Spiritual cu icoane",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/produs/calendar-perete-2027-spiritual-cu-icoane/48906977?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=TCDYuSoVyDgd&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/48907/48906977-1-small-1.jpg?ver=1793688646",
     "category": "articole-scolare-accesorii",
     "price": "17,90 Lei"
   },
@@ -69372,16 +69174,6 @@
     "image": "https://www.libris.ro/img/pozeprod/48978/48977201-1-small-1.jpg?ver=1794821509",
     "category": "articole-scolare-accesorii",
     "price": "15,90 Lei"
-  },
-  {
-    "title": "Mini calendar 2027: Icoane",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/produs/mini-calendar-2027-icoane/49120414?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=f4MF8-w6UjlS&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/49121/49120414-1-small-1.jpg?ver=1795674800",
-    "category": "articole-scolare-accesorii",
-    "price": "7,00 Lei"
   },
   {
     "title": "Mini calendar 2027: Pisici",
@@ -69512,16 +69304,6 @@
     "image": "https://www.libris.ro/img/pozeprod/44475/44474626-1-small-1.jpg?ver=1762857323",
     "category": "articole-scolare-accesorii",
     "price": "17,58 Lei"
-  },
-  {
-    "title": "Semn de carte Gustav Klimt (Sarutul)",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/produs/semn-de-carte-gustav-klimt-sarutul/1069619?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=lkoYwTHlbCwZ&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/1070/1069619-1-small-1.jpg",
-    "category": "articole-scolare-accesorii",
-    "price": "9,00 Lei"
   },
   {
     "title": "Accesorii craft, Pom-pom mini pastel DACO, AD531",
@@ -69731,7 +69513,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=4kXJEI4LMGU1&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/49328/49327999-1-small-1.jpg?ver=1797338967",
     "category": "articole-scolare-accesorii",
-    "price": "68,99 Lei"
+    "price": "55,19 Lei",
+    "oldPrice": "68,99 Lei",
+    "discount": "20%"
   },
   {
     "title": "Set 2 carnetele Xuan, Djeco",
@@ -69803,7 +69587,7 @@
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/set-6-creioane-pentru-fata-trick-twist-face-paint-twist-5420710684",
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=32x5E2ARlqVt&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
-    "image": "https://product-images.dc5.ro/5420710684-9071756.png",
+    "image": "https://product-images.dc5.ro/5420710684-9071757.png",
     "category": "articole-scolare-accesorii",
     "price": "57,00 Lei"
   },
@@ -69816,5 +69600,67 @@
     "image": "https://www.libris.ro/img/pozeprod/48332/48331997-1-small-1.jpg?ver=1789648103",
     "category": "articole-scolare-accesorii",
     "price": "69,00 Lei"
+  },
+  {
+    "title": "Bullet Journal cu pix+abtibilduri+notite Gorjuss Finding My Way",
+    "brand": "Santoro",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/429747",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Y8CtfshZbjJS&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id429747.jpg",
+    "category": "articole-scolare-accesorii",
+    "price": "108,89 Lei",
+    "oldPrice": "170,80 Lei",
+    "discount": "36%"
+  },
+  {
+    "title": "Port-card - Pentru 1-2 carduri, Verde",
+    "brand": "Troika",
+    "sourceSite": "carturesti.ro",
+    "productUrl": "https://carturesti.ro/genti-ghiozdane/port-card-pentru-1-2-carduri-verde-5482091488",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=GnVO2R8zoVWH&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "image": "https://product-images.dc5.ro/5482091488-9050845.png",
+    "category": "articole-scolare-accesorii",
+    "price": "83,00 Lei"
+  },
+  {
+    "title": "Ceainic - Tropic'Art Emerald",
+    "brand": "Sema Design",
+    "sourceSite": "carturesti.ro",
+    "productUrl": "https://carturesti.ro/cani-cesti-ceainice/ceainic-tropic-art-emerald-1634174305",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=MIf6cy1ecAsJ&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "image": "https://product-images.dc5.ro/1634174305-2.jpeg",
+    "category": "articole-scolare-accesorii",
+    "price": "163,00 Lei"
+  },
+  {
+    "title": "Portfard - Bufnite",
+    "brand": "Kiub",
+    "sourceSite": "carturesti.ro",
+    "productUrl": "https://carturesti.ro/cosmetice/portfard-bufnite-3938545754",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=deGOpHq9iZY0&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "image": "https://product-images.dc5.ro/3938545754-0.jpeg",
+    "category": "articole-scolare-accesorii",
+    "price": "72,00 Lei"
+  },
+  {
+    "title": "Trusa de manichiura - Birds (3 modele - pret pe bucata)",
+    "brand": "Lesser & Pavey",
+    "sourceSite": "carturesti.ro",
+    "productUrl": "https://carturesti.ro/cosmetice/trusa-de-manichiura-birds-3-modele-pret-pe-bucata-5286973536",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=1dYEVn6wLcWa&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "image": "https://product-images.dc5.ro/5286973536-8984181.png",
+    "category": "articole-scolare-accesorii",
+    "price": "55,00 Lei"
+  },
+  {
+    "title": "Planner birou 2027. Albastru",
+    "brand": "libris.ro",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/produs/planner-birou-2027-albastru/48672792?utm_source=2parale&utm_medium=feed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=zdfVvZqCvHQQ&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/img/pozeprod/48673/48672792-1-small-1.jpg?ver=1791885775",
+    "category": "articole-scolare-accesorii",
+    "price": "54,00 Lei"
   }
 ]
