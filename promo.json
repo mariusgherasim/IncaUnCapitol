@@ -20,6 +20,24 @@
     "tagSmallColor": "#0F4D2E"
   },
   {
+    "id": "nemira-dune-pachet",
+    "pages": "all",
+    "start": "2026-12-18T00:00:00+02:00",
+    "end": "2027-01-31T23:59:59+02:00",
+    "tag": "8 vol.",
+    "tagSmall": "+ afiș de colecție",
+    "kicker": "Nemira · Dune: Part Three a ajuns în cinematografe",
+    "title": "Ai văzut filmul? Pachetul Dune: 8 volume + afiș, la 332 de lei",
+    "text": "Toată saga de pe Arrakis, de la Dune la Viermii de nisip ai Dunei, cu -10% (în loc de 368,95 lei). Transport gratuit peste 190 de lei.",
+    "button": "Vezi pachetul",
+    "link": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=676a7e7d9&unique=9617003d6&redirect_to=https%253A//nemira.ro/pachet-dune-8-vol",
+    "external": true,
+    "accent": "#B5632A",
+    "tagBg": "#1A1208",
+    "tagColor": "#F2C46B",
+    "tagSmallColor": "#B5632A"
+  },
+  {
     "id": "rao-books-librarie",
     "pages": "all",
     "start": "2026-11-01T00:00:00+02:00",
