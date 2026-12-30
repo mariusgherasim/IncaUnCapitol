@@ -8270,16 +8270,6 @@
     "price": "34,74 Lei"
   },
   {
-    "title": "Mini agenda mov pastel nedatata",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/produs/mini-agenda-mov-pastel-nedatata/46995522?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=u8gFcn1dNOVq&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/46996/46995522-1-small-1.jpg?ver=1780637043",
-    "category": "articole-scolare-accesorii",
-    "price": "34,74 Lei"
-  },
-  {
     "title": "Mini agenda roz pastel nedatata",
     "brand": "libris.ro",
     "sourceSite": "libris.ro",
@@ -20132,16 +20122,6 @@
     "price": "59,00 Lei"
   },
   {
-    "title": "Etui ochelari: Balon cu aer cald",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/produs/etui-ochelari-balon-cu-aer-cald/28510545?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=6jF9Cy5gEklW&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/28511/28510545-1-small-1.jpg",
-    "category": "articole-scolare-accesorii",
-    "price": "51,00 Lei"
-  },
-  {
     "title": "Mini caleidoscop: Eye Spies. Albastru",
     "brand": "libris.ro",
     "sourceSite": "libris.ro",
@@ -29352,16 +29332,6 @@
     "price": "164,00 Lei"
   },
   {
-    "title": "Suport pentru carti: Maini. Verde",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/produs/suport-pentru-carti-maini-verde/28102781?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Ldpn4YZLPL-N&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/28103/28102781-1-small-1.jpg",
-    "category": "articole-scolare-accesorii",
-    "price": "83,00 Lei"
-  },
-  {
     "title": "Suport pentru carte: Feorest Green",
     "brand": "libris.ro",
     "sourceSite": "libris.ro",
@@ -33290,16 +33260,6 @@
     "productUrl": "https://www.libris.ro/produs/calendar-perete-2027-gradini/48672932?utm_source=2parale&utm_medium=feed",
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=z_OFErrvvIhs&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
     "image": "https://www.libris.ro/img/pozeprod/48673/48672932-1-small-1.jpg?ver=1791892072",
-    "category": "articole-scolare-accesorii",
-    "price": "39,00 Lei"
-  },
-  {
-    "title": "Calendar perete 2027 alei",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/produs/calendar-perete-2027-alei/48672939?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=WTqYitzKq0SN&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/48673/48672939-1-small-1.jpg?ver=1791894191",
     "category": "articole-scolare-accesorii",
     "price": "39,00 Lei"
   },
@@ -43494,16 +43454,6 @@
     "price": "33,00 Lei"
   },
   {
-    "title": "Sticla apa mov Tritan 1000 ml",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/produs/sticla-apa-mov-tritan-1000-ml/48973274?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=XpSxw7i7bkVu&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/48974/48973274-1-small-1.jpg?ver=1793949355",
-    "category": "articole-scolare-accesorii",
-    "price": "26,00 Lei"
-  },
-  {
     "title": "Sticla apa verde Tritan 1000 ml",
     "brand": "libris.ro",
     "sourceSite": "libris.ro",
@@ -51255,9 +51205,11 @@
     "sourceSite": "librarie.net",
     "productUrl": "https://www.librarie.net/p/420787",
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=dkm8s8-1h4Iu&aff_code=676a7e7d9&campaign_unique=da1148931",
-    "image": "https://www.librarie.net/coperti2/4/2/0/7/8/7/300x300.jpg",
+    "image": "https://www.librarie.net/coperta/id420787.jpg",
     "category": "articole-scolare-accesorii",
-    "price": "18,92 Lei"
+    "price": "18,92 Lei",
+    "oldPrice": "25,20 Lei",
+    "discount": "25%"
   },
   {
     "title": "Invelitoare carte 8, dimensiune 35,1 x 23,9 cm, PP, 110 microni, transparenta",
@@ -53181,9 +53133,11 @@
     "sourceSite": "librarie.net",
     "productUrl": "https://www.librarie.net/p/370876",
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=cdelkYJDPPiZ&aff_code=676a7e7d9&campaign_unique=da1148931",
-    "image": "https://www.librarie.net/coperti2/3/7/0/8/7/6/300x300.jpg",
+    "image": "https://www.librarie.net/coperta/id370876.jpg",
     "category": "articole-scolare-accesorii",
-    "price": "23,20 Lei"
+    "price": "23,20 Lei",
+    "oldPrice": "30,90 Lei",
+    "discount": "25%"
   },
   {
     "title": "Calendar magnetic pisici  2027",
@@ -54299,7 +54253,7 @@
     "sourceSite": "librarie.net",
     "productUrl": "https://www.librarie.net/p/524240",
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=461aICpww7ai&aff_code=676a7e7d9&campaign_unique=da1148931",
-    "image": "https://www.librarie.net/coperti2/5/2/4/2/4/0/300x300.jpg",
+    "image": "https://www.librarie.net/coperta/id524240.jpg",
     "category": "articole-scolare-accesorii",
     "price": "17,90 Lei"
   },
@@ -54309,9 +54263,11 @@
     "sourceSite": "librarie.net",
     "productUrl": "https://www.librarie.net/p/458082",
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=fS91bAadjDPV&aff_code=676a7e7d9&campaign_unique=da1148931",
-    "image": "https://www.librarie.net/coperti2/4/5/8/0/8/2/300x300.jpg",
+    "image": "https://www.librarie.net/coperta/id458082.jpg",
     "category": "articole-scolare-accesorii",
-    "price": "56,45 Lei"
+    "price": "56,45 Lei",
+    "oldPrice": "66,80 Lei",
+    "discount": "15%"
   },
   {
     "title": "Cutie PVC 12 bucati marker cu vopsea acrilica MOCALO M&G, varf pensula, diverse culori",
@@ -55656,16 +55612,6 @@
     "image": "https://www.libris.ro/img/pozeprod/47850/47849732-1-small-1.jpg?ver=1787291462",
     "category": "articole-scolare-accesorii",
     "price": "20,00 Lei"
-  },
-  {
-    "title": "Calendar de birou 2027: O Margica",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/produs/calendar-de-birou-2027-o-margica/48400331?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=2EswDjKDCWyd&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/48401/48400331-1-small-1.jpg?ver=1790167049",
-    "category": "articole-scolare-accesorii",
-    "price": "38,00 Lei"
   },
   {
     "title": "Sacosa panza: Fata si pisica in ferestra, iarna",
@@ -58334,16 +58280,6 @@
     "image": "https://product-images.dc5.ro/4076699833-1.jpeg",
     "category": "articole-scolare-accesorii",
     "price": "157,00 Lei"
-  },
-  {
-    "title": "Ceasca - Tresse Lime-Green",
-    "brand": "Sema Design",
-    "sourceSite": "carturesti.ro",
-    "productUrl": "https://carturesti.ro/cani-cesti-ceainice/ceasca-tresse-lime-green-4076699799",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=qGOniqeqD8IB&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
-    "image": "https://product-images.dc5.ro/4076699799-1.jpeg",
-    "category": "articole-scolare-accesorii",
-    "price": "44,00 Lei"
   },
   {
     "title": "Suport telefon - Cat",
@@ -65192,16 +65128,6 @@
     "discount": "40%"
   },
   {
-    "title": "Binoclu - Black",
-    "brand": "Legami",
-    "sourceSite": "carturesti.ro",
-    "productUrl": "https://carturesti.ro/papetarie/binoclu-black-46059633",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=6MbA6T-XP2m2&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
-    "image": "https://product-images.dc5.ro/46059633-0.jpeg",
-    "category": "articole-scolare-accesorii",
-    "price": "57,00 Lei"
-  },
-  {
     "title": "Pahar - Merci L, 300 ml",
     "brand": "Serax",
     "sourceSite": "carturesti.ro",
@@ -65920,16 +65846,6 @@
     "image": "https://product-images.dc5.ro/4009636182469-2830552.jpg",
     "category": "articole-scolare-accesorii",
     "price": "58,00 Lei"
-  },
-  {
-    "title": "Oglinda compacta - Nice to See You - Travel",
-    "brand": "Legami",
-    "sourceSite": "carturesti.ro",
-    "productUrl": "https://carturesti.ro/cosmetice/oglinda-compacta-nice-to-see-you-travel-1691651362",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Ck979Cf1XvFC&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
-    "image": "https://product-images.dc5.ro/1691651362-1.jpeg",
-    "category": "articole-scolare-accesorii",
-    "price": "26,00 Lei"
   },
   {
     "title": "Set 5 oje - Lulu Blush",
@@ -66944,16 +66860,6 @@
     "price": "66,00 Lei"
   },
   {
-    "title": "Lampa pentru citit: Om de zapada. Flexilight snowman",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/produs/lampa-pentru-citit-om-de-zapada-flexilight-snowman/49121086?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=QznBMTX7Tj3I&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/49122/49121086-1-small-1.jpg?ver=1796379874",
-    "category": "articole-scolare-accesorii",
-    "price": "66,00 Lei"
-  },
-  {
     "title": "Lampa pentru citit Rosu. Red",
     "brand": "libris.ro",
     "sourceSite": "libris.ro",
@@ -67437,7 +67343,7 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=My5fj5knaKQ1&aff_code=676a7e7d9&campaign_unique=da1148931",
     "image": "https://www.librarie.net/coperta/id482227.jpg",
     "category": "articole-scolare-accesorii",
-    "price": "9,10 Lei"
+    "price": "10,46 Lei"
   },
   {
     "title": "Lupa: Focalizare 3x 6x",
@@ -67920,16 +67826,6 @@
     "price": "229,00 Lei"
   },
   {
-    "title": "Agenda A4 saptamanala: Rosie 2027. Lux Ego",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/produs/agenda-a4-saptamanala-rosie-2027-lux-ego/48672708?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=0nw9Tyn595iS&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/48673/48672708-1-small-1.jpg?ver=1791891463",
-    "category": "articole-scolare-accesorii",
-    "price": "38,00 Lei"
-  },
-  {
     "title": "Calendar perete 2027. Aranjamente florale",
     "brand": "libris.ro",
     "sourceSite": "libris.ro",
@@ -67958,16 +67854,6 @@
     "image": "https://www.libris.ro/img/pozeprod/48827/48826925-1-small-1.jpg?ver=1793100024",
     "category": "articole-scolare-accesorii",
     "price": "7,00 Lei"
-  },
-  {
-    "title": "Calendar 2027 triptic cu planner",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/produs/calendar-2027-triptic-cu-planner/48827100?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=3p2GF7JV4vvD&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/48828/48827100-1-small-1.jpg?ver=1793104773",
-    "category": "articole-scolare-accesorii",
-    "price": "12,90 Lei"
   },
   {
     "title": "Candar 2027. Peisaje A3",
@@ -69064,16 +68950,6 @@
     "price": "9,00 Lei"
   },
   {
-    "title": "Calendar perete 2027. Arta religioasa A3",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/produs/calendar-perete-2027-arta-religioasa-a3/48827051?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=M1tB_2sTSMr8&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/48828/48827051-1-small-1.jpg?ver=1793169005",
-    "category": "articole-scolare-accesorii",
-    "price": "17,90 Lei"
-  },
-  {
     "title": "Calendar pliabil 2027",
     "brand": "libris.ro",
     "sourceSite": "libris.ro",
@@ -69114,26 +68990,6 @@
     "price": "17,90 Lei"
   },
   {
-    "title": "Calendar 2027. Planner ingust",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/produs/calendar-2027-planner-ingust/48826960?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ii8pnMqVPvTF&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/48827/48826960-1-small-1.jpg?ver=1793171049",
-    "category": "articole-scolare-accesorii",
-    "price": "9,90 Lei"
-  },
-  {
-    "title": "Calendar perete 2027. Pisici A4",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/produs/calendar-perete-2027-pisici-a4/48827121?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=bBTeuqXwZSXr&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/48828/48827121-1-small-1.jpg?ver=1793099557",
-    "category": "articole-scolare-accesorii",
-    "price": "7,00 Lei"
-  },
-  {
     "title": "Calendar 2027 magnetic. Caini",
     "brand": "libris.ro",
     "sourceSite": "libris.ro",
@@ -69162,16 +69018,6 @@
     "image": "https://www.libris.ro/img/pozeprod/48977/48976256-1-small-1.jpg?ver=1794395217",
     "category": "articole-scolare-accesorii",
     "price": "17,90 Lei"
-  },
-  {
-    "title": "Calendar 2027 magnetic. Flori",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/produs/calendar-2027-magnetic-flori/48976291?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=TeQrnHvpeect&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/48977/48976291-1-small-1.jpg?ver=1794398252",
-    "category": "articole-scolare-accesorii",
-    "price": "6,90 Lei"
   },
   {
     "title": "Calendar perete 2027. Planeta animalelor A3",
@@ -69362,5 +69208,111 @@
     "image": "https://www.libris.ro/img/pozeprod/49202/49201600-1-small-1.jpg?ver=1798095406",
     "category": "articole-scolare-accesorii",
     "price": "15,00 Lei"
+  },
+  {
+    "title": "Sticla 500ml Termoizo UGBTL-500ORG, U-Grow",
+    "brand": "U-Grow",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/493681",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=YaVjZyl6NZz9&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id493681.jpg",
+    "category": "articole-scolare-accesorii",
+    "price": "16,70 Lei"
+  },
+  {
+    "title": "Agenda/Jurnal cu mesaj haios Plimba ursu, Optimus A5, velin",
+    "brand": "Arhi Design",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/482219",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=sS_JKkIke9Dd&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id482219.jpg",
+    "category": "articole-scolare-accesorii",
+    "price": "26,40 Lei"
+  },
+  {
+    "title": "Figurina Ingeras din Cristal Bohemia 16.5 cm",
+    "brand": "Cristal Bohemia",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/524162",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=BpHZftXis2S3&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id524162.jpg",
+    "category": "articole-scolare-accesorii",
+    "price": "70,03 Lei",
+    "oldPrice": "76,99 Lei",
+    "discount": "9%"
+  },
+  {
+    "title": "Cana termosensibila din ceramica - Heat changing - Super Mario Gold Rush, ceramica, 315 ml",
+    "brand": "Kas Design FR",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/500855",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=75Y-C9r27MR1&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id500855.jpg",
+    "category": "articole-scolare-accesorii",
+    "price": "61,68 Lei",
+    "oldPrice": "79,00 Lei",
+    "discount": "22%"
+  },
+  {
+    "title": "Cana email Cat Lover Black",
+    "brand": "Nostalgic Art",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/397130",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=LsTyT7raZRjx&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id397130.jpg",
+    "category": "articole-scolare-accesorii",
+    "price": "40,10 Lei",
+    "oldPrice": "64,10 Lei",
+    "discount": "37%"
+  },
+  {
+    "title": "Sticla 300ml Termoizo UGBTL-300BLU, U-Grow",
+    "brand": "U-Grow",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/493678",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=65hW_nG38z09&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id493678.jpg",
+    "category": "articole-scolare-accesorii",
+    "price": "12,80 Lei"
+  },
+  {
+    "title": "Semn de carte: Floare de sunatoare",
+    "brand": "libris.ro",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/produs/semn-de-carte-floare-de-sunatoare/28194572?utm_source=2parale&utm_medium=feed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=a9ac9ba0d&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/img/pozeprod/28195/28194572-1-small-1.jpg",
+    "category": "articole-scolare-accesorii",
+    "price": "8,00 Lei"
+  },
+  {
+    "title": "Suport pentru masa: Van Gogh. La Nuit Etoilee",
+    "brand": "libris.ro",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/produs/suport-pentru-masa-van-gogh-la-nuit-etoilee/34729856?utm_source=2parale&utm_medium=feed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=878340d2b&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/img/pozeprod/34730/34729856-1-small-1.jpg",
+    "category": "articole-scolare-accesorii",
+    "price": "15,00 Lei"
+  },
+  {
+    "title": "Agenda Gutenberg 90",
+    "brand": "libris.ro",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/produs/agenda-gutenberg-90/35646653?utm_source=2parale&utm_medium=feed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=JDBoJsfme4M3&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/img/pozeprod/35647/35646653-1-small-1.jpg",
+    "category": "articole-scolare-accesorii",
+    "price": "37,00 Lei"
+  },
+  {
+    "title": "Calendar 2027 Flora Poetica",
+    "brand": "libris.ro",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/produs/calendar-2027-flora-poetica/49401191?utm_source=2parale&utm_medium=feed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=SgIvdSS4iwcg&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/img/pozeprod/49402/49401191-1-small-1.jpg?ver=1798526725",
+    "category": "articole-scolare-accesorii",
+    "price": "162,00 Lei"
   }
 ]

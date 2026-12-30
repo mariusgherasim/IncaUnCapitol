@@ -10,18 +10,6 @@
     "price": "34,80 Lei"
   },
   {
-    "title": "Copilul in familie - Maria Montessori",
-    "brand": "Maria Montessori",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/carte/copilul-in-familie-maria-montessori/969131?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=4de6b2222&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/970/969131-1-small-1.jpg",
-    "category": "carti-parenting",
-    "price": "24,70 Lei",
-    "oldPrice": "26,00 Lei",
-    "discount": "5%"
-  },
-  {
     "title": "Anii adolescentei - Hedvig Montgomery",
     "brand": "Hedvig Montgomery",
     "sourceSite": "libris.ro",
@@ -2406,16 +2394,6 @@
     "image": "https://www.libris.ro/img/pozeprod/33139/33138567-1-small-1.jpg",
     "category": "carti-parenting",
     "price": "47,00 Lei"
-  },
-  {
-    "title": "Copilul vulcanic - Ross W. Greene",
-    "brand": "Ross W. Greene",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/carte/copilul-vulcanic-ross-w-greene/33138413?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=f9e8b9219&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/33139/33138413-1-small-1.jpg",
-    "category": "carti-parenting",
-    "price": "36,00 Lei"
   },
   {
     "title": "Stimularea puterii creierului. 52 de moduri de a folosi ceea ce spune stiinta - Jill Stamm",
@@ -9684,5 +9662,15 @@
     "image": "https://www.libris.ro/img/pozeprod/28762/28761005-1-small-1.jpg",
     "category": "carti-parenting",
     "price": "40,00 Lei"
+  },
+  {
+    "title": "Cartea fetelor - Nina Brochmann, Ellen Stokken Dahl",
+    "brand": "Nina Brochmann",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/carte/cartea-fetelor-nina-brochmann-ellen-stokken-dahl/37948407?utm_source=2parale&utm_medium=feed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=1e6830ed8&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/img/pozeprod/37949/37948407-1-small-1.jpg",
+    "category": "carti-parenting",
+    "price": "68,71 Lei"
   }
 ]
