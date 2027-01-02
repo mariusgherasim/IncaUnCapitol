@@ -130,16 +130,6 @@
     "price": "80,00 Lei"
   },
   {
-    "title": "Pin: Joker. DC Comics",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/produs/pin-joker-dc-comics/28106344?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=d4bd7553c&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/28107/28106344-1-small-1.jpg",
-    "category": "articole-scolare-accesorii",
-    "price": "39,00 Lei"
-  },
-  {
     "title": "Termos: Animal Crossing",
     "brand": "libris.ro",
     "sourceSite": "libris.ro",
@@ -7458,16 +7448,6 @@
     "image": "https://www.libris.ro/img/pozeprod/45943/45942841-1-small-1.jpg?ver=1773911676",
     "category": "articole-scolare-accesorii",
     "price": "33,00 Lei"
-  },
-  {
-    "title": "Breloc glitter charm cu inel si carabina. Cirese rosii",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/produs/breloc-glitter-charm-cu-inel-si-carabina-cirese-rosii/45942631?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=9EeWyG-7EKKs&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/45943/45942631-1-small-1.jpg?ver=1773909564",
-    "category": "articole-scolare-accesorii",
-    "price": "32,39 Lei"
   },
   {
     "title": "Breloc: I Love Spring cu charm si snur din silicon. Buburuză",
@@ -20210,16 +20190,6 @@
     "image": "https://www.libris.ro/img/pozeprod/47848/47847415-1-small-1.jpg?ver=1787041911",
     "category": "articole-scolare-accesorii",
     "price": "6,00 Lei"
-  },
-  {
-    "title": "Unealta multifunctionala: Bicicleta",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/produs/unealta-multifunctionala-bicicleta/47848850?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=4ceC3TyXFtd2&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/47849/47848850-1-small-1.jpg?ver=1787135282",
-    "category": "articole-scolare-accesorii",
-    "price": "59,00 Lei"
   },
   {
     "title": "Cutie pentru alimente, compartimentata. Black Cats",
@@ -42274,16 +42244,6 @@
     "price": "140,00 Lei"
   },
   {
-    "title": "Termos: Flask",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/produs/termos-flask/48751080?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=1BT38RGQ3LLo&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/48752/48751080-1-small-1.jpg?ver=1792999152",
-    "category": "articole-scolare-accesorii",
-    "price": "69,00 Lei"
-  },
-  {
     "title": "Cana calatorie: To Go",
     "brand": "libris.ro",
     "sourceSite": "libris.ro",
@@ -46451,7 +46411,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=n63PggEt028S&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/3615464967-9067108.png",
     "category": "articole-scolare-accesorii",
-    "price": "243,00 Lei"
+    "price": "121,50 Lei",
+    "oldPrice": "243,00 Lei",
+    "discount": "50%"
   },
   {
     "title": "Rucsac Apolodor - 0-3 ani",
@@ -46834,16 +46796,6 @@
     "price": "1498,00 Lei"
   },
   {
-    "title": "Rucsac - Moleskine Classic Pro - Red",
-    "brand": "Moleskine",
-    "sourceSite": "carturesti.ro",
-    "productUrl": "https://carturesti.ro/genti-ghiozdane/rucsac-moleskine-classic-pro-red-2657536353",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=j8pwEtI8-tZu&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
-    "image": "https://product-images.dc5.ro/2657536353-1.png",
-    "category": "articole-scolare-accesorii",
-    "price": "1649,00 Lei"
-  },
-  {
     "title": "Bombe de baie - TopModel - Beauty & Me",
     "brand": "Depesche",
     "sourceSite": "carturesti.ro",
@@ -46941,7 +46893,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=qx-bbKtmNURr&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/2179304633-1.png",
     "category": "articole-scolare-accesorii",
-    "price": "152,00 Lei"
+    "price": "60,80 Lei",
+    "oldPrice": "152,00 Lei",
+    "discount": "60%"
   },
   {
     "title": "Ghiozdan - Ojay Orange - Tinc",
@@ -46951,7 +46905,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=JNB2svsrdcGM&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/2179304622-1.png",
     "category": "articole-scolare-accesorii",
-    "price": "152,00 Lei"
+    "price": "60,80 Lei",
+    "oldPrice": "152,00 Lei",
+    "discount": "60%"
   },
   {
     "title": "Ghiozdan - Lovely Mallo Junior",
@@ -46961,7 +46917,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=yZ9v8YOYJebH&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/2179304621-1.jpeg",
     "category": "articole-scolare-accesorii",
-    "price": "192,00 Lei"
+    "price": "96,00 Lei",
+    "oldPrice": "192,00 Lei",
+    "discount": "50%"
   },
   {
     "title": "Ghiozdan - Hugga Expedition",
@@ -46971,7 +46929,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=VVO6zYRvqmBj&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://cdn.dc5.ro/img-prod/2179304605-1.png",
     "category": "articole-scolare-accesorii",
-    "price": "209,00 Lei"
+    "price": "83,60 Lei",
+    "oldPrice": "209,00 Lei",
+    "discount": "60%"
   },
   {
     "title": "Ghiozdan - Hugga Monster",
@@ -47001,7 +46961,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=G4X0kS_xUM8e&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/2179304594-1.png",
     "category": "articole-scolare-accesorii",
-    "price": "192,00 Lei"
+    "price": "76,80 Lei",
+    "oldPrice": "192,00 Lei",
+    "discount": "60%"
   },
   {
     "title": "Ghiozdan - Kronk Urban - Tinc",
@@ -47011,7 +46973,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=_5mzQ8527rlE&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/2179304575-1.png",
     "category": "articole-scolare-accesorii",
-    "price": "213,00 Lei"
+    "price": "85,20 Lei",
+    "oldPrice": "213,00 Lei",
+    "discount": "60%"
   },
   {
     "title": "Ghiozdan - Lovely Mallo Stripe - Tinc",
@@ -47021,7 +46985,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=x4ZdZQaHVwBu&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/2179304568-1.png",
     "category": "articole-scolare-accesorii",
-    "price": "209,00 Lei"
+    "price": "83,60 Lei",
+    "oldPrice": "209,00 Lei",
+    "discount": "60%"
   },
   {
     "title": "Rucsac de gradinita - Whale |",
@@ -47061,7 +47027,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=SpUkkKmtddOF&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/2100389066-1.jpeg",
     "category": "articole-scolare-accesorii",
-    "price": "89,00 Lei"
+    "price": "44,50 Lei",
+    "oldPrice": "89,00 Lei",
+    "discount": "50%"
   },
   {
     "title": "Ghiozdan - Minecraft - Dungeons",
@@ -47702,7 +47670,7 @@
     "brand": "La Savonnerie de Nyons",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/sapun-in-cutie-metalica-chien-jack-r-277035814",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=if-BulPo5bxp&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=857fac13a&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/277035814-0.jpeg",
     "category": "articole-scolare-accesorii",
     "price": "39,00 Lei"
@@ -47712,7 +47680,7 @@
     "brand": "La Savonnerie de Nyons",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/sapun-in-cutie-metalica-100-g-verveine-fraiche-277035808",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=rnFIB2QKX38D&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=780d76847&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/277035808-9069744.png",
     "category": "articole-scolare-accesorii",
     "price": "49,00 Lei"
@@ -47762,7 +47730,7 @@
     "brand": "La Savonnerie de Nyons",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/sapun-in-cutie-metalica-100-g-fleurs-amandier-277035810",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=HmsVDA0ZeSvs&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=45e46303e&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/277035810-9069740.jpeg",
     "category": "articole-scolare-accesorii",
     "price": "49,00 Lei"
@@ -47772,7 +47740,7 @@
     "brand": "La Savonnerie de Nyons",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/sapun-in-cutie-metalica-200-g-le-tramway-277035866",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=M3HHhlYTnXj7&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=075937ceb&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/277035866-0.jpeg",
     "category": "articole-scolare-accesorii",
     "price": "59,00 Lei"
@@ -47782,7 +47750,7 @@
     "brand": "La Savonnerie de Nyons",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/sapun-in-cutie-metalica-100-g-brin-de-lavande-277035804",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=xY4ja3EZlg1W&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=3197e647f&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/277035804-0.jpeg",
     "category": "articole-scolare-accesorii",
     "price": "49,00 Lei"
@@ -47792,7 +47760,7 @@
     "brand": "La Savonnerie de Nyons",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/sapun-in-cutie-metalica-100-g-jardin-des-roses-277035806",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=aYlWOSMiTVEf&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=9844f1337&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/277035806-9069745.png",
     "category": "articole-scolare-accesorii",
     "price": "49,00 Lei"
@@ -47802,7 +47770,7 @@
     "brand": "La Savonnerie de Nyons",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/sapun-in-cutie-metalica-100-g-bien-algues-277035854",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Lmsw9XZ4rGix&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=4c3aff082&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/277035854-0.jpeg",
     "category": "articole-scolare-accesorii",
     "price": "49,00 Lei"
@@ -47832,7 +47800,7 @@
     "brand": "La Savonnerie de Nyons",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/sapun-in-cutie-metalica-200-g-la-boutique-277035864",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=HouaxTCM9eB5&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=43a13c9cd&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/277035864-1.jpeg",
     "category": "articole-scolare-accesorii",
     "price": "59,00 Lei"
@@ -47944,7 +47912,7 @@
     "brand": "Gentlemen's Hardware",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/set-manichiura-barbati-manicure-kit-1381095633",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=82utnf62nFBK&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=f7117eb60&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/1381095633-1.jpeg",
     "category": "articole-scolare-accesorii",
     "price": "127,00 Lei"
@@ -47994,7 +47962,7 @@
     "brand": "Gentlemen's Hardware",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/sapun-daily-grind-soap-modele-diferite-1381095485",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Qd6R2075_8LD&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=8160a08bd&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/1381095485-1.jpeg",
     "category": "articole-scolare-accesorii",
     "price": "45,00 Lei"
@@ -48047,7 +48015,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=b7c609757&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/1929013541-1.jpeg",
     "category": "articole-scolare-accesorii",
-    "price": "43,00 Lei"
+    "price": "21,50 Lei",
+    "oldPrice": "43,00 Lei",
+    "discount": "50%"
   },
   {
     "title": "Mix de uleiuri esentiale - Meditation",
@@ -48064,7 +48034,7 @@
     "brand": "La Savonnerie de Nyons",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/sapun-in-cutie-metalica-200-g-cote-d-azur-277035862",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=98GtZdItDjr5&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=75c46d7f3&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/277035862-0.jpeg",
     "category": "articole-scolare-accesorii",
     "price": "59,00 Lei"
@@ -48249,14 +48219,16 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=4b014f4b0&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/2133612696-0.jpeg",
     "category": "articole-scolare-accesorii",
-    "price": "50,00 Lei"
+    "price": "25,00 Lei",
+    "oldPrice": "50,00 Lei",
+    "discount": "50%"
   },
   {
     "title": "Rola masaj fata - Pisica",
     "brand": "Kikkerland",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/rola-masaj-fata-pisica-2122327652",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Sb2fGqfw-SL7&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=2e05887ab&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/2122327652-0.jpeg",
     "category": "articole-scolare-accesorii",
     "price": "54,00 Lei"
@@ -48308,7 +48280,7 @@
     "brand": "La Savonnerie de Nyons",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/set-2-sapunuri-in-cutie-metalica-lavande-et-rose-277035884",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=9SmiPG55utK0&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=97ccba5ed&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/277035884-1.png",
     "category": "articole-scolare-accesorii",
     "price": "99,00 Lei"
@@ -48368,7 +48340,7 @@
     "brand": "La Savonnerie de Nyons",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/sapun-in-cutie-metalica-400-g-la-tour-eiffel-277035880",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=BiN_EXFR7WDk&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=264810a03&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/277035880-0.jpeg",
     "category": "articole-scolare-accesorii",
     "price": "119,00 Lei"
@@ -48428,7 +48400,7 @@
     "brand": "La Savonnerie de Nyons",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/sapun-in-cutie-metalica-100-g-argile-rouge-277035850",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=phXLFb7MVBy8&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=0480877d5&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/277035850-1.jpeg",
     "category": "articole-scolare-accesorii",
     "price": "49,00 Lei"
@@ -48448,7 +48420,7 @@
     "brand": "La Savonnerie de Nyons",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/sapun-in-cutie-metalica-100-g-argile-blanche-277035846",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=jZzh9S-X13t4&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=6fa9c7cc7&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/277035846-1.jpeg",
     "category": "articole-scolare-accesorii",
     "price": "49,00 Lei"
@@ -48498,7 +48470,7 @@
     "brand": "I-Total",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/portfard-pisici-1630055165",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Arwpob806F1w&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=7ee22a44d&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/1630055165-0.jpeg",
     "category": "articole-scolare-accesorii",
     "price": "84,50 Lei",
@@ -48602,7 +48574,7 @@
     "brand": "Legami",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/oglinda-compacta-cu-perie-de-par-nice-hair-kitty-3008456463",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=bMAkhx0OdQ8Z&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=372daa2c7&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/3008456463-1.jpeg",
     "category": "articole-scolare-accesorii",
     "price": "37,00 Lei"
@@ -48624,7 +48596,7 @@
     "brand": "Legami",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/casca-pentru-dus-the-shower-must-go-on-unicorn-3111110299",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=PyklAD-M5Dyn&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=369c3223e&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/3111110299-1.jpeg",
     "category": "articole-scolare-accesorii",
     "price": "36,00 Lei"
@@ -48657,7 +48629,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=f2e6d4757&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/2133612693-0.jpeg",
     "category": "articole-scolare-accesorii",
-    "price": "111,00 Lei"
+    "price": "55,50 Lei",
+    "oldPrice": "111,00 Lei",
+    "discount": "50%"
   },
   {
     "title": "Portfard - ONE.slip 007",
@@ -48674,7 +48648,7 @@
     "brand": "I-Total",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/set-manichiura-mai-multe-modele-2194734574",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ZIxOTzknbY9m&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=f8749cfeb&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/2194734574-0.jpeg",
     "category": "articole-scolare-accesorii",
     "price": "35,40 Lei",
@@ -48736,7 +48710,7 @@
     "brand": "Norse",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/sapun-natural-citrus-2046889141",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=H-gO-W8VvIqn&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=272d50592&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/2046889141-0.png",
     "category": "articole-scolare-accesorii",
     "price": "47,60 Lei",
@@ -48778,7 +48752,7 @@
     "brand": "Legami",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/tampon-curatare-pensule-machiaj-brush-it-off-unicorn-3111110289",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Vyz1mf1MkksC&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=027cc318c&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/3111110289-1.jpeg",
     "category": "articole-scolare-accesorii",
     "price": "34,00 Lei"
@@ -48798,7 +48772,7 @@
     "brand": "Legami",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/manusa-demachianta-goodbye-makeup-unicorn-2074311172",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=uomKzBk1A9WZ&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=c2b2015e7&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/2074311172-1.jpeg",
     "category": "articole-scolare-accesorii",
     "price": "42,00 Lei"
@@ -48878,7 +48852,7 @@
     "brand": "Dirty Works",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/set-ingrijire-corp-treat-me-well-body-care-gift-set-4282553851",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=X9a-0agXpg-U&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=998f2457c&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/4282553851-0.png",
     "category": "articole-scolare-accesorii",
     "price": "63,00 Lei"
@@ -48898,7 +48872,7 @@
     "brand": "Dirty Works",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/set-ingrijire-corp-bath-frizzer-trio-4282553751",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=2byxIxE6PZEH&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=5766816af&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/4282553751-0.png",
     "category": "articole-scolare-accesorii",
     "price": "65,00 Lei"
@@ -49028,7 +49002,7 @@
     "brand": "Legami",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/burete-curatare-pensule-machiaj-brush-it-off-panda-3111110287",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=6tp9D1kaqCrK&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=KtPl1-CBxICf&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/3111110287-1.png",
     "category": "articole-scolare-accesorii",
     "price": "34,00 Lei"
@@ -49068,7 +49042,7 @@
     "brand": "Derriere la porte",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/portfard-vikki-4333440715",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=O8d7y9jZKBVB&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=L4D2FVfWEb1N&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/4333440715-0.png",
     "category": "articole-scolare-accesorii",
     "price": "97,80 Lei",
@@ -49282,7 +49256,7 @@
     "brand": "Norse",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/set-spuma-de-barbierit-norse-2046889276",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=OiAhmU3ADpS8&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=kBxaJAGSzRdB&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://cdn.dc5.ro/img-prod/2046889276-0.jpeg",
     "category": "articole-scolare-accesorii",
     "price": "143,65 Lei",
@@ -49314,7 +49288,7 @@
     "brand": "Canenco",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/luciu-de-buze-love-heart-watermelon-4728068609",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=y-6YS9U-UCsm&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=VU12msDt-Yoo&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/4728068609-5.jpeg",
     "category": "articole-scolare-accesorii",
     "price": "20,00 Lei"
@@ -49324,7 +49298,7 @@
     "brand": "Scottish Fine Soaps",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/set-de-ingrijire-corporala-wild-heather-4823918063",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=v_pD9oSRIxV-&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=dHrzoPV6Nqlx&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/4823918063-0.png",
     "category": "articole-scolare-accesorii",
     "price": "89,00 Lei"
@@ -49334,7 +49308,7 @@
     "brand": "Canenco",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/luciu-de-buze-confetti-heart-4728068588",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=G3Ae7A7mdqCL&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=hin_8QSBqqpO&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/4728068588-1.png",
     "category": "articole-scolare-accesorii",
     "price": "25,00 Lei"
@@ -49376,7 +49350,7 @@
     "brand": "Norse",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/sapun-exfoliant-pentru-fata-woodsman-2046889294",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=3msG4e0ZnJeC&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=l1-rppnr-eZZ&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/2046889294-0.jpeg",
     "category": "articole-scolare-accesorii",
     "price": "47,60 Lei",
@@ -49438,7 +49412,7 @@
     "brand": "Scottish Fine Soaps",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/set-de-ingrijire-corporala-oakmoss-travel-essentials-4823918056",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=LuKe5YcfNzkI&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=uLDaA8emUWqg&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/4823918056-0.png",
     "category": "articole-scolare-accesorii",
     "price": "89,00 Lei"
@@ -49580,7 +49554,7 @@
     "brand": "Norse",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/sapun-natural-pentru-barbierit-sandalwood-2046889342",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=2630sfwY0Sl4&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=m0L8AJhsNp8X&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/2046889342-0.jpeg",
     "category": "articole-scolare-accesorii",
     "price": "68,00 Lei",
@@ -49792,7 +49766,7 @@
     "brand": "La Savonnerie de Nyons",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/sapun-in-cutie-metalica-100-g-argile-verte-277035848",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=bppv1wk83oGV&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=FOd9yztPLnC1&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/277035848-1.jpeg",
     "category": "articole-scolare-accesorii",
     "price": "49,00 Lei"
@@ -49832,7 +49806,7 @@
     "brand": "Legami",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/tampon-curatare-pensule-machiaj-brush-it-off-daisy-3111110291",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=abSb8QmcZMuh&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=lUAWN29W6S8T&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/3111110291-1.jpeg",
     "category": "articole-scolare-accesorii",
     "price": "34,00 Lei"
@@ -53653,7 +53627,7 @@
     "sourceSite": "librarie.net",
     "productUrl": "https://www.librarie.net/p/523698",
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=1HyBPeyEjJmN&aff_code=676a7e7d9&campaign_unique=da1148931",
-    "image": "https://www.librarie.net/coperti2/5/2/3/6/9/8/300x300.jpg",
+    "image": "https://www.librarie.net/coperta/id523698.jpg",
     "category": "articole-scolare-accesorii",
     "price": "17,90 Lei"
   },
@@ -54859,7 +54833,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=r4DYPYZVpFhI&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/474685600-1.jpeg",
     "category": "articole-scolare-accesorii",
-    "price": "105,00 Lei"
+    "price": "52,50 Lei",
+    "oldPrice": "105,00 Lei",
+    "discount": "50%"
   },
   {
     "title": "Rucsac - Retro Gaming Design",
@@ -54869,7 +54845,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=matTlAY3Puw1&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/379184718-1.jpeg",
     "category": "articole-scolare-accesorii",
-    "price": "89,00 Lei"
+    "price": "44,50 Lei",
+    "oldPrice": "89,00 Lei",
+    "discount": "50%"
   },
   {
     "title": "Rucsac - Monstarz",
@@ -55142,7 +55120,7 @@
     "brand": "Catseye",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/portfard-space-1034032",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=HaJ0QdCo0fzm&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Kbi_HatkBIOD&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/1034032-0.jpeg",
     "category": "articole-scolare-accesorii",
     "price": "66,00 Lei",
@@ -55207,7 +55185,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=mTRgkUm2qVEe&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/0612615069725-2724097.jpg",
     "category": "articole-scolare-accesorii",
-    "price": "25,00 Lei"
+    "price": "12,50 Lei",
+    "oldPrice": "25,00 Lei",
+    "discount": "50%"
   },
   {
     "title": "Suport pentru periuta de dinti - Bear",
@@ -55376,7 +55356,7 @@
     "brand": "Canenco",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/luciu-de-buze-love-heart-marshmallow-4728068708",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=_E298W_bSwap&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=3Rhb9Qx8npAc&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/4728068708-0.png",
     "category": "articole-scolare-accesorii",
     "price": "20,00 Lei"
@@ -55386,7 +55366,7 @@
     "brand": "Canenco",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/luciu-de-buze-confetti-lips-4728068621",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=N_AfHnjLLjd4&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=hsSdj0QUtPsd&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/4728068621-1.png",
     "category": "articole-scolare-accesorii",
     "price": "25,00 Lei"
@@ -55426,7 +55406,7 @@
     "brand": "Castelbel Porto",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/sapun-hey-there-new-york-big-apple-22408233",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=HMTk9V0ZDfEp&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=tLIsn28UdPNP&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/22408233-0.png",
     "category": "articole-scolare-accesorii",
     "price": "38,00 Lei"
@@ -55496,7 +55476,7 @@
     "brand": "Legami",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/casca-pentru-dus-the-shower-must-go-on-panda-3111110297",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=sbYBZ6_ymKTz&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=bfee5ae6b&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/3111110297-0.jpeg",
     "category": "articole-scolare-accesorii",
     "price": "36,00 Lei"
@@ -55516,7 +55496,7 @@
     "brand": "Legami",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/turban-love-my-hair-kitty-3111110295",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Mueg86fFUPzt&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=52a39a235&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/3111110295-1.jpeg",
     "category": "articole-scolare-accesorii",
     "price": "57,00 Lei"
@@ -56774,42 +56754,12 @@
     "price": "520,00 Lei"
   },
   {
-    "title": "Cana - Caut fericirea - Roz lucios, 250ml",
-    "brand": "Carturesti",
-    "sourceSite": "carturesti.ro",
-    "productUrl": "https://carturesti.ro/cani-cesti-ceainice/cana-caut-fericirea-roz-lucios-250ml-5243065440",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=LNoAlw0nO_rO&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
-    "image": "https://product-images.dc5.ro/5243065440-9048079.jpeg",
-    "category": "articole-scolare-accesorii",
-    "price": "89,00 Lei"
-  },
-  {
-    "title": "Cana - Ultimul Romantic - Albastru Mat, 250ml",
-    "brand": "Carturesti",
-    "sourceSite": "carturesti.ro",
-    "productUrl": "https://carturesti.ro/cani-cesti-ceainice/cana-ultimul-romantic-albastru-mat-250ml-5243065434",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Lj5L0Ony7p1_&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
-    "image": "https://product-images.dc5.ro/5243065434-9049354.jpeg",
-    "category": "articole-scolare-accesorii",
-    "price": "89,00 Lei"
-  },
-  {
     "title": "Cana - Splendid - Beige Mat, 250ml",
     "brand": "Carturesti",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cani-cesti-ceainice/cana-splendid-beige-mat-250ml-5243065431",
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=holOzhJAQesH&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/5243065431-9048136.jpeg",
-    "category": "articole-scolare-accesorii",
-    "price": "89,00 Lei"
-  },
-  {
-    "title": "Cana - Cea care salveaza planeta - Verde Mat, 250ml",
-    "brand": "Carturesti",
-    "sourceSite": "carturesti.ro",
-    "productUrl": "https://carturesti.ro/cani-cesti-ceainice/cana-cea-care-salveaza-planeta-verde-mat-250ml-5243065428",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=1zYBMD-pjHSx&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
-    "image": "https://product-images.dc5.ro/5243065428-9049270.jpeg",
     "category": "articole-scolare-accesorii",
     "price": "89,00 Lei"
   },
@@ -56834,52 +56784,12 @@
     "price": "89,00 Lei"
   },
   {
-    "title": "Cana - Cumva, candva - Lavanda Lucios, 250ml",
-    "brand": "Carturesti",
-    "sourceSite": "carturesti.ro",
-    "productUrl": "https://carturesti.ro/cani-cesti-ceainice/cana-cumva-candva-lavanda-lucios-250ml-5243064711",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=G79IibidofD8&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
-    "image": "https://product-images.dc5.ro/5243064711-9049015.jpeg",
-    "category": "articole-scolare-accesorii",
-    "price": "89,00 Lei"
-  },
-  {
     "title": "Cana - Excelent - Bleumarin mat, 250ml",
     "brand": "Carturesti",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cani-cesti-ceainice/cana-excelent-bleumarin-mat-250ml-5243064708",
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ulugP3X7Oqhl&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/5243064708-9048106.jpeg",
-    "category": "articole-scolare-accesorii",
-    "price": "89,00 Lei"
-  },
-  {
-    "title": "Cana - Clubul de matcha - Verde Mat, 250ml",
-    "brand": "Carturesti",
-    "sourceSite": "carturesti.ro",
-    "productUrl": "https://carturesti.ro/cani-cesti-ceainice/cana-clubul-de-matcha-verde-mat-250ml-5243064693",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=pPh2YrMbH2MM&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
-    "image": "https://product-images.dc5.ro/5243064693-9049234.jpeg",
-    "category": "articole-scolare-accesorii",
-    "price": "89,00 Lei"
-  },
-  {
-    "title": "Cana - Niciodata - Cirese amare, 250ml",
-    "brand": "Carturesti",
-    "sourceSite": "carturesti.ro",
-    "productUrl": "https://carturesti.ro/cani-cesti-ceainice/cana-niciodata-cirese-amare-250ml-5243064684",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=KrdF_YcaGZS9&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
-    "image": "https://cdn.dc5.ro/img-prod/5243064684-9048910.jpeg",
-    "category": "articole-scolare-accesorii",
-    "price": "89,00 Lei"
-  },
-  {
-    "title": "Cana - Acum - Verde lucios, 250ml",
-    "brand": "Carturesti",
-    "sourceSite": "carturesti.ro",
-    "productUrl": "https://carturesti.ro/cani-cesti-ceainice/cana-acum-verde-lucios-250ml-5243064678",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=8t98NVMlkX8C&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
-    "image": "https://product-images.dc5.ro/5243064678-9048604.jpeg",
     "category": "articole-scolare-accesorii",
     "price": "89,00 Lei"
   },
@@ -57915,7 +57825,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=5HXtZ3ZrSFNE&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/4336129086-9070340.png",
     "category": "articole-scolare-accesorii",
-    "price": "60,00 Lei"
+    "price": "30,00 Lei",
+    "oldPrice": "60,00 Lei",
+    "discount": "50%"
   },
   {
     "title": "Forme gheata - Pisica - Multicolor",
@@ -58467,7 +58379,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=7oZ37D_KP7aZ&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/3769840245-1.jpeg",
     "category": "articole-scolare-accesorii",
-    "price": "274,00 Lei"
+    "price": "137,00 Lei",
+    "oldPrice": "274,00 Lei",
+    "discount": "50%"
   },
   {
     "title": "Deschizator de sticle - Ciocan",
@@ -59245,7 +59159,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=M3fEYtWGYUEX&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://cdn.dc5.ro/img-prod/3033148692-1.jpeg",
     "category": "articole-scolare-accesorii",
-    "price": "53,00 Lei"
+    "price": "26,50 Lei",
+    "oldPrice": "53,00 Lei",
+    "discount": "50%"
   },
   {
     "title": "Cana - Laurel Burch - Yellow",
@@ -59443,7 +59359,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=R8mRgnsCy4nb&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/2527839498-1.jpeg",
     "category": "articole-scolare-accesorii",
-    "price": "330,00 Lei"
+    "price": "165,00 Lei",
+    "oldPrice": "330,00 Lei",
+    "discount": "50%"
   },
   {
     "title": "Lampa - Mini Alice Mushroom Lamp - Walnut",
@@ -59453,9 +59371,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=4GtLrhQFsMWu&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/2527839495-1.jpeg",
     "category": "articole-scolare-accesorii",
-    "price": "198,00 Lei",
+    "price": "165,00 Lei",
     "oldPrice": "330,00 Lei",
-    "discount": "40%"
+    "discount": "50%"
   },
   {
     "title": "Lampa - Large Alice Mushroom Lamp - Walnut",
@@ -59465,7 +59383,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=J8kCOIv-AJee&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/2527839489-1.jpeg",
     "category": "articole-scolare-accesorii",
-    "price": "1205,00 Lei"
+    "price": "602,50 Lei",
+    "oldPrice": "1205,00 Lei",
+    "discount": "50%"
   },
   {
     "title": "Servetele - Star Fox",
@@ -59792,18 +59712,6 @@
     "discount": "35%"
   },
   {
-    "title": "Cana cu infuzor si capac - Rodolphe",
-    "brand": "Faye Sas",
-    "sourceSite": "carturesti.ro",
-    "productUrl": "https://carturesti.ro/cani-cesti-ceainice/cana-cu-infuzor-si-capac-rodolphe-2354748347",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=rS2jU-UUdYOC&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
-    "image": "https://product-images.dc5.ro/2354748347-0.png",
-    "category": "articole-scolare-accesorii",
-    "price": "68,60 Lei",
-    "oldPrice": "98,00 Lei",
-    "discount": "30%"
-  },
-  {
     "title": "Infuzor ceai - Rodolphe",
     "brand": "Faye Sas",
     "sourceSite": "carturesti.ro",
@@ -59997,7 +59905,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=tykkAWCVglZk&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/2318576244-1.jpeg",
     "category": "articole-scolare-accesorii",
-    "price": "80,00 Lei"
+    "price": "40,00 Lei",
+    "oldPrice": "80,00 Lei",
+    "discount": "50%"
   },
   {
     "title": "Unealta multifunctionala - Paracord Multi-Tool",
@@ -60067,7 +59977,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=lHqvqGooGQVA&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/2318576193-1.jpeg",
     "category": "articole-scolare-accesorii",
-    "price": "111,00 Lei"
+    "price": "66,60 Lei",
+    "oldPrice": "111,00 Lei",
+    "discount": "40%"
   },
   {
     "title": "Set 7 chei hexagonale - Multicolor",
@@ -60097,7 +60009,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=CNeXHYiKXld3&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/2318576178-1.jpeg",
     "category": "articole-scolare-accesorii",
-    "price": "213,00 Lei"
+    "price": "127,80 Lei",
+    "oldPrice": "213,00 Lei",
+    "discount": "40%"
   },
   {
     "title": "Burete tastatura - Microfiber Screen Cleaner",
@@ -60301,7 +60215,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=W_qMBUw7z6Rj&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://cdn.dc5.ro/img-prod/2122327660-1.png",
     "category": "articole-scolare-accesorii",
-    "price": "54,00 Lei"
+    "price": "27,00 Lei",
+    "oldPrice": "54,00 Lei",
+    "discount": "50%"
   },
   {
     "title": "Husa pentru tableta",
@@ -60667,7 +60583,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=UIceJ76uI2wM&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/1981677629-1.jpeg",
     "category": "articole-scolare-accesorii",
-    "price": "663,00 Lei"
+    "price": "331,50 Lei",
+    "oldPrice": "663,00 Lei",
+    "discount": "50%"
   },
   {
     "title": "Glob pamantesc - Light - Orange",
@@ -60687,7 +60605,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=nC3ZeZ97waPo&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/1981677573-1.jpeg",
     "category": "articole-scolare-accesorii",
-    "price": "112,00 Lei"
+    "price": "56,00 Lei",
+    "oldPrice": "112,00 Lei",
+    "discount": "50%"
   },
   {
     "title": "Cana email - Sleep Under The Stars",
@@ -60727,7 +60647,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=QX-o2zHVIUNV&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/1966553729-0.jpeg",
     "category": "articole-scolare-accesorii",
-    "price": "29,00 Lei"
+    "price": "14,50 Lei",
+    "oldPrice": "29,00 Lei",
+    "discount": "50%"
   },
   {
     "title": "Kit de creatie coronita din flori uscate si prezervate",
@@ -61073,7 +60995,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ts1osMwzV-Z0&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/1929013741-1.jpeg",
     "category": "articole-scolare-accesorii",
-    "price": "42,00 Lei"
+    "price": "21,00 Lei",
+    "oldPrice": "42,00 Lei",
+    "discount": "50%"
   },
   {
     "title": "Suport tableta - The Perfect Tablet Stand",
@@ -61509,7 +61433,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=ssNKWW2KP5TF&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/1781474524-1.jpeg",
     "category": "articole-scolare-accesorii",
-    "price": "991,00 Lei"
+    "price": "495,50 Lei",
+    "oldPrice": "991,00 Lei",
+    "discount": "50%"
   },
   {
     "title": "Cana - Nevis - Happy Cats",
@@ -61583,7 +61509,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=0xa3o7Eaphzz&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/1691650273-9069586.webp",
     "category": "articole-scolare-accesorii",
-    "price": "111,00 Lei"
+    "price": "55,50 Lei",
+    "oldPrice": "111,00 Lei",
+    "discount": "50%"
   },
   {
     "title": "Set suporturi pahare - Cocktail",
@@ -61593,7 +61521,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=w2ecWh6IEF_G&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/1691649979-1.png",
     "category": "articole-scolare-accesorii",
-    "price": "111,00 Lei"
+    "price": "55,50 Lei",
+    "oldPrice": "111,00 Lei",
+    "discount": "50%"
   },
   {
     "title": "Suport pentru telefon - Bookaroo Bean Bag Phone Rest - Pink",
@@ -61603,7 +61533,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=je_1pbb0jy36&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/1679576797-9069466.webp",
     "category": "articole-scolare-accesorii",
-    "price": "89,00 Lei"
+    "price": "44,50 Lei",
+    "oldPrice": "89,00 Lei",
+    "discount": "50%"
   },
   {
     "title": "Suport pentru telefon - Bookaroo Bean Bag Phone Rest - Purple",
@@ -61613,7 +61545,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=o_-sXUWrdrgS&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/1679576793-0.png",
     "category": "articole-scolare-accesorii",
-    "price": "89,00 Lei"
+    "price": "44,50 Lei",
+    "oldPrice": "89,00 Lei",
+    "discount": "50%"
   },
   {
     "title": "Suport pentru telefon - Bookaroo Bean Bag Phone Rest - Crem",
@@ -61623,7 +61557,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=wUi-1ZgwaTKI&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/1679576789-2.png",
     "category": "articole-scolare-accesorii",
-    "price": "89,00 Lei"
+    "price": "44,50 Lei",
+    "oldPrice": "89,00 Lei",
+    "discount": "50%"
   },
   {
     "title": "Suport pentru telefon - Bookaroo Bean Bag Phone Rest - Black",
@@ -61633,7 +61569,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=GnnFD9zAv2ga&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/1679576785-1.png",
     "category": "articole-scolare-accesorii",
-    "price": "89,00 Lei"
+    "price": "44,50 Lei",
+    "oldPrice": "89,00 Lei",
+    "discount": "50%"
   },
   {
     "title": "Cana - Mug Fruity Tea Strawberry V. Love",
@@ -62001,7 +61939,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=A_0nPAJqMADn&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/1381096273-0.jpeg",
     "category": "articole-scolare-accesorii",
-    "price": "116,00 Lei"
+    "price": "69,60 Lei",
+    "oldPrice": "116,00 Lei",
+    "discount": "40%"
   },
   {
     "title": "Unealta multifunctionala - Cheese & Wine Tool 8-in-1",
@@ -62133,7 +62073,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=LVDTHrSz2a4p&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/1367149149-1.jpeg",
     "category": "articole-scolare-accesorii",
-    "price": "465,00 Lei"
+    "price": "232,50 Lei",
+    "oldPrice": "465,00 Lei",
+    "discount": "50%"
   },
   {
     "title": "Lampa - Large Smart Booklight - Grey",
@@ -62143,7 +62085,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=MLucCg0dWrDH&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/1367149145-1.jpeg",
     "category": "articole-scolare-accesorii",
-    "price": "483,00 Lei"
+    "price": "241,50 Lei",
+    "oldPrice": "483,00 Lei",
+    "discount": "50%"
   },
   {
     "title": "Lampa - Mini Smart Booklight Orange Fabric",
@@ -62153,7 +62097,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Zn4FbX6fsj9o&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/1367149001-1.jpeg",
     "category": "articole-scolare-accesorii",
-    "price": "243,00 Lei"
+    "price": "121,50 Lei",
+    "oldPrice": "243,00 Lei",
+    "discount": "50%"
   },
   {
     "title": "Lampa - Mini Smart Booklight Linen Blush Pink",
@@ -62163,7 +62109,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=GQuljRMDVfWm&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/1367148809-1.jpeg",
     "category": "articole-scolare-accesorii",
-    "price": "243,00 Lei"
+    "price": "121,50 Lei",
+    "oldPrice": "243,00 Lei",
+    "discount": "50%"
   },
   {
     "title": "Cana - Guess How Much I Love You - My Favourite Christmas",
@@ -62641,7 +62589,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=afgQVEGEWJ8o&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/1173254887-1.png",
     "category": "articole-scolare-accesorii",
-    "price": "59,00 Lei"
+    "price": "29,50 Lei",
+    "oldPrice": "59,00 Lei",
+    "discount": "50%"
   },
   {
     "title": "Inel pentru telefon cu led - Selfie Ring Light",
@@ -62693,7 +62643,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=tzQggN1dBwhj&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/1153288285-2.jpeg",
     "category": "articole-scolare-accesorii",
-    "price": "189,00 Lei"
+    "price": "94,50 Lei",
+    "oldPrice": "189,00 Lei",
+    "discount": "50%"
   },
   {
     "title": "Etui pentru ochelari - Bookaroo - V&A Kilburn Black Floral",
@@ -62771,7 +62723,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=eaanIcGucifr&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/1127376597-1.jpeg",
     "category": "articole-scolare-accesorii",
-    "price": "69,00 Lei"
+    "price": "34,50 Lei",
+    "oldPrice": "69,00 Lei",
+    "discount": "50%"
   },
   {
     "title": "Ochelari pentru citit +2.5 - Easy Readers - Round Tortoiseshell",
@@ -62781,7 +62735,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=xWOV6BO-bmI4&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/1127376553-0.jpeg",
     "category": "articole-scolare-accesorii",
-    "price": "69,00 Lei"
+    "price": "34,50 Lei",
+    "oldPrice": "69,00 Lei",
+    "discount": "50%"
   },
   {
     "title": "Ochelari pentru citit +2.5 - Easy Readers - Round Beige and Brown",
@@ -62801,7 +62757,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=NlF8u8UbfHHs&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/1127376513-1.jpeg",
     "category": "articole-scolare-accesorii",
-    "price": "69,00 Lei"
+    "price": "34,50 Lei",
+    "oldPrice": "69,00 Lei",
+    "discount": "50%"
   },
   {
     "title": "Ochelari pentru citit +2.0 - Easy Readers - Round Beige and Brown",
@@ -62841,7 +62799,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=REx711N5d5Ab&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/1127376393-1.jpeg",
     "category": "articole-scolare-accesorii",
-    "price": "85,00 Lei"
+    "price": "42,50 Lei",
+    "oldPrice": "85,00 Lei",
+    "discount": "50%"
   },
   {
     "title": "Ochelari pentru citit +2.0 - Easy Readers - Duo Tortoiseshell and Red",
@@ -62861,7 +62821,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=CNO4CTq6smW3&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/1127376317-1.jpeg",
     "category": "articole-scolare-accesorii",
-    "price": "69,00 Lei"
+    "price": "34,50 Lei",
+    "oldPrice": "69,00 Lei",
+    "discount": "50%"
   },
   {
     "title": "Ochelari pentru citit +2.5 - Easy Readers - Over The Top Red",
@@ -63349,7 +63311,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=KJzxrYjG9Z2j&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/886265952-2.jpeg",
     "category": "articole-scolare-accesorii",
-    "price": "64,00 Lei"
+    "price": "38,40 Lei",
+    "oldPrice": "64,00 Lei",
+    "discount": "40%"
   },
   {
     "title": "Masca pentru somn - Ultra Soft - Maps - mai multe culori",
@@ -63399,7 +63363,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=puw14fzjHc-D&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/886265694-0.jpeg",
     "category": "articole-scolare-accesorii",
-    "price": "58,00 Lei"
+    "price": "29,00 Lei",
+    "oldPrice": "58,00 Lei",
+    "discount": "50%"
   },
   {
     "title": "Borcan pentru cereale - Cereales",
@@ -65211,7 +65177,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=DBjcCsvBlEQv&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/1988897-9069591.png",
     "category": "articole-scolare-accesorii",
-    "price": "131,00 Lei"
+    "price": "65,50 Lei",
+    "oldPrice": "131,00 Lei",
+    "discount": "50%"
   },
   {
     "title": "Husa iPhone 7 Plus - Elastic Hard - Galben",
@@ -67128,7 +67096,7 @@
     "brand": "Legami",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/oglinda-cu-lumina-you-look-purrfect-3008456460",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=vapwO2jxXyag&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=H8FsQyavi3Er&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/3008456460-1.jpeg",
     "category": "articole-scolare-accesorii",
     "price": "109,00 Lei"
@@ -67886,16 +67854,6 @@
     "price": "7,00 Lei"
   },
   {
-    "title": "Calendar perete 2027. Flori A3",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/produs/calendar-perete-2027-flori-a3/48827044?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=j432okKiL6YK&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/48828/48827044-1-small-1.jpg?ver=1793168915",
-    "category": "articole-scolare-accesorii",
-    "price": "17,90 Lei"
-  },
-  {
     "title": "Candar 2027. Caini si pisici A3",
     "brand": "libris.ro",
     "sourceSite": "libris.ro",
@@ -68317,7 +68275,9 @@
     "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=j-qyknZ6zjS_&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/1966553429-0.jpeg",
     "category": "articole-scolare-accesorii",
-    "price": "30,00 Lei"
+    "price": "15,00 Lei",
+    "oldPrice": "30,00 Lei",
+    "discount": "50%"
   },
   {
     "title": "Set 6 creioane pentru fata - Trick & Twist - Face Paint Twist |",
@@ -68762,7 +68722,7 @@
     "brand": "Legami",
     "sourceSite": "carturesti.ro",
     "productUrl": "https://carturesti.ro/cosmetice/prosop-de-par-tip-turban-unicorn-4434086045",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=F8aHJFqc9oXg&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=RMSBfWZ1qio1&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
     "image": "https://product-images.dc5.ro/4434086045-1.webp",
     "category": "articole-scolare-accesorii",
     "price": "54,00 Lei"
@@ -68970,16 +68930,6 @@
     "price": "17,90 Lei"
   },
   {
-    "title": "Calendar perete 2027. Pisici A3",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/produs/calendar-perete-2027-pisici-a3/48827002?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=KX77zh2bNO5K&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/48828/48827002-1-small-1.jpg?ver=1793167710",
-    "category": "articole-scolare-accesorii",
-    "price": "17,90 Lei"
-  },
-  {
     "title": "Calendar perete 2027. Spendorile naturii A3",
     "brand": "libris.ro",
     "sourceSite": "libris.ro",
@@ -69068,16 +69018,6 @@
     "image": "https://www.libris.ro/img/pozeprod/28539/28538251-1-small-1.jpg",
     "category": "articole-scolare-accesorii",
     "price": "22,00 Lei"
-  },
-  {
-    "title": "Mini calendar 2027: Icoane",
-    "brand": "libris.ro",
-    "sourceSite": "libris.ro",
-    "productUrl": "https://www.libris.ro/produs/mini-calendar-2027-icoane/49120414?utm_source=2parale&utm_medium=feed",
-    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=f4MF8-w6UjlS&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
-    "image": "https://www.libris.ro/img/pozeprod/49121/49120414-1-small-1.jpg?ver=1795674800",
-    "category": "articole-scolare-accesorii",
-    "price": "7,00 Lei"
   },
   {
     "title": "Calendar 2027. Mini planner ingust",
@@ -69314,5 +69254,237 @@
     "image": "https://www.libris.ro/img/pozeprod/49402/49401191-1-small-1.jpg?ver=1798526725",
     "category": "articole-scolare-accesorii",
     "price": "162,00 Lei"
+  },
+  {
+    "title": "Set de gravare pe sticla",
+    "brand": "Dremel",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/368057",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=HWlDDjr4AoPF&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id368057.jpg",
+    "category": "articole-scolare-accesorii",
+    "price": "59,65 Lei",
+    "oldPrice": "93,60 Lei",
+    "discount": "36%"
+  },
+  {
+    "title": "Accesorii craft AD481, Noapte fosforescenta",
+    "brand": "DACO",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/467328",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=fO2CqiXA0AyP&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id467328.jpg",
+    "category": "articole-scolare-accesorii",
+    "price": "8,75 Lei",
+    "oldPrice": "13,70 Lei",
+    "discount": "36%"
+  },
+  {
+    "title": "Husa protectie scaun auto copii, U-Grow",
+    "brand": "U-Grow",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/493706",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=HXBwwv-027Ea&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id493706.jpg",
+    "category": "articole-scolare-accesorii",
+    "price": "83,90 Lei"
+  },
+  {
+    "title": "Leporello Romania: Castelul Bran",
+    "brand": "Editura Foton",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/391427",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=M5BZGs3SC9Vq&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id391427.jpg",
+    "category": "articole-scolare-accesorii",
+    "price": "3,28 Lei",
+    "oldPrice": "5,60 Lei",
+    "discount": "41%"
+  },
+  {
+    "title": "Leporello Romania: Cetatea Rupea",
+    "brand": "Editura Foton",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/391426",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=z8ZpEuUwmaWs&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id391426.jpg",
+    "category": "articole-scolare-accesorii",
+    "price": "2,37 Lei",
+    "oldPrice": "3,60 Lei",
+    "discount": "34%"
+  },
+  {
+    "title": "Leporello Romania: Valea Prahovei",
+    "brand": "Editura Foton",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/391433",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=Unt4ItvN8AFf&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id391433.jpg",
+    "category": "articole-scolare-accesorii",
+    "price": "2,28 Lei",
+    "oldPrice": "3,60 Lei",
+    "discount": "37%"
+  },
+  {
+    "title": "Leporello Romania: Slanic Prahova",
+    "brand": "Editura Foton",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/391434",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=KOmVC04yI90S&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id391434.jpg",
+    "category": "articole-scolare-accesorii",
+    "price": "2,28 Lei",
+    "oldPrice": "3,60 Lei",
+    "discount": "37%"
+  },
+  {
+    "title": "Leporello Romania: Salina Targu Ocna",
+    "brand": "Editura Foton",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/391437",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=GIMU2TtAs2v4&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id391437.jpg",
+    "category": "articole-scolare-accesorii",
+    "price": "2,28 Lei",
+    "oldPrice": "3,60 Lei",
+    "discount": "37%"
+  },
+  {
+    "title": "Leporello Romania: Orase din Moldova",
+    "brand": "Editura Foton",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/391441",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=PuwgRDa4iwjo&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id391441.jpg",
+    "category": "articole-scolare-accesorii",
+    "price": "2,31 Lei",
+    "oldPrice": "3,60 Lei",
+    "discount": "36%"
+  },
+  {
+    "title": "Leporello Romania: Cetatea Rupea",
+    "brand": "Editura Foton",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/391425",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=zftQ3pf16BvQ&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id391425.jpg",
+    "category": "articole-scolare-accesorii",
+    "price": "2,31 Lei",
+    "oldPrice": "3,10 Lei",
+    "discount": "25%"
+  },
+  {
+    "title": "Leporello Romania: Judetul Satu Mare",
+    "brand": "Editura Foton",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/391428",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=EI968Cw2MgDM&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id391428.jpg",
+    "category": "articole-scolare-accesorii",
+    "price": "2,31 Lei",
+    "oldPrice": "3,10 Lei",
+    "discount": "25%"
+  },
+  {
+    "title": "Leporello Romania: Judetul Iasi",
+    "brand": "Editura Foton",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/391431",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=qGY1fA4rAuZ5&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id391431.jpg",
+    "category": "articole-scolare-accesorii",
+    "price": "2,31 Lei",
+    "oldPrice": "3,10 Lei",
+    "discount": "25%"
+  },
+  {
+    "title": "Leporello Romania: Judetul Prahova",
+    "brand": "Editura Foton",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/391432",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=tI-6mhGM0Jd1&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id391432.jpg",
+    "category": "articole-scolare-accesorii",
+    "price": "2,31 Lei",
+    "oldPrice": "3,10 Lei",
+    "discount": "25%"
+  },
+  {
+    "title": "Leporello Romania: Judetul Harghita",
+    "brand": "Editura Foton",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/391436",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=3fMhtbHYKebn&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id391436.jpg",
+    "category": "articole-scolare-accesorii",
+    "price": "2,31 Lei",
+    "oldPrice": "3,10 Lei",
+    "discount": "25%"
+  },
+  {
+    "title": "Leporello Romania: Judetul Constanta",
+    "brand": "Editura Foton",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/391444",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=s2tjVj50IIln&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id391444.jpg",
+    "category": "articole-scolare-accesorii",
+    "price": "2,31 Lei",
+    "oldPrice": "3,10 Lei",
+    "discount": "25%"
+  },
+  {
+    "title": "Marker acrilic One4All Twin 1,5/4 mm #013 traffic red",
+    "brand": "Molotow",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/432890",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=HxisgJe1iyRD&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id432890.jpg",
+    "category": "articole-scolare-accesorii",
+    "price": "23,39 Lei",
+    "oldPrice": "36,70 Lei",
+    "discount": "36%"
+  },
+  {
+    "title": "Pasta structurata acrilica Morocolor Primo, pe baza de apa, 75 ml, aspra",
+    "brand": "RTC",
+    "sourceSite": "librarie.net",
+    "productUrl": "https://www.librarie.net/p/439531",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=wzSsI5XJumra&aff_code=676a7e7d9&campaign_unique=da1148931",
+    "image": "https://www.librarie.net/coperta/id439531.jpg",
+    "category": "articole-scolare-accesorii",
+    "price": "16,13 Lei"
+  },
+  {
+    "title": "Dopuri pentru urechi - I`m Reading - Blue",
+    "brand": "If (That Company Called",
+    "sourceSite": "carturesti.ro",
+    "productUrl": "https://carturesti.ro/cosmetice/dopuri-pentru-urechi-i-m-reading-blue-1966553585",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=xKLH6EyxNJHl&aff_code=676a7e7d9&campaign_unique=07b5f0fed",
+    "image": "https://product-images.dc5.ro/1966553585-0.jpeg",
+    "category": "articole-scolare-accesorii",
+    "price": "15,00 Lei",
+    "oldPrice": "30,00 Lei",
+    "discount": "50%"
+  },
+  {
+    "title": "Agenda. Florilegium. Roz",
+    "brand": "libris.ro",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/produs/agenda-florilegium-roz/42142002?utm_source=2parale&utm_medium=feed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=c3370853b&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/img/pozeprod/42143/42142002-1-small-1.jpg",
+    "category": "articole-scolare-accesorii",
+    "price": "44,00 Lei"
+  },
+  {
+    "title": "Calendar de birou 2027: O Margica",
+    "brand": "libris.ro",
+    "sourceSite": "libris.ro",
+    "productUrl": "https://www.libris.ro/produs/calendar-de-birou-2027-o-margica/48400331?utm_source=2parale&utm_medium=feed",
+    "affiliate": "https://event.2performant.com/events/click?ad_type=product_store&unique=2EswDjKDCWyd&aff_code=676a7e7d9&campaign_unique=9a6f02fef",
+    "image": "https://www.libris.ro/img/pozeprod/48401/48400331-1-small-1.jpg?ver=1790167049",
+    "category": "articole-scolare-accesorii",
+    "price": "38,00 Lei"
   }
 ]
